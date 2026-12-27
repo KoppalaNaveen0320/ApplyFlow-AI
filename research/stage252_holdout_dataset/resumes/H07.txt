@@ -1,0 +1,4 @@
+Applicant H07 - Junior Security Operations Analyst
+Experience:
+- Security Analyst, ShieldGrid (2024-2026): Correlated SIEM telemetry in Splunk and triaged CrowdStrike endpoint alerts.
+Technical Skills: Incident Response, IDS, IPS, Threat Intel.

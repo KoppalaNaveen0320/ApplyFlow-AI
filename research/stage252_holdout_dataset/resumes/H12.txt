@@ -1,0 +1,4 @@
+Applicant H12 - Analytics & Data Platform Engineer
+Work History:
+- Data Engineer, OrbitMedia (2022-2026): Built dbt transformations over ClickHouse and Snowflake orchestrated by Airflow.
+Technical Skills: Python, SQL, Apache Spark, PostgreSQL.

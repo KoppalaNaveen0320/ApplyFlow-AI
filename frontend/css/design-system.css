@@ -1,0 +1,381 @@
+/* ApplyFlow AI — Career Intelligence Workspace Design System
+ * Reusable component primitives built strictly on Fresh Horizon light-theme tokens.
+ * Inspired by calm clarity, tabular precision, and focused workspace hierarchy.
+ */
+
+/* Breadcrumb context strip (injected on non-overview subpages by navigation.js) */
+.af-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.af-breadcrumb a {
+  color: var(--muted);
+  font-weight: 500;
+  transition: color 140ms ease;
+}
+
+.af-breadcrumb a:hover {
+  color: var(--brand-hover);
+}
+
+.af-breadcrumb__sep {
+  color: color-mix(in srgb, var(--muted) 55%, var(--border));
+  user-select: none;
+}
+
+.af-breadcrumb__current {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Unified tabular numbers for metrics, scores, counters, timestamps */
+.af-num,
+.metric strong,
+.analytics-metrics strong,
+.application-stats strong,
+.ac-metric__value,
+.ir-metric__value,
+.profile-card__top strong,
+.ring span,
+.donut b,
+.af-pagination__info {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Consistent Linear-style Workspace Page Header */
+.af-app-shell .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 18px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border-subtle, color-mix(in srgb, var(--border) 72%, transparent));
+  flex-wrap: wrap;
+}
+
+.af-app-shell .page-header .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--brand-hover);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.af-app-shell .page-header .eyebrow::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand);
+  opacity: 0.85;
+}
+
+.af-app-shell .page-header .title--1 {
+  font-size: clamp(24px, 2.2vw, 30px);
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+
+.af-app-shell .page-header .text {
+  margin-top: 5px;
+  font-size: 13.5px;
+  color: var(--muted);
+  max-width: 660px;
+  line-height: 1.5;
+}
+
+/* Surface & Panel Hierarchy */
+.af-app-shell .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(36, 50, 70, 0.03);
+  padding: 20px 22px;
+}
+
+.af-surface-subtle {
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--border) 82%, transparent);
+  border-radius: 12px;
+}
+
+.af-surface-inset {
+  background: var(--surface-2);
+  border: 1px solid color-mix(in srgb, var(--brand) 12%, var(--border));
+  border-radius: 12px;
+}
+
+/* Buttons & Interactive Controls */
+.af-app-shell .button {
+  border-radius: 9px;
+  font-weight: 600;
+  font-size: 13.5px;
+  letter-spacing: -0.005em;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease, transform 120ms ease;
+}
+
+.af-app-shell .button--primary {
+  background: var(--brand);
+  color: var(--surface);
+  box-shadow: 0 1px 2px rgba(49, 111, 232, 0.26);
+}
+
+.af-app-shell .button--primary:hover {
+  background: var(--brand-hover);
+  box-shadow: 0 3px 10px rgba(37, 91, 197, 0.24);
+  transform: translateY(-0.5px);
+}
+
+.af-app-shell .button--secondary {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.af-app-shell .button--secondary:hover {
+  background: var(--bg);
+  border-color: color-mix(in srgb, var(--brand) 36%, var(--border));
+}
+
+.af-app-shell .button--ghost {
+  color: var(--brand-hover);
+}
+
+.af-app-shell .button--ghost:hover {
+  background: var(--selected);
+}
+
+/* Segmented View Toggle (e.g. List / Board, filters) */
+.af-segmented {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 9px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  gap: 2px;
+}
+
+.af-segmented button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+}
+
+.af-segmented button:hover {
+  color: var(--text);
+}
+
+.af-segmented button.is-active {
+  background: var(--surface);
+  color: var(--brand-hover);
+  box-shadow: 0 1px 2px rgba(36, 50, 70, 0.08);
+}
+
+/* Badges & Status Chips — crisp legible sizing */
+.af-app-shell .badge {
+  font-size: 11px;
+  font-weight: 600;
+  min-height: 24px;
+  padding: 2px 9px;
+  letter-spacing: 0.005em;
+  border: 1px solid transparent;
+}
+
+.af-app-shell .badge--success {
+  border-color: color-mix(in srgb, var(--success) 20%, transparent);
+}
+
+.af-app-shell .badge--warning {
+  border-color: color-mix(in srgb, var(--warning) 24%, transparent);
+}
+
+.af-app-shell .badge--danger {
+  border-color: color-mix(in srgb, var(--danger) 22%, transparent);
+}
+
+.af-app-shell .badge--info {
+  border-color: color-mix(in srgb, var(--brand) 18%, transparent);
+}
+
+/* Provenance Lanes — unmistakably distinguish Verified vs Missing vs Review vs AI Note */
+.af-provenance-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 650;
+  padding: 3px 9px;
+  border-radius: 6px;
+  letter-spacing: 0.02em;
+}
+
+.af-provenance-chip--verified {
+  background: color-mix(in srgb, var(--success) 10%, var(--surface));
+  color: var(--success);
+  border: 1px solid color-mix(in srgb, var(--success) 24%, var(--border));
+}
+
+.af-provenance-chip--missing {
+  background: color-mix(in srgb, var(--warning) 10%, var(--surface));
+  color: var(--warning);
+  border: 1px solid color-mix(in srgb, var(--warning) 28%, var(--border));
+}
+
+.af-provenance-chip--review {
+  background: color-mix(in srgb, var(--attention) 12%, var(--surface));
+  color: color-mix(in srgb, var(--warning) 80%, var(--danger));
+  border: 1px dashed color-mix(in srgb, var(--attention) 60%, var(--border));
+}
+
+.af-provenance-chip--ai {
+  background: var(--selected);
+  color: var(--brand-hover);
+  border: 1px solid color-mix(in srgb, var(--brand) 22%, var(--border));
+}
+
+/* Empty & Loading States */
+.af-app-shell .af-empty-state {
+  background: var(--bg);
+  border: 1px dashed color-mix(in srgb, var(--border) 95%, var(--muted));
+  border-radius: 12px;
+  padding: 28px 22px;
+  text-align: center;
+}
+
+.af-app-shell .af-empty-state strong {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+
+.af-app-shell .af-empty-state p {
+  font-size: 13px;
+  color: var(--muted);
+  max-width: 440px;
+  margin: 0 auto 14px;
+  line-height: 1.5;
+}
+
+/* Split-View Workspace Shell (used by Job Workspace on Desktop) */
+.af-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.85fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.af-split__inspector {
+  position: sticky;
+  top: var(--af-header-offset, 122px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(36, 50, 70, 0.04);
+}
+
+@media (max-width: 1080px) {
+  .af-split {
+    grid-template-columns: 1fr;
+  }
+  .af-split__inspector {
+    position: static;
+  }
+}
+
+/* Subtle section toolbar */
+.af-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Form polish */
+.af-app-shell :is(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+  border-color: var(--border);
+  border-radius: 8px;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.af-app-shell :is(input:not([type="checkbox"], [type="radio"]), select, textarea):hover {
+  border-color: color-mix(in srgb, var(--brand) 30%, var(--border));
+}
+
+/* Compact hairline list row */
+.af-app-shell .af-item-row {
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--border) 82%, transparent);
+  border-radius: 10px;
+  padding: 12px 14px;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.af-app-shell a.af-item-row:hover {
+  background: var(--bg);
+  border-color: color-mix(in srgb, var(--brand) 28%, var(--border));
+}
+
+/* Crisp universal keyboard focus visibility */
+:where(a, button, input, select, textarea, summary, [role="tab"], [role="menuitem"], [tabindex]):focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Compact mobile card heading stacking (prevents tight 2-col squeeze on phones) */
+@media (max-width: 520px) {
+  .af-app-shell .card-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .af-app-shell .card-heading > div:first-child {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
+
+/* 360px ultra-narrow phone hardening */
+@media (max-width: 400px) {
+  .topbar__primary-inner {
+    padding: 0 8px;
+    gap: 4px;
+  }
+  .brand {
+    font-size: 14.5px;
+    gap: 5px;
+  }
+  .brand__mark {
+    width: 23px;
+    height: 23px;
+  }
+  .page {
+    padding: 16px 10px 100px;
+  }
+}

@@ -1,0 +1,4356 @@
+{
+  "dataset_name": "ApplyFlow AI Stage 2.5 Independent Synthetic Validation Dataset",
+  "privacy_note": "100% synthetic resumes and job descriptions containing zero PII.",
+  "counts": {
+    "resumes": 50,
+    "jobs": 30,
+    "pairs": 110,
+    "formats": {
+      "pdf": 18,
+      "docx": 18,
+      "txt": 14
+    },
+    "experience_levels": {
+      "fresher": 9,
+      "entry-level": 11,
+      "intermediate": 15,
+      "experienced": 15
+    },
+    "domains": {
+      "business": 6,
+      "cloud": 7,
+      "cybersecurity": 7,
+      "data_science": 8,
+      "devops": 6,
+      "healthcare": 6,
+      "software": 10
+    }
+  },
+  "resumes": [
+    {
+      "id": "R01",
+      "file": "resumes/R01.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Candidate R01 - Computer Science Graduate\nEducation: B.S. in Computer Science, 2026.\nAcademic Projects:\n- Course Portal: Built REST APIs in Python and FastAPI backed by PostgreSQL.\n- UI Dashboard: Created HTML and CSS views with Git version control.",
+      "expected_candidate_skills": [
+        "REST APIs",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "known_canonical_skills": [
+        "REST APIs",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R02",
+      "file": "resumes/R02.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Candidate R02 - Junior Backend Developer\nCareer Objective: Seeking a distributed systems role to learn Go and Kafka.\nExperience:\n- Software Engineering Intern (2025): Built Flask microservices using Python and SQLite.\nTechnical Skills: Docker, PostgreSQL, Git.",
+      "expected_candidate_skills": [
+        "Flask",
+        "Python",
+        "SQLite",
+        "Docker",
+        "PostgreSQL",
+        "Git"
+      ],
+      "known_canonical_skills": [
+        "Flask",
+        "Python",
+        "SQLite",
+        "Docker",
+        "PostgreSQL",
+        "Git"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": [
+        "Go",
+        "Kafka"
+      ]
+    },
+    {
+      "id": "R03",
+      "file": "resumes/R03.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "software",
+      "length_bucket": "medium",
+      "raw_text": "Candidate R03 - Full Stack Engineer\nSummary: Full Stack developer specializing in web platforms.\nWork History:\n- Senior Associate Developer (2022-2026): Engineered React and TypeScript interfaces and Node.js services.\n- Backend Engineer (2020-2022): Designed GraphQL schemas and Postgres databases.\nProjects:\n- Realtime Cache: Built Next.js SSR pages cached with Redis.",
+      "expected_candidate_skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "GraphQL",
+        "Postgres",
+        "Next.js",
+        "Redis"
+      ],
+      "known_canonical_skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "GraphQL",
+        "Postgres",
+        "Next.js",
+        "Redis"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R04",
+      "file": "resumes/R04.pdf",
+      "format": "pdf",
+      "experience_level": "experienced",
+      "domain": "software",
+      "length_bucket": "medium",
+      "raw_text": "Candidate R04 - Staff Backend Architect\nProfessional Summary: 9 years designing distributed enterprise systems.\nWork History:\n1) Staff Engineer, CorePay (2023-2026): Led Java and Spring Boot payment platforms with Kafka event streams and gRPC APIs.\n2) Senior Engineer, LedgerFlow (2019-2023): Scaled PostgreSQL clusters, Redis caches, and Docker microservices on AWS.\n3) Software Developer, NetApps (2017-2019): Maintained Python automation scripts, REST APIs, and Linux tooling.\nCertifications:\n- Oracle Certified Professional Java Developer.",
+      "expected_candidate_skills": [
+        "Java",
+        "Spring Boot",
+        "Kafka",
+        "gRPC",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "AWS",
+        "Python",
+        "REST APIs",
+        "Linux"
+      ],
+      "known_canonical_skills": [
+        "Java",
+        "Spring Boot",
+        "Kafka",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "AWS",
+        "Python",
+        "REST APIs",
+        "Linux"
+      ],
+      "unseen_skills": [
+        "gRPC"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R05",
+      "file": "resumes/R05.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Candidate R05 - Principal .NET Systems Engineer\nWork Experience:\n- Principal Engineer (2020-2026): Architected ASP.NET and C# enterprise services running on .NET with SQL databases.\n- Systems Developer (2017-2020): Built C++ low-latency pricing modules and RabbitMQ message queues.\nTechnical Skills: CI/CD, Docker, Azure, Git.",
+      "expected_candidate_skills": [
+        "ASP.NET",
+        "C#",
+        ".NET",
+        "SQL",
+        "C++",
+        "RabbitMQ",
+        "CI/CD",
+        "Docker",
+        "Azure",
+        "Git"
+      ],
+      "known_canonical_skills": [
+        "ASP.NET",
+        "C#",
+        ".NET",
+        "SQL",
+        "C++",
+        "CI/CD",
+        "Docker",
+        "Azure",
+        "Git"
+      ],
+      "unseen_skills": [
+        "RabbitMQ"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R06",
+      "file": "resumes/R06.pdf",
+      "format": "pdf",
+      "experience_level": "fresher",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Candidate R06 - Software Fresher\nCareer Objective: Aspiring to learn Rust and Kubernetes in production.\nProjects:\n- Blog Engine: Implemented Django endpoints, HTML templates, and CSS styling.\n- CLI Tool: Wrote Python utilities tracked in Git.",
+      "expected_candidate_skills": [
+        "Django",
+        "HTML",
+        "CSS",
+        "Python",
+        "Git"
+      ],
+      "known_canonical_skills": [
+        "Django",
+        "HTML",
+        "CSS",
+        "Python",
+        "Git"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": [
+        "Rust",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "R07",
+      "file": "resumes/R07.docx",
+      "format": "docx",
+      "experience_level": "entry-level",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Candidate R07 - Frontend Developer\nExperience:\n- Junior Frontend Engineer (2024-2026): Built React and JavaScript components with Next.js.\n- Intern (2023): Wrote GraphQL client queries and CSS modules.",
+      "expected_candidate_skills": [
+        "React",
+        "JavaScript",
+        "Next.js",
+        "GraphQL",
+        "CSS"
+      ],
+      "known_canonical_skills": [
+        "React",
+        "JavaScript",
+        "Next.js",
+        "GraphQL",
+        "CSS"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R08",
+      "file": "resumes/R08.txt",
+      "format": "txt",
+      "experience_level": "intermediate",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Candidate R08 - Systems & Research Software Engineer\nSummary: Experienced in Research and Development software tooling.\nExperience:\n- Software Engineer (2021-2025): Built Go backend workers, MongoDB storage pipelines, and Docker containers.\n- Academic Projects: Implemented Objective-C mobile utilities.",
+      "expected_candidate_skills": [
+        "Research and Development",
+        "Go",
+        "MongoDB",
+        "Docker",
+        "Objective-C"
+      ],
+      "known_canonical_skills": [
+        "Research and Development",
+        "Go",
+        "Docker",
+        "Objective-C"
+      ],
+      "unseen_skills": [
+        "MongoDB"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R09",
+      "file": "resumes/R09.pdf",
+      "format": "pdf",
+      "experience_level": "intermediate",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Candidate R09 - Python Backend Engineer\nWork History:\n- Backend Engineer (2022-2026): Built asynchronous FastAPI services with Celery workers and PostgreSQL.\n- Software Developer (2020-2022): Created Django web portals backed by MySQL and Redis.",
+      "expected_candidate_skills": [
+        "FastAPI",
+        "Celery",
+        "PostgreSQL",
+        "Django",
+        "MySQL",
+        "Redis"
+      ],
+      "known_canonical_skills": [
+        "FastAPI",
+        "Celery",
+        "PostgreSQL",
+        "Django",
+        "MySQL",
+        "Redis"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R10",
+      "file": "resumes/R10.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Candidate R10 - Distributed Services Engineer\nExperience:\n1) Lead Developer (2021-2026): Built Rust microservices, Kafka pipelines, and PostgreSQL storage.\n2) Senior Engineer (2018-2021): Designed Python APIs with Docker deployments on Linux.",
+      "expected_candidate_skills": [
+        "Rust",
+        "Kafka",
+        "PostgreSQL",
+        "Python",
+        "Docker",
+        "Linux"
+      ],
+      "known_canonical_skills": [
+        "Rust",
+        "Kafka",
+        "PostgreSQL",
+        "Python",
+        "Docker",
+        "Linux"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R11",
+      "file": "resumes/R11.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Candidate R11 - Cybersecurity Graduate\nAcademic Projects:\n- Packet Analyzer: Inspected network traffic in Wireshark and scanned lab hosts with Nmap.\nTechnical Skills: Linux, Python, OWASP.",
+      "expected_candidate_skills": [
+        "Wireshark",
+        "Nmap",
+        "Linux",
+        "Python",
+        "OWASP"
+      ],
+      "known_canonical_skills": [
+        "Linux",
+        "Python"
+      ],
+      "unseen_skills": [
+        "Wireshark",
+        "Nmap",
+        "OWASP"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R12",
+      "file": "resumes/R12.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Candidate R12 - SOC Analyst I\nExperience:\n- Junior SOC Analyst (2024-2026): Triaged alerts in Splunk SIEM and supported Incident Response on Linux endpoints.\nCertifications: CompTIA Security+.",
+      "expected_candidate_skills": [
+        "Splunk",
+        "SIEM",
+        "Incident Response",
+        "Linux"
+      ],
+      "known_canonical_skills": [
+        "Linux"
+      ],
+      "unseen_skills": [
+        "Splunk",
+        "SIEM",
+        "Incident Response"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R13",
+      "file": "resumes/R13.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Candidate R13 - Application Security Engineer\nWork History:\n- AppSec Engineer (2021-2026): Executed Penetration Testing using Burp Suite against REST APIs built with Python.\n- Security Analyst (2019-2021): Enforced OWASP Top 10 controls and Git CI/CD security gates.",
+      "expected_candidate_skills": [
+        "Penetration Testing",
+        "Burp Suite",
+        "REST APIs",
+        "Python",
+        "OWASP",
+        "Git",
+        "CI/CD"
+      ],
+      "known_canonical_skills": [
+        "REST APIs",
+        "Python",
+        "Git",
+        "CI/CD"
+      ],
+      "unseen_skills": [
+        "Penetration Testing",
+        "Burp Suite",
+        "OWASP"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R14",
+      "file": "resumes/R14.pdf",
+      "format": "pdf",
+      "experience_level": "experienced",
+      "domain": "cybersecurity",
+      "length_bucket": "medium",
+      "raw_text": "Candidate R14 - Principal Cloud Security Architect\nWork History:\n1) Security Architect (2020-2026): Implemented AWS IAM policies, Zero Trust networks, and NIST frameworks.\n2) Senior SecOps Engineer (2016-2020): Managed ISO 27001 audits, Splunk SIEM pipelines, and Terraform guardrails.\nCertifications:\n- Certified Information Systems Security Professional.",
+      "expected_candidate_skills": [
+        "AWS",
+        "IAM",
+        "Zero Trust",
+        "NIST",
+        "ISO 27001",
+        "Splunk",
+        "SIEM",
+        "Terraform"
+      ],
+      "known_canonical_skills": [
+        "AWS",
+        "Terraform"
+      ],
+      "unseen_skills": [
+        "IAM",
+        "Zero Trust",
+        "NIST",
+        "ISO 27001",
+        "Splunk",
+        "SIEM"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R15",
+      "file": "resumes/R15.txt",
+      "format": "txt",
+      "experience_level": "entry-level",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Candidate R15 - Vulnerability Analyst\nCareer Objective: Seeking to learn CloudFormation and Kubernetes security.\nExperience:\n- Security Intern (2025): Ran Nmap scans, Wireshark captures, and Metasploit lab validations on Linux.",
+      "expected_candidate_skills": [
+        "Nmap",
+        "Wireshark",
+        "Metasploit",
+        "Linux"
+      ],
+      "known_canonical_skills": [
+        "Linux"
+      ],
+      "unseen_skills": [
+        "Nmap",
+        "Wireshark",
+        "Metasploit"
+      ],
+      "objective_only_skills": [
+        "CloudFormation",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "R16",
+      "file": "resumes/R16.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Candidate R16 - Security Compliance Lead\nExperience:\n- GRC Specialist (2021-2026): Conducted SOC 2 and ISO 27001 readiness reviews plus NIST risk assessments.\nTechnical Skills: Python, SQL, AWS.",
+      "expected_candidate_skills": [
+        "SOC 2",
+        "ISO 27001",
+        "NIST",
+        "Python",
+        "SQL",
+        "AWS"
+      ],
+      "known_canonical_skills": [
+        "Python",
+        "SQL",
+        "AWS"
+      ],
+      "unseen_skills": [
+        "SOC 2",
+        "ISO 27001",
+        "NIST"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R17",
+      "file": "resumes/R17.pdf",
+      "format": "pdf",
+      "experience_level": "experienced",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Candidate R17 - Lead Threat Detection Engineer\nWork History:\n1) Lead Security Engineer (2021-2026): Authored SIEM detection rules in Splunk using Python and SQL.\n2) Incident Responder (2017-2021): Led Incident Response across AWS and Linux servers.",
+      "expected_candidate_skills": [
+        "SIEM",
+        "Splunk",
+        "Python",
+        "SQL",
+        "Incident Response",
+        "AWS",
+        "Linux"
+      ],
+      "known_canonical_skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Linux"
+      ],
+      "unseen_skills": [
+        "SIEM",
+        "Splunk",
+        "Incident Response"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R18",
+      "file": "resumes/R18.docx",
+      "format": "docx",
+      "experience_level": "fresher",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Candidate R18 - Data Science Graduate\nAcademic Projects:\n- Churn Predictor: Trained Scikit-learn and XGBoost models in Python with Pandas and NumPy using Jupyter.",
+      "expected_candidate_skills": [
+        "Scikit-learn",
+        "XGBoost",
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "known_canonical_skills": [
+        "Python"
+      ],
+      "unseen_skills": [
+        "Scikit-learn",
+        "XGBoost",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R19",
+      "file": "resumes/R19.txt",
+      "format": "txt",
+      "experience_level": "entry-level",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Candidate R19 - Junior Data Analyst\nExperience:\n- Data Analyst (2024-2026): Built SQL dashboards in Tableau and Power BI, plus Python scripts with Pandas.",
+      "expected_candidate_skills": [
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Python",
+        "Pandas"
+      ],
+      "known_canonical_skills": [
+        "SQL",
+        "Python"
+      ],
+      "unseen_skills": [
+        "Tableau",
+        "Power BI",
+        "Pandas"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R20",
+      "file": "resumes/R20.pdf",
+      "format": "pdf",
+      "experience_level": "intermediate",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Candidate R20 - Machine Learning Engineer\nWork History:\n- ML Engineer (2022-2026): Deployed PyTorch and TensorFlow vision models in Docker and tracked runs with MLflow.\n- Data Scientist (2020-2022): Engineered PostgreSQL feature stores and Scikit-learn pipelines.",
+      "expected_candidate_skills": [
+        "PyTorch",
+        "TensorFlow",
+        "Docker",
+        "MLflow",
+        "PostgreSQL",
+        "Scikit-learn"
+      ],
+      "known_canonical_skills": [
+        "PyTorch",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "unseen_skills": [
+        "TensorFlow",
+        "MLflow",
+        "Scikit-learn"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R21",
+      "file": "resumes/R21.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Candidate R21 - Staff Analytics Engineer\nWork History:\n1) Staff Data Engineer (2021-2026): Built dbt transformations on Snowflake orchestrated by Airflow and Spark.\n2) Senior Data Engineer (2018-2021): Tuned PostgreSQL analytics and Python ETL services on AWS.",
+      "expected_candidate_skills": [
+        "dbt",
+        "Snowflake",
+        "Airflow",
+        "Spark",
+        "PostgreSQL",
+        "Python",
+        "AWS"
+      ],
+      "known_canonical_skills": [
+        "Airflow",
+        "PostgreSQL",
+        "Python",
+        "AWS"
+      ],
+      "unseen_skills": [
+        "dbt",
+        "Snowflake",
+        "Spark"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R22",
+      "file": "resumes/R22.pdf",
+      "format": "pdf",
+      "experience_level": "fresher",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Candidate R22 - Applied AI Graduate\nProjects:\n- NLP Classifier: Built PyTorch text classifiers using Python, NumPy, and FastAPI endpoints.",
+      "expected_candidate_skills": [
+        "PyTorch",
+        "Python",
+        "NumPy",
+        "FastAPI"
+      ],
+      "known_canonical_skills": [
+        "PyTorch",
+        "Python",
+        "FastAPI"
+      ],
+      "unseen_skills": [
+        "NumPy"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R23",
+      "file": "resumes/R23.txt",
+      "format": "txt",
+      "experience_level": "intermediate",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Candidate R23 - BI & Data Engineer\nExperience:\n- Data Engineer (2021-2025): Designed Snowflake warehouses, SQL transformations, dbt models, and Power BI reports.\nTechnical Skills: Python, Git.",
+      "expected_candidate_skills": [
+        "Snowflake",
+        "SQL",
+        "dbt",
+        "Power BI",
+        "Python",
+        "Git"
+      ],
+      "known_canonical_skills": [
+        "SQL",
+        "Python",
+        "Git"
+      ],
+      "unseen_skills": [
+        "Snowflake",
+        "dbt",
+        "Power BI"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R24",
+      "file": "resumes/R24.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Candidate R24 - Lead Data Scientist\nWork History:\n1) Lead Scientist (2020-2026): Built XGBoost and PyTorch forecasting engines on Spark and Airflow.\n2) Data Scientist (2017-2020): Analyzed SQL cohorts with Pandas and Tableau.",
+      "expected_candidate_skills": [
+        "XGBoost",
+        "PyTorch",
+        "Spark",
+        "Airflow",
+        "SQL",
+        "Pandas",
+        "Tableau"
+      ],
+      "known_canonical_skills": [
+        "PyTorch",
+        "Airflow",
+        "SQL"
+      ],
+      "unseen_skills": [
+        "XGBoost",
+        "Spark",
+        "Pandas",
+        "Tableau"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R25",
+      "file": "resumes/R25.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Candidate R25 - ML Intern\nCareer Objective: Aspiring to work with Snowflake and dbt.\nExperience:\n- Intern (2025): Built Pandas preprocessing scripts and Scikit-learn baselines in Python.",
+      "expected_candidate_skills": [
+        "Pandas",
+        "Scikit-learn",
+        "Python"
+      ],
+      "known_canonical_skills": [
+        "Python"
+      ],
+      "unseen_skills": [
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "objective_only_skills": [
+        "Snowflake",
+        "dbt"
+      ]
+    },
+    {
+      "id": "R26",
+      "file": "resumes/R26.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Candidate R26 - Cloud Computing Graduate\nAcademic Projects:\n- Cloud Lab: Provisioned AWS EC2 and S3 buckets using Terraform and Linux shell scripts.",
+      "expected_candidate_skills": [
+        "AWS",
+        "EC2",
+        "S3",
+        "Terraform",
+        "Linux"
+      ],
+      "known_canonical_skills": [
+        "AWS",
+        "EC2",
+        "S3",
+        "Terraform",
+        "Linux"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R27",
+      "file": "resumes/R27.docx",
+      "format": "docx",
+      "experience_level": "entry-level",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Candidate R27 - Junior Cloud Engineer\nExperience:\n- Cloud Associate (2024-2026): Maintained Azure virtual networks, Docker images, and Python scripts.",
+      "expected_candidate_skills": [
+        "Azure",
+        "Docker",
+        "Python"
+      ],
+      "known_canonical_skills": [
+        "Azure",
+        "Docker",
+        "Python"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R28",
+      "file": "resumes/R28.pdf",
+      "format": "pdf",
+      "experience_level": "intermediate",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Candidate R28 - Cloud Infrastructure Engineer\nWork History:\n- Cloud Engineer (2021-2026): Automated AWS CloudFormation and Terraform stacks with Kubernetes clusters.\nCertifications: AWS Solutions Architect.",
+      "expected_candidate_skills": [
+        "AWS",
+        "CloudFormation",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "known_canonical_skills": [
+        "AWS",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "unseen_skills": [
+        "CloudFormation"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R29",
+      "file": "resumes/R29.txt",
+      "format": "txt",
+      "experience_level": "experienced",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Candidate R29 - Multi-Cloud Architect\nWork History:\n1) Principal Cloud Architect (2021-2026): Designed GCP and AWS landing zones using Terraform and Kubernetes.\n2) Cloud Lead (2017-2021): Migrated Azure workloads, Docker containers, and PostgreSQL databases.",
+      "expected_candidate_skills": [
+        "GCP",
+        "AWS",
+        "Terraform",
+        "Kubernetes",
+        "Azure",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "known_canonical_skills": [
+        "GCP",
+        "AWS",
+        "Terraform",
+        "Kubernetes",
+        "Azure",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R30",
+      "file": "resumes/R30.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Candidate R30 - GCP Platform Specialist\nExperience:\n- Platform Engineer (2022-2026): Managed GCP Kubernetes clusters with Helm charts and Prometheus monitoring.\nTechnical Skills: Terraform, Linux, Python.",
+      "expected_candidate_skills": [
+        "GCP",
+        "Kubernetes",
+        "Helm",
+        "Prometheus",
+        "Terraform",
+        "Linux",
+        "Python"
+      ],
+      "known_canonical_skills": [
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "Linux",
+        "Python"
+      ],
+      "unseen_skills": [
+        "Helm",
+        "Prometheus"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R31",
+      "file": "resumes/R31.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Candidate R31 - Cloud Operations Analyst\nExperience:\n- Cloud Ops Intern (2025): Monitored AWS EC2 health on Linux and updated Terraform templates.",
+      "expected_candidate_skills": [
+        "AWS",
+        "EC2",
+        "Linux",
+        "Terraform"
+      ],
+      "known_canonical_skills": [
+        "AWS",
+        "EC2",
+        "Linux",
+        "Terraform"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R32",
+      "file": "resumes/R32.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Candidate R32 - Senior Cloud Security & Infra Engineer\nWork History:\n1) Senior Engineer (2019-2026): Deployed AWS CloudFormation, IAM roles, Docker, and Redis.\n2) Systems Engineer (2016-2019): Administered Linux fleets and Ansible playbooks.",
+      "expected_candidate_skills": [
+        "AWS",
+        "CloudFormation",
+        "IAM",
+        "Docker",
+        "Redis",
+        "Linux",
+        "Ansible"
+      ],
+      "known_canonical_skills": [
+        "AWS",
+        "Docker",
+        "Redis",
+        "Linux"
+      ],
+      "unseen_skills": [
+        "CloudFormation",
+        "IAM",
+        "Ansible"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R33",
+      "file": "resumes/R33.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Candidate R33 - DevOps Trainee\nProjects:\n- CI Pipeline: Built GitHub Actions workflows to test Python apps and build Docker images on Linux.",
+      "expected_candidate_skills": [
+        "GitHub Actions",
+        "Python",
+        "Docker",
+        "Linux"
+      ],
+      "known_canonical_skills": [
+        "Python",
+        "Docker",
+        "Linux"
+      ],
+      "unseen_skills": [
+        "GitHub Actions"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R34",
+      "file": "resumes/R34.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Candidate R34 - Junior Build Engineer\nExperience:\n- DevOps Analyst (2024-2026): Maintained Jenkins CI/CD jobs, Git repositories, and Docker registries.",
+      "expected_candidate_skills": [
+        "Jenkins",
+        "CI/CD",
+        "Git",
+        "Docker"
+      ],
+      "known_canonical_skills": [
+        "CI/CD",
+        "Git",
+        "Docker"
+      ],
+      "unseen_skills": [
+        "Jenkins"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R35",
+      "file": "resumes/R35.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Candidate R35 - Site Reliability Engineer\nWork History:\n- SRE (2021-2026): Operated Kubernetes clusters with ArgoCD, Helm, Prometheus, and Grafana observability.\nTechnical Skills: Terraform, AWS, Python.",
+      "expected_candidate_skills": [
+        "Kubernetes",
+        "ArgoCD",
+        "Helm",
+        "Prometheus",
+        "Grafana",
+        "Terraform",
+        "AWS",
+        "Python"
+      ],
+      "known_canonical_skills": [
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "Python"
+      ],
+      "unseen_skills": [
+        "ArgoCD",
+        "Helm",
+        "Prometheus",
+        "Grafana"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R36",
+      "file": "resumes/R36.pdf",
+      "format": "pdf",
+      "experience_level": "experienced",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Candidate R36 - Principal DevOps Engineer\nWork History:\n1) Principal DevOps (2020-2026): Standardized Terraform, Ansible, Kubernetes, and GitHub Actions across AWS.\n2) Senior SRE (2017-2020): Managed Jenkins, Prometheus, Grafana, and PostgreSQL failover on Linux.",
+      "expected_candidate_skills": [
+        "Terraform",
+        "Ansible",
+        "Kubernetes",
+        "GitHub Actions",
+        "AWS",
+        "Jenkins",
+        "Prometheus",
+        "Grafana",
+        "PostgreSQL",
+        "Linux"
+      ],
+      "known_canonical_skills": [
+        "Terraform",
+        "Kubernetes",
+        "AWS",
+        "PostgreSQL",
+        "Linux"
+      ],
+      "unseen_skills": [
+        "Ansible",
+        "GitHub Actions",
+        "Jenkins",
+        "Prometheus",
+        "Grafana"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R37",
+      "file": "resumes/R37.txt",
+      "format": "txt",
+      "experience_level": "intermediate",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Candidate R37 - Release Automation Engineer\nExperience:\n- Automation Engineer (2022-2026): Built CI/CD workflows with Jenkins, GitHub Actions, Docker, and Podman.",
+      "expected_candidate_skills": [
+        "CI/CD",
+        "Jenkins",
+        "GitHub Actions",
+        "Docker",
+        "Podman"
+      ],
+      "known_canonical_skills": [
+        "CI/CD",
+        "Docker",
+        "Podman"
+      ],
+      "unseen_skills": [
+        "Jenkins",
+        "GitHub Actions"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R38",
+      "file": "resumes/R38.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Candidate R38 - Platform Operations Lead\nWork History:\n1) Lead SRE (2019-2026): Managed ArgoCD GitOps delivery, Helm charts, Prometheus alerts, and Azure AKS.\nTechnical Skills: Terraform, Linux, Git.",
+      "expected_candidate_skills": [
+        "ArgoCD",
+        "Helm",
+        "Prometheus",
+        "Azure",
+        "Terraform",
+        "Linux",
+        "Git"
+      ],
+      "known_canonical_skills": [
+        "Azure",
+        "Terraform",
+        "Linux",
+        "Git"
+      ],
+      "unseen_skills": [
+        "ArgoCD",
+        "Helm",
+        "Prometheus"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R39",
+      "file": "resumes/R39.pdf",
+      "format": "pdf",
+      "experience_level": "fresher",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Candidate R39 - Business Analytics Graduate\nAcademic Projects:\n- Revenue Forecasting: Built Financial Modeling workbooks in Excel and queried sales data with SQL.",
+      "expected_candidate_skills": [
+        "Financial Modeling",
+        "Excel",
+        "SQL"
+      ],
+      "known_canonical_skills": [
+        "SQL"
+      ],
+      "unseen_skills": [
+        "Financial Modeling",
+        "Excel"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R40",
+      "file": "resumes/R40.docx",
+      "format": "docx",
+      "experience_level": "entry-level",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Candidate R40 - Junior Business Systems Analyst\nExperience:\n- Business Analyst (2024-2026): Configured Salesforce CRM workflows, gathered Agile JIRA stories, and built Power BI dashboards.",
+      "expected_candidate_skills": [
+        "Salesforce",
+        "CRM",
+        "Agile",
+        "JIRA",
+        "Power BI"
+      ],
+      "known_canonical_skills": [],
+      "unseen_skills": [
+        "Salesforce",
+        "CRM",
+        "Agile",
+        "JIRA",
+        "Power BI"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R41",
+      "file": "resumes/R41.txt",
+      "format": "txt",
+      "experience_level": "intermediate",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Candidate R41 - Product Operations Manager\nWork History:\n- Product Ops (2021-2026): Led Scrum ceremonies in JIRA, HubSpot CRM integrations, and Tableau reporting.\nTechnical Skills: SQL, Excel.",
+      "expected_candidate_skills": [
+        "Scrum",
+        "JIRA",
+        "HubSpot",
+        "CRM",
+        "Tableau",
+        "SQL",
+        "Excel"
+      ],
+      "known_canonical_skills": [
+        "SQL"
+      ],
+      "unseen_skills": [
+        "Scrum",
+        "JIRA",
+        "HubSpot",
+        "CRM",
+        "Tableau",
+        "Excel"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R42",
+      "file": "resumes/R42.pdf",
+      "format": "pdf",
+      "experience_level": "experienced",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Candidate R42 - Senior Enterprise Business Consultant\nWork History:\n1) Senior Consultant (2019-2026): Directed SAP ERP rollouts, Salesforce CRM governance, and Stakeholder Management.\n2) Business Analyst (2015-2019): Delivered Financial Modeling in Excel and SQL audits.",
+      "expected_candidate_skills": [
+        "SAP",
+        "Salesforce",
+        "CRM",
+        "Stakeholder Management",
+        "Financial Modeling",
+        "Excel",
+        "SQL"
+      ],
+      "known_canonical_skills": [
+        "SQL"
+      ],
+      "unseen_skills": [
+        "SAP",
+        "Salesforce",
+        "CRM",
+        "Stakeholder Management",
+        "Financial Modeling",
+        "Excel"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R43",
+      "file": "resumes/R43.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Candidate R43 - Revenue Operations Specialist\nExperience:\n- RevOps Analyst (2021-2025): Administered HubSpot and Salesforce CRM metrics with Snowflake SQL.",
+      "expected_candidate_skills": [
+        "HubSpot",
+        "Salesforce",
+        "CRM",
+        "Snowflake",
+        "SQL"
+      ],
+      "known_canonical_skills": [
+        "SQL"
+      ],
+      "unseen_skills": [
+        "HubSpot",
+        "Salesforce",
+        "CRM",
+        "Snowflake"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R44",
+      "file": "resumes/R44.txt",
+      "format": "txt",
+      "experience_level": "experienced",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Candidate R44 - Agile Delivery Director\nWork History:\n- Delivery Lead (2018-2026): Oversaw Agile and Scrum portfolios in JIRA alongside Stakeholder Management.",
+      "expected_candidate_skills": [
+        "Agile",
+        "Scrum",
+        "JIRA",
+        "Stakeholder Management"
+      ],
+      "known_canonical_skills": [],
+      "unseen_skills": [
+        "Agile",
+        "Scrum",
+        "JIRA",
+        "Stakeholder Management"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R45",
+      "file": "resumes/R45.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Candidate R45 - Nursing Graduate\nAcademic Clinical Rotations:\n- Assisted with Patient Care, EHR documentation, and HIPAA privacy procedures.",
+      "expected_candidate_skills": [
+        "Patient Care",
+        "EHR",
+        "HIPAA"
+      ],
+      "known_canonical_skills": [
+        "Patient Care",
+        "EHR",
+        "HIPAA"
+      ],
+      "unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R46",
+      "file": "resumes/R46.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Candidate R46 - Clinical Informatics Coordinator\nExperience:\n- Informatics Associate (2024-2026): Supported Epic EHR workflows, ICD-10 coding checks, and HIPAA compliance.",
+      "expected_candidate_skills": [
+        "Epic",
+        "EHR",
+        "ICD-10",
+        "HIPAA"
+      ],
+      "known_canonical_skills": [
+        "EHR",
+        "HIPAA"
+      ],
+      "unseen_skills": [
+        "Epic",
+        "ICD-10"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R47",
+      "file": "resumes/R47.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Candidate R47 - Healthcare Integration Engineer\nWork History:\n- Integration Specialist (2021-2026): Built HL7 and FHIR interfaces for Epic EHR systems using Python and PostgreSQL under HIPAA.",
+      "expected_candidate_skills": [
+        "HL7",
+        "FHIR",
+        "Epic",
+        "EHR",
+        "Python",
+        "PostgreSQL",
+        "HIPAA"
+      ],
+      "known_canonical_skills": [
+        "EHR",
+        "Python",
+        "PostgreSQL",
+        "HIPAA"
+      ],
+      "unseen_skills": [
+        "HL7",
+        "FHIR",
+        "Epic"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R48",
+      "file": "resumes/R48.pdf",
+      "format": "pdf",
+      "experience_level": "experienced",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Candidate R48 - Senior Clinical Operations Lead\nWork History:\n1) Emergency Lead RN (2020-2026): Directed Emergency Triage, Patient Care protocols, and Epic EHR optimization.\n2) Clinical Trials Nurse (2017-2020): Coordinated Clinical Trials audits and HIPAA governance.",
+      "expected_candidate_skills": [
+        "Emergency Triage",
+        "Patient Care",
+        "Epic",
+        "EHR",
+        "Clinical Trials",
+        "HIPAA"
+      ],
+      "known_canonical_skills": [
+        "Emergency Triage",
+        "Patient Care",
+        "EHR",
+        "HIPAA"
+      ],
+      "unseen_skills": [
+        "Epic",
+        "Clinical Trials"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R49",
+      "file": "resumes/R49.txt",
+      "format": "txt",
+      "experience_level": "intermediate",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Candidate R49 - Healthcare Data Analyst\nExperience:\n- Health Data Analyst (2022-2026): Audited ICD-10 claims in SQL and Meditech EHR under HIPAA rules.",
+      "expected_candidate_skills": [
+        "ICD-10",
+        "SQL",
+        "Meditech",
+        "EHR",
+        "HIPAA"
+      ],
+      "known_canonical_skills": [
+        "SQL",
+        "EHR",
+        "HIPAA"
+      ],
+      "unseen_skills": [
+        "ICD-10",
+        "Meditech"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "R50",
+      "file": "resumes/R50.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Candidate R50 - Director of Clinical Systems\nWork History:\n1) Clinical Systems Director (2019-2026): Led FHIR interoperability, HL7 messaging, Epic EHR migrations, and HIPAA risk reviews.",
+      "expected_candidate_skills": [
+        "FHIR",
+        "HL7",
+        "Epic",
+        "EHR",
+        "HIPAA"
+      ],
+      "known_canonical_skills": [
+        "EHR",
+        "HIPAA"
+      ],
+      "unseen_skills": [
+        "FHIR",
+        "HL7",
+        "Epic"
+      ],
+      "objective_only_skills": []
+    }
+  ],
+  "jobs": [
+    {
+      "id": "J01",
+      "file": "jobs/J01.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Junior Python Backend Developer\nRequired: Python, Django or FastAPI, PostgreSQL.\nPreferred: Docker, Git.",
+      "expected_job_title": "Junior Python Backend Developer",
+      "expected_required_skills": [
+        "Python",
+        "Django OR FastAPI",
+        "PostgreSQL"
+      ],
+      "expected_preferred_skills": [
+        "Docker",
+        "Git"
+      ]
+    },
+    {
+      "id": "J02",
+      "file": "jobs/J02.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Full Stack React Engineer\nRequired: React, TypeScript, Node.js.\nPreferred: Next.js, GraphQL.",
+      "expected_job_title": "Full Stack React Engineer",
+      "expected_required_skills": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "expected_preferred_skills": [
+        "Next.js",
+        "GraphQL"
+      ]
+    },
+    {
+      "id": "J03",
+      "file": "jobs/J03.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "About Horizon Tech: We provide commuter stipends and ergonomic desks.\nRole: Staff Java Platform Engineer\nRequired: Java, Spring Boot, PostgreSQL, Kafka.\nPreferred: Redis, gRPC.",
+      "expected_job_title": "Staff Java Platform Engineer",
+      "expected_required_skills": [
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "Kafka"
+      ],
+      "expected_preferred_skills": [
+        "Redis",
+        "gRPC"
+      ]
+    },
+    {
+      "id": "J04",
+      "file": "jobs/J04.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Enterprise .NET Developer\nRequired: C#, ASP.NET, .NET, SQL.\nPreferred: Azure, Docker.",
+      "expected_job_title": "Enterprise .NET Developer",
+      "expected_required_skills": [
+        "C#",
+        "ASP.NET",
+        ".NET",
+        "SQL"
+      ],
+      "expected_preferred_skills": [
+        "Azure",
+        "Docker"
+      ]
+    },
+    {
+      "id": "J05",
+      "file": "jobs/J05.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Web UI Fresher\nRequired: HTML, CSS, Git.\nPreferred: Python, Django.",
+      "expected_job_title": "Web UI Fresher",
+      "expected_required_skills": [
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "expected_preferred_skills": [
+        "Python",
+        "Django"
+      ]
+    },
+    {
+      "id": "J06",
+      "file": "jobs/J06.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Systems Backend Engineer\nRequired: Go or Rust, Docker, Linux.\nPreferred: Kafka, PostgreSQL.",
+      "expected_job_title": "Systems Backend Engineer",
+      "expected_required_skills": [
+        "Go OR Rust",
+        "Docker",
+        "Linux"
+      ],
+      "expected_preferred_skills": [
+        "Kafka",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "J07",
+      "file": "jobs/J07.txt",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "SOC Analyst\nRequired: SIEM or Splunk, Incident Response, Linux.\nPreferred: Python, Wireshark.",
+      "expected_job_title": "SOC Analyst",
+      "expected_required_skills": [
+        "SIEM OR Splunk",
+        "Incident Response",
+        "Linux"
+      ],
+      "expected_preferred_skills": [
+        "Python",
+        "Wireshark"
+      ]
+    },
+    {
+      "id": "J08",
+      "file": "jobs/J08.txt",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Application Security Engineer\nRequired: OWASP, Penetration Testing, Burp Suite, REST APIs.\nPreferred: Python, CI/CD.",
+      "expected_job_title": "Application Security Engineer",
+      "expected_required_skills": [
+        "OWASP",
+        "Penetration Testing",
+        "Burp Suite",
+        "REST APIs"
+      ],
+      "expected_preferred_skills": [
+        "Python",
+        "CI/CD"
+      ]
+    },
+    {
+      "id": "J09",
+      "file": "jobs/J09.txt",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Cloud Security Architect\nRequired: AWS, IAM, Zero Trust, NIST.\nPreferred: ISO 27001, Terraform.",
+      "expected_job_title": "Cloud Security Architect",
+      "expected_required_skills": [
+        "AWS",
+        "IAM",
+        "Zero Trust",
+        "NIST"
+      ],
+      "expected_preferred_skills": [
+        "ISO 27001",
+        "Terraform"
+      ]
+    },
+    {
+      "id": "J10",
+      "file": "jobs/J10.txt",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Junior Network Security Analyst\nRequired: Nmap, Wireshark, Linux.\nPreferred: Metasploit, Python.",
+      "expected_job_title": "Junior Network Security Analyst",
+      "expected_required_skills": [
+        "Nmap",
+        "Wireshark",
+        "Linux"
+      ],
+      "expected_preferred_skills": [
+        "Metasploit",
+        "Python"
+      ]
+    },
+    {
+      "id": "J11",
+      "file": "jobs/J11.txt",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Junior Data Scientist\nRequired: Python, Pandas, Scikit-learn.\nPreferred: NumPy, XGBoost.",
+      "expected_job_title": "Junior Data Scientist",
+      "expected_required_skills": [
+        "Python",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "expected_preferred_skills": [
+        "NumPy",
+        "XGBoost"
+      ]
+    },
+    {
+      "id": "J12",
+      "file": "jobs/J12.txt",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Analytics Engineer\nRequired: SQL, dbt, Snowflake.\nPreferred: Airflow, Power BI or Tableau.",
+      "expected_job_title": "Analytics Engineer",
+      "expected_required_skills": [
+        "SQL",
+        "dbt",
+        "Snowflake"
+      ],
+      "expected_preferred_skills": [
+        "Airflow",
+        "Power BI OR Tableau"
+      ]
+    },
+    {
+      "id": "J13",
+      "file": "jobs/J13.txt",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Applied Machine Learning Engineer\nRequired: PyTorch or TensorFlow, Docker, Python.\nPreferred: MLflow, PostgreSQL.",
+      "expected_job_title": "Applied Machine Learning Engineer",
+      "expected_required_skills": [
+        "PyTorch OR TensorFlow",
+        "Docker",
+        "Python"
+      ],
+      "expected_preferred_skills": [
+        "MLflow",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "J14",
+      "file": "jobs/J14.txt",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Business Intelligence Analyst\nRequired: SQL, Power BI or Tableau.\nPreferred: Pandas, Python.",
+      "expected_job_title": "Business Intelligence Analyst",
+      "expected_required_skills": [
+        "SQL",
+        "Power BI OR Tableau"
+      ],
+      "expected_preferred_skills": [
+        "Pandas",
+        "Python"
+      ]
+    },
+    {
+      "id": "J15",
+      "file": "jobs/J15.txt",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Big Data Platform Engineer\nRequired: Spark, Airflow, Python, SQL.\nPreferred: Snowflake, AWS.",
+      "expected_job_title": "Big Data Platform Engineer",
+      "expected_required_skills": [
+        "Spark",
+        "Airflow",
+        "Python",
+        "SQL"
+      ],
+      "expected_preferred_skills": [
+        "Snowflake",
+        "AWS"
+      ]
+    },
+    {
+      "id": "J16",
+      "file": "jobs/J16.txt",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "AWS Cloud Infrastructure Engineer\nRequired: AWS, Terraform, Linux.\nPreferred: CloudFormation, Kubernetes.",
+      "expected_job_title": "AWS Cloud Infrastructure Engineer",
+      "expected_required_skills": [
+        "AWS",
+        "Terraform",
+        "Linux"
+      ],
+      "expected_preferred_skills": [
+        "CloudFormation",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "J17",
+      "file": "jobs/J17.txt",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Multi-Cloud Platform Architect\nRequired: AWS or Azure or GCP, Terraform, Kubernetes.\nPreferred: Docker, PostgreSQL.",
+      "expected_job_title": "Multi-Cloud Platform Architect",
+      "expected_required_skills": [
+        "AWS",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "expected_preferred_skills": [
+        "Docker",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "J18",
+      "file": "jobs/J18.txt",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Junior Cloud Support Engineer\nRequired: Azure or AWS, Linux, Docker.\nPreferred: Python, Terraform.",
+      "expected_job_title": "Junior Cloud Support Engineer",
+      "expected_required_skills": [
+        "Azure OR AWS",
+        "Linux",
+        "Docker"
+      ],
+      "expected_preferred_skills": [
+        "Python",
+        "Terraform"
+      ]
+    },
+    {
+      "id": "J19",
+      "file": "jobs/J19.txt",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "GCP Kubernetes Engineer\nRequired: GCP, Kubernetes, Helm.\nPreferred: Prometheus, Terraform.",
+      "expected_job_title": "GCP Kubernetes Engineer",
+      "expected_required_skills": [
+        "GCP",
+        "Kubernetes",
+        "Helm"
+      ],
+      "expected_preferred_skills": [
+        "Prometheus",
+        "Terraform"
+      ]
+    },
+    {
+      "id": "J20",
+      "file": "jobs/J20.txt",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Build & Release Engineer\nRequired: CI/CD, Jenkins or GitHub Actions, Docker.\nPreferred: Git, Linux.",
+      "expected_job_title": "Build & Release Engineer",
+      "expected_required_skills": [
+        "CI/CD",
+        "Jenkins OR GitHub Actions",
+        "Docker"
+      ],
+      "expected_preferred_skills": [
+        "Git",
+        "Linux"
+      ]
+    },
+    {
+      "id": "J21",
+      "file": "jobs/J21.txt",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Site Reliability Engineer\nRequired: Kubernetes, Prometheus, Grafana, Terraform.\nPreferred: ArgoCD, Helm.",
+      "expected_job_title": "Site Reliability Engineer",
+      "expected_required_skills": [
+        "Kubernetes",
+        "Prometheus",
+        "Grafana",
+        "Terraform"
+      ],
+      "expected_preferred_skills": [
+        "ArgoCD",
+        "Helm"
+      ]
+    },
+    {
+      "id": "J22",
+      "file": "jobs/J22.txt",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Principal DevOps Architect\nRequired: Terraform, Ansible, Kubernetes, AWS.\nPreferred: GitHub Actions, Jenkins.",
+      "expected_job_title": "Principal DevOps Architect",
+      "expected_required_skills": [
+        "Terraform",
+        "Ansible",
+        "Kubernetes",
+        "AWS"
+      ],
+      "expected_preferred_skills": [
+        "GitHub Actions",
+        "Jenkins"
+      ]
+    },
+    {
+      "id": "J23",
+      "file": "jobs/J23.txt",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "GitOps Platform Engineer\nRequired: ArgoCD, Helm, Kubernetes.\nPreferred: Azure, Terraform.",
+      "expected_job_title": "GitOps Platform Engineer",
+      "expected_required_skills": [
+        "ArgoCD",
+        "Helm",
+        "Kubernetes"
+      ],
+      "expected_preferred_skills": [
+        "Azure",
+        "Terraform"
+      ]
+    },
+    {
+      "id": "J24",
+      "file": "jobs/J24.txt",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Business Systems Analyst\nRequired: Salesforce, CRM, SQL.\nPreferred: Agile, JIRA.",
+      "expected_job_title": "Business Systems Analyst",
+      "expected_required_skills": [
+        "Salesforce",
+        "CRM",
+        "SQL"
+      ],
+      "expected_preferred_skills": [
+        "Agile",
+        "JIRA"
+      ]
+    },
+    {
+      "id": "J25",
+      "file": "jobs/J25.txt",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Financial & Revenue Analyst\nRequired: Excel, SQL, Financial Modeling.\nPreferred: Power BI or Tableau.",
+      "expected_job_title": "Financial & Revenue Analyst",
+      "expected_required_skills": [
+        "Excel",
+        "SQL",
+        "Financial Modeling"
+      ],
+      "expected_preferred_skills": [
+        "Power BI OR Tableau"
+      ]
+    },
+    {
+      "id": "J26",
+      "file": "jobs/J26.txt",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Agile Program Lead\nRequired: Agile, Scrum, JIRA, Stakeholder Management.\nPreferred: SAP, Salesforce.",
+      "expected_job_title": "Agile Program Lead",
+      "expected_required_skills": [
+        "Agile",
+        "Scrum",
+        "JIRA",
+        "Stakeholder Management"
+      ],
+      "expected_preferred_skills": [
+        "SAP",
+        "Salesforce"
+      ]
+    },
+    {
+      "id": "J27",
+      "file": "jobs/J27.txt",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Clinical Informatics Analyst\nRequired: EHR, Epic, HIPAA.\nPreferred: ICD-10, SQL.",
+      "expected_job_title": "Clinical Informatics Analyst",
+      "expected_required_skills": [
+        "EHR",
+        "Epic",
+        "HIPAA"
+      ],
+      "expected_preferred_skills": [
+        "ICD-10",
+        "SQL"
+      ]
+    },
+    {
+      "id": "J28",
+      "file": "jobs/J28.txt",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Healthcare Interoperability Engineer\nRequired: HL7, FHIR, EHR, HIPAA.\nPreferred: Python, PostgreSQL.",
+      "expected_job_title": "Healthcare Interoperability Engineer",
+      "expected_required_skills": [
+        "HL7",
+        "FHIR",
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_preferred_skills": [
+        "Python",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "J29",
+      "file": "jobs/J29.txt",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Registered Nurse - Emergency Department\nRequired: Patient Care, Emergency Triage, EHR, HIPAA.\nPreferred: Clinical Trials, Epic.",
+      "expected_job_title": "Registered Nurse - Emergency Department",
+      "expected_required_skills": [
+        "Patient Care",
+        "Emergency Triage",
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_preferred_skills": [
+        "Clinical Trials",
+        "Epic"
+      ]
+    },
+    {
+      "id": "J30",
+      "file": "jobs/J30.txt",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Healthcare Data Compliance Specialist\nRequired: HIPAA, ICD-10, SQL.\nPreferred: EHR, Meditech.",
+      "expected_job_title": "Healthcare Data Compliance Specialist",
+      "expected_required_skills": [
+        "HIPAA",
+        "ICD-10",
+        "SQL"
+      ],
+      "expected_preferred_skills": [
+        "EHR",
+        "Meditech"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "P001",
+      "resume_id": "R01",
+      "job_id": "J01",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Python",
+        "Django OR FastAPI",
+        "PostgreSQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Git"
+      ],
+      "expected_missing_preferred": [
+        "Docker"
+      ]
+    },
+    {
+      "pair_id": "P002",
+      "resume_id": "R01",
+      "job_id": "J02",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Next.js",
+        "GraphQL"
+      ]
+    },
+    {
+      "pair_id": "P003",
+      "resume_id": "R01",
+      "job_id": "J06",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Go OR Rust",
+        "Docker",
+        "Linux"
+      ],
+      "expected_matched_preferred": [
+        "PostgreSQL"
+      ],
+      "expected_missing_preferred": [
+        "Kafka"
+      ]
+    },
+    {
+      "pair_id": "P004",
+      "resume_id": "R02",
+      "job_id": "J02",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Next.js",
+        "GraphQL"
+      ]
+    },
+    {
+      "pair_id": "P005",
+      "resume_id": "R02",
+      "job_id": "J03",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "PostgreSQL"
+      ],
+      "expected_missing_required": [
+        "Java",
+        "Spring Boot",
+        "Kafka"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Redis",
+        "gRPC"
+      ]
+    },
+    {
+      "pair_id": "P006",
+      "resume_id": "R02",
+      "job_id": "J13",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "software",
+      "job_domain": "data_science",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Docker",
+        "Python"
+      ],
+      "expected_missing_required": [
+        "PyTorch OR TensorFlow"
+      ],
+      "expected_matched_preferred": [
+        "PostgreSQL"
+      ],
+      "expected_missing_preferred": [
+        "MLflow"
+      ]
+    },
+    {
+      "pair_id": "P007",
+      "resume_id": "R03",
+      "job_id": "J03",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "PostgreSQL"
+      ],
+      "expected_missing_required": [
+        "Java",
+        "Spring Boot",
+        "Kafka"
+      ],
+      "expected_matched_preferred": [
+        "Redis"
+      ],
+      "expected_missing_preferred": [
+        "gRPC"
+      ]
+    },
+    {
+      "pair_id": "P008",
+      "resume_id": "R03",
+      "job_id": "J04",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "C#",
+        "ASP.NET",
+        ".NET",
+        "SQL"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Azure",
+        "Docker"
+      ]
+    },
+    {
+      "pair_id": "P009",
+      "resume_id": "R03",
+      "job_id": "J20",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "devops",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "CI/CD",
+        "Jenkins OR GitHub Actions",
+        "Docker"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Git",
+        "Linux"
+      ]
+    },
+    {
+      "pair_id": "P010",
+      "resume_id": "R04",
+      "job_id": "J04",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "C#",
+        "ASP.NET",
+        ".NET",
+        "SQL"
+      ],
+      "expected_matched_preferred": [
+        "Docker"
+      ],
+      "expected_missing_preferred": [
+        "Azure"
+      ]
+    },
+    {
+      "pair_id": "P011",
+      "resume_id": "R04",
+      "job_id": "J05",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Django"
+      ]
+    },
+    {
+      "pair_id": "P012",
+      "resume_id": "R04",
+      "job_id": "J27",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "EHR",
+        "Epic",
+        "HIPAA"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ICD-10",
+        "SQL"
+      ]
+    },
+    {
+      "pair_id": "P013",
+      "resume_id": "R05",
+      "job_id": "J05",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Git"
+      ],
+      "expected_missing_required": [
+        "HTML",
+        "CSS"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Python",
+        "Django"
+      ]
+    },
+    {
+      "pair_id": "P014",
+      "resume_id": "R05",
+      "job_id": "J06",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Docker"
+      ],
+      "expected_missing_required": [
+        "Go OR Rust",
+        "Linux"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Kafka",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P015",
+      "resume_id": "R05",
+      "job_id": "J04",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "C#",
+        "ASP.NET",
+        ".NET",
+        "SQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Azure",
+        "Docker"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P016",
+      "resume_id": "R06",
+      "job_id": "J06",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Go OR Rust",
+        "Docker",
+        "Linux"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Kafka",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P017",
+      "resume_id": "R06",
+      "job_id": "J01",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Python",
+        "Django OR FastAPI"
+      ],
+      "expected_missing_required": [
+        "PostgreSQL"
+      ],
+      "expected_matched_preferred": [
+        "Git"
+      ],
+      "expected_missing_preferred": [
+        "Docker"
+      ]
+    },
+    {
+      "pair_id": "P018",
+      "resume_id": "R06",
+      "job_id": "J11",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "data_science",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Python"
+      ],
+      "expected_missing_required": [
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "NumPy",
+        "XGBoost"
+      ]
+    },
+    {
+      "pair_id": "P019",
+      "resume_id": "R07",
+      "job_id": "J01",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Python",
+        "Django OR FastAPI",
+        "PostgreSQL"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Docker",
+        "Git"
+      ]
+    },
+    {
+      "pair_id": "P020",
+      "resume_id": "R07",
+      "job_id": "J02",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "React"
+      ],
+      "expected_missing_required": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "expected_matched_preferred": [
+        "Next.js",
+        "GraphQL"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P021",
+      "resume_id": "R07",
+      "job_id": "J18",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "software",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Azure OR AWS",
+        "Linux",
+        "Docker"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Python",
+        "Terraform"
+      ]
+    },
+    {
+      "pair_id": "P022",
+      "resume_id": "R08",
+      "job_id": "J02",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Next.js",
+        "GraphQL"
+      ]
+    },
+    {
+      "pair_id": "P023",
+      "resume_id": "R08",
+      "job_id": "J03",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "Kafka"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Redis",
+        "gRPC"
+      ]
+    },
+    {
+      "pair_id": "P024",
+      "resume_id": "R08",
+      "job_id": "J25",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Excel",
+        "SQL",
+        "Financial Modeling"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Power BI OR Tableau"
+      ]
+    },
+    {
+      "pair_id": "P025",
+      "resume_id": "R09",
+      "job_id": "J03",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "PostgreSQL"
+      ],
+      "expected_missing_required": [
+        "Java",
+        "Spring Boot",
+        "Kafka"
+      ],
+      "expected_matched_preferred": [
+        "Redis"
+      ],
+      "expected_missing_preferred": [
+        "gRPC"
+      ]
+    },
+    {
+      "pair_id": "P026",
+      "resume_id": "R09",
+      "job_id": "J04",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "C#",
+        "ASP.NET",
+        ".NET",
+        "SQL"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Azure",
+        "Docker"
+      ]
+    },
+    {
+      "pair_id": "P027",
+      "resume_id": "R09",
+      "job_id": "J02",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Next.js",
+        "GraphQL"
+      ]
+    },
+    {
+      "pair_id": "P028",
+      "resume_id": "R10",
+      "job_id": "J04",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "C#",
+        "ASP.NET",
+        ".NET",
+        "SQL"
+      ],
+      "expected_matched_preferred": [
+        "Docker"
+      ],
+      "expected_missing_preferred": [
+        "Azure"
+      ]
+    },
+    {
+      "pair_id": "P029",
+      "resume_id": "R10",
+      "job_id": "J05",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Django"
+      ]
+    },
+    {
+      "pair_id": "P030",
+      "resume_id": "R10",
+      "job_id": "J09",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "AWS",
+        "IAM",
+        "Zero Trust",
+        "NIST"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ISO 27001",
+        "Terraform"
+      ]
+    },
+    {
+      "pair_id": "P031",
+      "resume_id": "R11",
+      "job_id": "J09",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "AWS",
+        "IAM",
+        "Zero Trust",
+        "NIST"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ISO 27001",
+        "Terraform"
+      ]
+    },
+    {
+      "pair_id": "P032",
+      "resume_id": "R11",
+      "job_id": "J10",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Nmap",
+        "Wireshark",
+        "Linux"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Metasploit"
+      ]
+    },
+    {
+      "pair_id": "P033",
+      "resume_id": "R12",
+      "job_id": "J10",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Linux"
+      ],
+      "expected_missing_required": [
+        "Nmap",
+        "Wireshark"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Metasploit",
+        "Python"
+      ]
+    },
+    {
+      "pair_id": "P034",
+      "resume_id": "R12",
+      "job_id": "J07",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SIEM OR Splunk",
+        "Incident Response",
+        "Linux"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Python",
+        "Wireshark"
+      ]
+    },
+    {
+      "pair_id": "P035",
+      "resume_id": "R13",
+      "job_id": "J07",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "SIEM OR Splunk",
+        "Incident Response",
+        "Linux"
+      ],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Wireshark"
+      ]
+    },
+    {
+      "pair_id": "P036",
+      "resume_id": "R13",
+      "job_id": "J08",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "OWASP",
+        "Penetration Testing",
+        "Burp Suite",
+        "REST APIs"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Python",
+        "CI/CD"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P037",
+      "resume_id": "R14",
+      "job_id": "J08",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "OWASP",
+        "Penetration Testing",
+        "Burp Suite",
+        "REST APIs"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Python",
+        "CI/CD"
+      ]
+    },
+    {
+      "pair_id": "P038",
+      "resume_id": "R14",
+      "job_id": "J09",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "AWS",
+        "IAM",
+        "Zero Trust",
+        "NIST"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "ISO 27001",
+        "Terraform"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P039",
+      "resume_id": "R15",
+      "job_id": "J09",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "AWS",
+        "IAM",
+        "Zero Trust",
+        "NIST"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ISO 27001",
+        "Terraform"
+      ]
+    },
+    {
+      "pair_id": "P040",
+      "resume_id": "R15",
+      "job_id": "J10",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Nmap",
+        "Wireshark",
+        "Linux"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Metasploit"
+      ],
+      "expected_missing_preferred": [
+        "Python"
+      ]
+    },
+    {
+      "pair_id": "P041",
+      "resume_id": "R16",
+      "job_id": "J10",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Nmap",
+        "Wireshark",
+        "Linux"
+      ],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Metasploit"
+      ]
+    },
+    {
+      "pair_id": "P042",
+      "resume_id": "R16",
+      "job_id": "J07",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "SIEM OR Splunk",
+        "Incident Response",
+        "Linux"
+      ],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Wireshark"
+      ]
+    },
+    {
+      "pair_id": "P043",
+      "resume_id": "R17",
+      "job_id": "J07",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SIEM OR Splunk",
+        "Incident Response",
+        "Linux"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Wireshark"
+      ]
+    },
+    {
+      "pair_id": "P044",
+      "resume_id": "R17",
+      "job_id": "J08",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "OWASP",
+        "Penetration Testing",
+        "Burp Suite",
+        "REST APIs"
+      ],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "CI/CD"
+      ]
+    },
+    {
+      "pair_id": "P045",
+      "resume_id": "R18",
+      "job_id": "J13",
+      "resume_format": "docx",
+      "experience_level": "fresher",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python"
+      ],
+      "expected_missing_required": [
+        "PyTorch OR TensorFlow",
+        "Docker"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "MLflow",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P046",
+      "resume_id": "R18",
+      "job_id": "J14",
+      "resume_format": "docx",
+      "experience_level": "fresher",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "SQL",
+        "Power BI OR Tableau"
+      ],
+      "expected_matched_preferred": [
+        "Pandas",
+        "Python"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P047",
+      "resume_id": "R19",
+      "job_id": "J14",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL",
+        "Power BI OR Tableau"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Pandas",
+        "Python"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P048",
+      "resume_id": "R19",
+      "job_id": "J15",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python",
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "Spark",
+        "Airflow"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Snowflake",
+        "AWS"
+      ]
+    },
+    {
+      "pair_id": "P049",
+      "resume_id": "R20",
+      "job_id": "J15",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Spark",
+        "Airflow",
+        "Python",
+        "SQL"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Snowflake",
+        "AWS"
+      ]
+    },
+    {
+      "pair_id": "P050",
+      "resume_id": "R20",
+      "job_id": "J11",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Scikit-learn"
+      ],
+      "expected_missing_required": [
+        "Python",
+        "Pandas"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "NumPy",
+        "XGBoost"
+      ]
+    },
+    {
+      "pair_id": "P051",
+      "resume_id": "R21",
+      "job_id": "J11",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python"
+      ],
+      "expected_missing_required": [
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "NumPy",
+        "XGBoost"
+      ]
+    },
+    {
+      "pair_id": "P052",
+      "resume_id": "R21",
+      "job_id": "J12",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "dbt",
+        "Snowflake"
+      ],
+      "expected_missing_required": [
+        "SQL"
+      ],
+      "expected_matched_preferred": [
+        "Airflow"
+      ],
+      "expected_missing_preferred": [
+        "Power BI OR Tableau"
+      ]
+    },
+    {
+      "pair_id": "P053",
+      "resume_id": "R22",
+      "job_id": "J12",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "SQL",
+        "dbt",
+        "Snowflake"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Airflow",
+        "Power BI OR Tableau"
+      ]
+    },
+    {
+      "pair_id": "P054",
+      "resume_id": "R22",
+      "job_id": "J13",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "PyTorch OR TensorFlow",
+        "Python"
+      ],
+      "expected_missing_required": [
+        "Docker"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "MLflow",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P055",
+      "resume_id": "R23",
+      "job_id": "J13",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python"
+      ],
+      "expected_missing_required": [
+        "PyTorch OR TensorFlow",
+        "Docker"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "MLflow",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P056",
+      "resume_id": "R23",
+      "job_id": "J14",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL",
+        "Power BI OR Tableau"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Pandas"
+      ]
+    },
+    {
+      "pair_id": "P057",
+      "resume_id": "R24",
+      "job_id": "J14",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL",
+        "Power BI OR Tableau"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Pandas"
+      ],
+      "expected_missing_preferred": [
+        "Python"
+      ]
+    },
+    {
+      "pair_id": "P058",
+      "resume_id": "R24",
+      "job_id": "J15",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Spark",
+        "Airflow",
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "Python"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Snowflake",
+        "AWS"
+      ]
+    },
+    {
+      "pair_id": "P059",
+      "resume_id": "R25",
+      "job_id": "J15",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python"
+      ],
+      "expected_missing_required": [
+        "Spark",
+        "Airflow",
+        "SQL"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Snowflake",
+        "AWS"
+      ]
+    },
+    {
+      "pair_id": "P060",
+      "resume_id": "R25",
+      "job_id": "J11",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "NumPy",
+        "XGBoost"
+      ]
+    },
+    {
+      "pair_id": "P061",
+      "resume_id": "R26",
+      "job_id": "J17",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "AWS",
+        "Terraform"
+      ],
+      "expected_missing_required": [
+        "Kubernetes"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Docker",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P062",
+      "resume_id": "R26",
+      "job_id": "J18",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Azure OR AWS",
+        "Linux"
+      ],
+      "expected_missing_required": [
+        "Docker"
+      ],
+      "expected_matched_preferred": [
+        "Terraform"
+      ],
+      "expected_missing_preferred": [
+        "Python"
+      ]
+    },
+    {
+      "pair_id": "P063",
+      "resume_id": "R27",
+      "job_id": "J18",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Azure OR AWS",
+        "Docker"
+      ],
+      "expected_missing_required": [
+        "Linux"
+      ],
+      "expected_matched_preferred": [
+        "Python"
+      ],
+      "expected_missing_preferred": [
+        "Terraform"
+      ]
+    },
+    {
+      "pair_id": "P064",
+      "resume_id": "R27",
+      "job_id": "J19",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "GCP",
+        "Kubernetes",
+        "Helm"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Prometheus",
+        "Terraform"
+      ]
+    },
+    {
+      "pair_id": "P065",
+      "resume_id": "R28",
+      "job_id": "J19",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Kubernetes"
+      ],
+      "expected_missing_required": [
+        "GCP",
+        "Helm"
+      ],
+      "expected_matched_preferred": [
+        "Terraform"
+      ],
+      "expected_missing_preferred": [
+        "Prometheus"
+      ]
+    },
+    {
+      "pair_id": "P066",
+      "resume_id": "R28",
+      "job_id": "J16",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "AWS",
+        "Terraform"
+      ],
+      "expected_missing_required": [
+        "Linux"
+      ],
+      "expected_matched_preferred": [
+        "CloudFormation",
+        "Kubernetes"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P067",
+      "resume_id": "R29",
+      "job_id": "J16",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "AWS",
+        "Terraform"
+      ],
+      "expected_missing_required": [
+        "Linux"
+      ],
+      "expected_matched_preferred": [
+        "Kubernetes"
+      ],
+      "expected_missing_preferred": [
+        "CloudFormation"
+      ]
+    },
+    {
+      "pair_id": "P068",
+      "resume_id": "R29",
+      "job_id": "J17",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "AWS",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Docker",
+        "PostgreSQL"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P069",
+      "resume_id": "R30",
+      "job_id": "J17",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Terraform",
+        "Kubernetes"
+      ],
+      "expected_missing_required": [
+        "AWS"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Docker",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P070",
+      "resume_id": "R30",
+      "job_id": "J18",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Linux"
+      ],
+      "expected_missing_required": [
+        "Azure OR AWS",
+        "Docker"
+      ],
+      "expected_matched_preferred": [
+        "Python",
+        "Terraform"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P071",
+      "resume_id": "R31",
+      "job_id": "J18",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Azure OR AWS",
+        "Linux"
+      ],
+      "expected_missing_required": [
+        "Docker"
+      ],
+      "expected_matched_preferred": [
+        "Terraform"
+      ],
+      "expected_missing_preferred": [
+        "Python"
+      ]
+    },
+    {
+      "pair_id": "P072",
+      "resume_id": "R31",
+      "job_id": "J19",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "GCP",
+        "Kubernetes",
+        "Helm"
+      ],
+      "expected_matched_preferred": [
+        "Terraform"
+      ],
+      "expected_missing_preferred": [
+        "Prometheus"
+      ]
+    },
+    {
+      "pair_id": "P073",
+      "resume_id": "R32",
+      "job_id": "J19",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "GCP",
+        "Kubernetes",
+        "Helm"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Prometheus",
+        "Terraform"
+      ]
+    },
+    {
+      "pair_id": "P074",
+      "resume_id": "R32",
+      "job_id": "J16",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "AWS",
+        "Linux"
+      ],
+      "expected_missing_required": [
+        "Terraform"
+      ],
+      "expected_matched_preferred": [
+        "CloudFormation"
+      ],
+      "expected_missing_preferred": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "pair_id": "P075",
+      "resume_id": "R33",
+      "job_id": "J20",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Jenkins OR GitHub Actions",
+        "Docker"
+      ],
+      "expected_missing_required": [
+        "CI/CD"
+      ],
+      "expected_matched_preferred": [
+        "Linux"
+      ],
+      "expected_missing_preferred": [
+        "Git"
+      ]
+    },
+    {
+      "pair_id": "P076",
+      "resume_id": "R33",
+      "job_id": "J21",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Kubernetes",
+        "Prometheus",
+        "Grafana",
+        "Terraform"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ArgoCD",
+        "Helm"
+      ]
+    },
+    {
+      "pair_id": "P077",
+      "resume_id": "R34",
+      "job_id": "J21",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Kubernetes",
+        "Prometheus",
+        "Grafana",
+        "Terraform"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ArgoCD",
+        "Helm"
+      ]
+    },
+    {
+      "pair_id": "P078",
+      "resume_id": "R34",
+      "job_id": "J22",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Terraform",
+        "Ansible",
+        "Kubernetes",
+        "AWS"
+      ],
+      "expected_matched_preferred": [
+        "Jenkins"
+      ],
+      "expected_missing_preferred": [
+        "GitHub Actions"
+      ]
+    },
+    {
+      "pair_id": "P079",
+      "resume_id": "R35",
+      "job_id": "J22",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Terraform",
+        "Kubernetes",
+        "AWS"
+      ],
+      "expected_missing_required": [
+        "Ansible"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "GitHub Actions",
+        "Jenkins"
+      ]
+    },
+    {
+      "pair_id": "P080",
+      "resume_id": "R35",
+      "job_id": "J23",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "ArgoCD",
+        "Helm",
+        "Kubernetes"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Terraform"
+      ],
+      "expected_missing_preferred": [
+        "Azure"
+      ]
+    },
+    {
+      "pair_id": "P081",
+      "resume_id": "R36",
+      "job_id": "J23",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Kubernetes"
+      ],
+      "expected_missing_required": [
+        "ArgoCD",
+        "Helm"
+      ],
+      "expected_matched_preferred": [
+        "Terraform"
+      ],
+      "expected_missing_preferred": [
+        "Azure"
+      ]
+    },
+    {
+      "pair_id": "P082",
+      "resume_id": "R36",
+      "job_id": "J20",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Jenkins OR GitHub Actions"
+      ],
+      "expected_missing_required": [
+        "CI/CD",
+        "Docker"
+      ],
+      "expected_matched_preferred": [
+        "Linux"
+      ],
+      "expected_missing_preferred": [
+        "Git"
+      ]
+    },
+    {
+      "pair_id": "P083",
+      "resume_id": "R37",
+      "job_id": "J20",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "CI/CD",
+        "Jenkins OR GitHub Actions",
+        "Docker"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Git",
+        "Linux"
+      ]
+    },
+    {
+      "pair_id": "P084",
+      "resume_id": "R37",
+      "job_id": "J21",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Kubernetes",
+        "Prometheus",
+        "Grafana",
+        "Terraform"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ArgoCD",
+        "Helm"
+      ]
+    },
+    {
+      "pair_id": "P085",
+      "resume_id": "R38",
+      "job_id": "J21",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Prometheus",
+        "Terraform"
+      ],
+      "expected_missing_required": [
+        "Kubernetes",
+        "Grafana"
+      ],
+      "expected_matched_preferred": [
+        "ArgoCD",
+        "Helm"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P086",
+      "resume_id": "R38",
+      "job_id": "J22",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Terraform"
+      ],
+      "expected_missing_required": [
+        "Ansible",
+        "Kubernetes",
+        "AWS"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "GitHub Actions",
+        "Jenkins"
+      ]
+    },
+    {
+      "pair_id": "P087",
+      "resume_id": "R39",
+      "job_id": "J26",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Agile",
+        "Scrum",
+        "JIRA",
+        "Stakeholder Management"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "SAP",
+        "Salesforce"
+      ]
+    },
+    {
+      "pair_id": "P088",
+      "resume_id": "R39",
+      "job_id": "J24",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "Salesforce",
+        "CRM"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Agile",
+        "JIRA"
+      ]
+    },
+    {
+      "pair_id": "P089",
+      "resume_id": "R40",
+      "job_id": "J24",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Salesforce",
+        "CRM"
+      ],
+      "expected_missing_required": [
+        "SQL"
+      ],
+      "expected_matched_preferred": [
+        "Agile",
+        "JIRA"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P090",
+      "resume_id": "R40",
+      "job_id": "J25",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Excel",
+        "SQL",
+        "Financial Modeling"
+      ],
+      "expected_matched_preferred": [
+        "Power BI OR Tableau"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P091",
+      "resume_id": "R41",
+      "job_id": "J25",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Excel",
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "Financial Modeling"
+      ],
+      "expected_matched_preferred": [
+        "Power BI OR Tableau"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P092",
+      "resume_id": "R41",
+      "job_id": "J26",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Scrum",
+        "JIRA"
+      ],
+      "expected_missing_required": [
+        "Agile",
+        "Stakeholder Management"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "SAP",
+        "Salesforce"
+      ]
+    },
+    {
+      "pair_id": "P093",
+      "resume_id": "R42",
+      "job_id": "J26",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Stakeholder Management"
+      ],
+      "expected_missing_required": [
+        "Agile",
+        "Scrum",
+        "JIRA"
+      ],
+      "expected_matched_preferred": [
+        "SAP",
+        "Salesforce"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P094",
+      "resume_id": "R42",
+      "job_id": "J24",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Salesforce",
+        "CRM",
+        "SQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Agile",
+        "JIRA"
+      ]
+    },
+    {
+      "pair_id": "P095",
+      "resume_id": "R43",
+      "job_id": "J24",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Salesforce",
+        "CRM",
+        "SQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Agile",
+        "JIRA"
+      ]
+    },
+    {
+      "pair_id": "P096",
+      "resume_id": "R43",
+      "job_id": "J25",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "Excel",
+        "Financial Modeling"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Power BI OR Tableau"
+      ]
+    },
+    {
+      "pair_id": "P097",
+      "resume_id": "R44",
+      "job_id": "J25",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Excel",
+        "SQL",
+        "Financial Modeling"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Power BI OR Tableau"
+      ]
+    },
+    {
+      "pair_id": "P098",
+      "resume_id": "R44",
+      "job_id": "J26",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Agile",
+        "Scrum",
+        "JIRA",
+        "Stakeholder Management"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "SAP",
+        "Salesforce"
+      ]
+    },
+    {
+      "pair_id": "P099",
+      "resume_id": "R45",
+      "job_id": "J27",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "Epic"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ICD-10",
+        "SQL"
+      ]
+    },
+    {
+      "pair_id": "P100",
+      "resume_id": "R45",
+      "job_id": "J28",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "HL7",
+        "FHIR"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Python",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P101",
+      "resume_id": "R46",
+      "job_id": "J28",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "HL7",
+        "FHIR"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Python",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P102",
+      "resume_id": "R46",
+      "job_id": "J29",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "Patient Care",
+        "Emergency Triage"
+      ],
+      "expected_matched_preferred": [
+        "Epic"
+      ],
+      "expected_missing_preferred": [
+        "Clinical Trials"
+      ]
+    },
+    {
+      "pair_id": "P103",
+      "resume_id": "R47",
+      "job_id": "J29",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "Patient Care",
+        "Emergency Triage"
+      ],
+      "expected_matched_preferred": [
+        "Epic"
+      ],
+      "expected_missing_preferred": [
+        "Clinical Trials"
+      ]
+    },
+    {
+      "pair_id": "P104",
+      "resume_id": "R47",
+      "job_id": "J30",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "ICD-10",
+        "SQL"
+      ],
+      "expected_matched_preferred": [
+        "EHR"
+      ],
+      "expected_missing_preferred": [
+        "Meditech"
+      ]
+    },
+    {
+      "pair_id": "P105",
+      "resume_id": "R48",
+      "job_id": "J30",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "ICD-10",
+        "SQL"
+      ],
+      "expected_matched_preferred": [
+        "EHR"
+      ],
+      "expected_missing_preferred": [
+        "Meditech"
+      ]
+    },
+    {
+      "pair_id": "P106",
+      "resume_id": "R48",
+      "job_id": "J27",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "EHR",
+        "Epic",
+        "HIPAA"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ICD-10",
+        "SQL"
+      ]
+    },
+    {
+      "pair_id": "P107",
+      "resume_id": "R49",
+      "job_id": "J27",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "Epic"
+      ],
+      "expected_matched_preferred": [
+        "ICD-10",
+        "SQL"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "P108",
+      "resume_id": "R49",
+      "job_id": "J28",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "HL7",
+        "FHIR"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Python",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P109",
+      "resume_id": "R50",
+      "job_id": "J28",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "HL7",
+        "FHIR",
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Python",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "pair_id": "P110",
+      "resume_id": "R50",
+      "job_id": "J29",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "EHR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "Patient Care",
+        "Emergency Triage"
+      ],
+      "expected_matched_preferred": [
+        "Epic"
+      ],
+      "expected_missing_preferred": [
+        "Clinical Trials"
+      ]
+    }
+  ]
+}

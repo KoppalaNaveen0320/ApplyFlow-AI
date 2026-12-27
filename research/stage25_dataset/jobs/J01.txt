@@ -1,0 +1,3 @@
+Junior Python Backend Developer
+Required: Python, Django or FastAPI, PostgreSQL.
+Preferred: Docker, Git.

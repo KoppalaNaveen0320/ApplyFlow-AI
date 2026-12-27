@@ -1,0 +1,4 @@
+Applicant H20 - Junior Release Engineer
+Experience:
+- Release Specialist, FastBuild (2024-2026): Maintained Jenkins CI/CD jobs, Git branching, and Podman containers.
+Technical Skills: Linux, Docker.

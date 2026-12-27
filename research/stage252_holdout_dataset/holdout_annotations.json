@@ -1,0 +1,2698 @@
+{
+  "dataset_name": "ApplyFlow AI Stage 2.5.2 Independent Holdout Dataset",
+  "privacy_note": "100% synthetic holdout resumes and JDs containing zero PII; disjoint from Stage 2.5.",
+  "counts": {
+    "resumes": 30,
+    "jobs": 20,
+    "pairs": 65,
+    "formats": {
+      "txt": 10,
+      "pdf": 10,
+      "docx": 10
+    },
+    "experience_levels": {
+      "fresher": 7,
+      "entry-level": 7,
+      "intermediate": 8,
+      "experienced": 8
+    },
+    "domains": {
+      "software": 5,
+      "cybersecurity": 4,
+      "data_science": 5,
+      "cloud": 4,
+      "devops": 4,
+      "business": 4,
+      "healthcare": 4
+    }
+  },
+  "resumes": [
+    {
+      "id": "H01",
+      "file": "resumes/H01.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Applicant H01 - Computer Science Honors Graduate\nCareer Objective: Aspiring to explore Go and Kubernetes at scale.\nAcademic Projects:\n- Campus Scheduler: Developed REST API endpoints with Python and FastAPI over Postgres.\n- Quiz Portal: Built HTML, CSS, and Git managed workflows.",
+      "expected_candidate_skills": [
+        "REST API",
+        "Python",
+        "FastAPI",
+        "Postgres",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "in_stage251_vocab_skills": [
+        "REST API",
+        "Python",
+        "FastAPI",
+        "Postgres",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": [
+        "Go",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "H02",
+      "file": "resumes/H02.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Applicant H02 - Associate Application Developer\nExperience:\n- Software Intern, BlueRidge Labs (2025): Shipped Django services, SQLite queries, and Redis caching.\nTechnical Skills: Python, Docker, Git.",
+      "expected_candidate_skills": [
+        "Django",
+        "SQLite",
+        "Redis",
+        "Python",
+        "Docker",
+        "Git"
+      ],
+      "in_stage251_vocab_skills": [
+        "Django",
+        "SQLite",
+        "Redis",
+        "Python",
+        "Docker",
+        "Git"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H03",
+      "file": "resumes/H03.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Applicant H03 - Web Systems Specialist\nWork History:\n- Frontend Lead, PeakView (2023-2026): Delivered React and TypeScript dashboards on Next.js.\n- Backend Developer,PeakView (2021-2023): Maintained Node.js APIs, GraphQL endpoints, and MongoDB collections.",
+      "expected_candidate_skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "GraphQL",
+        "MongoDB"
+      ],
+      "in_stage251_vocab_skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "GraphQL",
+        "MongoDB"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H04",
+      "file": "resumes/H04.pdf",
+      "format": "pdf",
+      "experience_level": "experienced",
+      "domain": "software",
+      "length_bucket": "medium",
+      "raw_text": "Applicant H04 - Principal Distributed Engineer\nSummary: Architect with 10 years delivering low-latency services.\nWork History:\n1) Principal Engineer, NovaBank (2022-2026): Designed Java, Spring Boot, Kafka, and gRPC ledgers on PostgreSQL.\n2) Senior Engineer, StreamGrid (2018-2022): Built RabbitMQ workers, Docker containers, and Redis caches on Linux.\n3) Engineer, DataPort (2016-2018): Automated Python utilities and AWS deployments.",
+      "expected_candidate_skills": [
+        "Java",
+        "Spring Boot",
+        "Kafka",
+        "gRPC",
+        "PostgreSQL",
+        "RabbitMQ",
+        "Docker",
+        "Redis",
+        "Linux",
+        "Python",
+        "AWS"
+      ],
+      "in_stage251_vocab_skills": [
+        "Java",
+        "Spring Boot",
+        "Kafka",
+        "gRPC",
+        "PostgreSQL",
+        "RabbitMQ",
+        "Docker",
+        "Redis",
+        "Linux",
+        "Python",
+        "AWS"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H05",
+      "file": "resumes/H05.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Applicant H05 - Senior Systems & Enterprise Developer\nCareer Objective: Hoping to gain Rust and Airflow experience.\nWork History:\n1) Lead Developer, Vertex HealthTech (2021-2026): Engineered C#, .NET, ASP.NET, and SQL backends with Postman contract suites.\n2) Systems Engineer, CoreMetrics (2017-2021): Tuned C++ indexing daemons, Elasticsearch clusters, and CI/CD runners.",
+      "expected_candidate_skills": [
+        "C#",
+        ".NET",
+        "ASP.NET",
+        "SQL",
+        "Postman",
+        "C++",
+        "Elasticsearch",
+        "CI/CD"
+      ],
+      "in_stage251_vocab_skills": [
+        "C#",
+        ".NET",
+        "ASP.NET",
+        "SQL",
+        "C++",
+        "CI/CD"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Postman",
+        "Elasticsearch"
+      ],
+      "objective_only_skills": [
+        "Rust",
+        "Airflow"
+      ]
+    },
+    {
+      "id": "H06",
+      "file": "resumes/H06.docx",
+      "format": "docx",
+      "experience_level": "fresher",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Applicant H06 - Cyber Defense Graduate\nAcademic Projects:\n- Lab SOC Monitor: Investigated packet captures in Wireshark and port scans with Nmap on Linux.\n- Log Parser: Wrote Python triage scripts for OWASP Top 10 checks.",
+      "expected_candidate_skills": [
+        "Wireshark",
+        "Nmap",
+        "Linux",
+        "Python",
+        "OWASP"
+      ],
+      "in_stage251_vocab_skills": [
+        "Wireshark",
+        "Nmap",
+        "Linux",
+        "Python",
+        "OWASP"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H07",
+      "file": "resumes/H07.txt",
+      "format": "txt",
+      "experience_level": "entry-level",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Applicant H07 - Junior Security Operations Analyst\nExperience:\n- Security Analyst, ShieldGrid (2024-2026): Correlated SIEM telemetry in Splunk and triaged CrowdStrike endpoint alerts.\nTechnical Skills: Incident Response, IDS, IPS, Threat Intel.",
+      "expected_candidate_skills": [
+        "SIEM",
+        "Splunk",
+        "CrowdStrike",
+        "Incident Response",
+        "IDS",
+        "IPS",
+        "Threat Intelligence"
+      ],
+      "in_stage251_vocab_skills": [
+        "SIEM",
+        "Splunk",
+        "Incident Response",
+        "IDS",
+        "IPS",
+        "Threat Intelligence"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "CrowdStrike"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H08",
+      "file": "resumes/H08.pdf",
+      "format": "pdf",
+      "experience_level": "intermediate",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Applicant H08 - Offensive Security Engineer\nWork History:\n- Security Tester, RedHarbor (2022-2026): Executed Penetration Testing across Burp Suite, Metasploit, and Qualys scanners.\n- AppSec Analyst, FinPulse (2020-2022): Enforced OWASP audits and Git CI/CD security gates.",
+      "expected_candidate_skills": [
+        "Penetration Testing",
+        "Burp Suite",
+        "Metasploit",
+        "Qualys",
+        "OWASP",
+        "Git",
+        "CI/CD"
+      ],
+      "in_stage251_vocab_skills": [
+        "Penetration Testing",
+        "Burp Suite",
+        "Metasploit",
+        "OWASP",
+        "Git",
+        "CI/CD"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Qualys"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H09",
+      "file": "resumes/H09.txt",
+      "format": "txt",
+      "experience_level": "experienced",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Applicant H09 - Principal Security Governance Architect\nWork History:\n1) Principal Architect, TrustVault (2020-2026): Directed Zero Trust architecture, AWS IAM governance, and NIST controls.\n2) Compliance Lead, ArmorCloud (2016-2020): Led ISO 27001 and SOC 2 audits alongside Terraform guardrails.",
+      "expected_candidate_skills": [
+        "Zero Trust",
+        "AWS",
+        "IAM",
+        "NIST",
+        "ISO 27001",
+        "SOC 2",
+        "Terraform"
+      ],
+      "in_stage251_vocab_skills": [
+        "Zero Trust",
+        "AWS",
+        "IAM",
+        "NIST",
+        "ISO 27001",
+        "SOC 2",
+        "Terraform"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H10",
+      "file": "resumes/H10.pdf",
+      "format": "pdf",
+      "experience_level": "fresher",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Applicant H10 - Applied Statistics Graduate\nAcademic Projects:\n- Credit Risk Model: Cleaned tables with Pandas and NumPy, then trained sklearn classifiers in Jupyter.\nTechnical Skills: Python, SQL, Git.",
+      "expected_candidate_skills": [
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Jupyter",
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "in_stage251_vocab_skills": [
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Jupyter",
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H11",
+      "file": "resumes/H11.docx",
+      "format": "docx",
+      "experience_level": "entry-level",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Applicant H11 - Junior Business Intelligence Developer\nExperience:\n- BI Associate, RetailPulse (2024-2026): Built Looker explorers, Tableau workbooks, and PowerBI reports backed by Snowflake.\nTechnical Skills: SQL, Excel.",
+      "expected_candidate_skills": [
+        "Looker",
+        "Tableau",
+        "Power BI",
+        "Snowflake",
+        "SQL",
+        "Excel"
+      ],
+      "in_stage251_vocab_skills": [
+        "Tableau",
+        "Power BI",
+        "Snowflake",
+        "SQL",
+        "Excel"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Looker"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H12",
+      "file": "resumes/H12.txt",
+      "format": "txt",
+      "experience_level": "intermediate",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Applicant H12 - Analytics & Data Platform Engineer\nWork History:\n- Data Engineer, OrbitMedia (2022-2026): Built dbt transformations over ClickHouse and Snowflake orchestrated by Airflow.\nTechnical Skills: Python, SQL, Apache Spark, PostgreSQL.",
+      "expected_candidate_skills": [
+        "dbt",
+        "ClickHouse",
+        "Snowflake",
+        "Airflow",
+        "Python",
+        "SQL",
+        "Spark",
+        "PostgreSQL"
+      ],
+      "in_stage251_vocab_skills": [
+        "dbt",
+        "Snowflake",
+        "Airflow",
+        "Python",
+        "SQL",
+        "Spark",
+        "PostgreSQL"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "ClickHouse"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H13",
+      "file": "resumes/H13.pdf",
+      "format": "pdf",
+      "experience_level": "intermediate",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Applicant H13 - Machine Learning Specialist\nCareer Objective: Excited to study Rust and Terraform next year.\nWork History:\n- ML Engineer, VisionCraft (2022-2026): Trained PyTorch and LangChain pipelines tracked in MLflow.\nTechnical Skills: Python, Docker, Pandas, Scikit-learn.",
+      "expected_candidate_skills": [
+        "PyTorch",
+        "LangChain",
+        "MLflow",
+        "Python",
+        "Docker",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "in_stage251_vocab_skills": [
+        "PyTorch",
+        "MLflow",
+        "Python",
+        "Docker",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "LangChain"
+      ],
+      "objective_only_skills": [
+        "Rust",
+        "Terraform"
+      ]
+    },
+    {
+      "id": "H14",
+      "file": "resumes/H14.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Applicant H14 - Lead AI & Forecasting Scientist\nSummary: 8 years shipping production ranking and NLP systems.\nWork History:\n1) Lead Scientist, MarketSense (2021-2026): Deployed TensorFlow, XGBoost, and Spark pipelines with MLflow.\n2) Data Scientist, ClearRoute (2018-2021): Delivered Python, SQL, Pandas, and Airflow batch models.",
+      "expected_candidate_skills": [
+        "TensorFlow",
+        "XGBoost",
+        "Spark",
+        "MLflow",
+        "Python",
+        "SQL",
+        "Pandas",
+        "Airflow"
+      ],
+      "in_stage251_vocab_skills": [
+        "TensorFlow",
+        "XGBoost",
+        "Spark",
+        "MLflow",
+        "Python",
+        "SQL",
+        "Pandas",
+        "Airflow"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H15",
+      "file": "resumes/H15.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Applicant H15 - Cloud Operations Trainee\nEducation: B.Tech in Information Technology, 2026.\nProjects:\n- Static Site Hosting: Automated AWS S3 and EC2 instances on Linux with Python scripts.",
+      "expected_candidate_skills": [
+        "AWS",
+        "S3",
+        "EC2",
+        "Linux",
+        "Python"
+      ],
+      "in_stage251_vocab_skills": [
+        "AWS",
+        "S3",
+        "EC2",
+        "Linux",
+        "Python"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H16",
+      "file": "resumes/H16.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Applicant H16 - Junior Cloud Infrastructure Engineer\nExperience:\n- Cloud Support Associate, SkyDeck (2024-2026): Administered Azure workloads, Docker hosts, and Linux servers.\nTechnical Skills: Terraform, Git, Python.",
+      "expected_candidate_skills": [
+        "Azure",
+        "Docker",
+        "Linux",
+        "Terraform",
+        "Git",
+        "Python"
+      ],
+      "in_stage251_vocab_skills": [
+        "Azure",
+        "Docker",
+        "Linux",
+        "Terraform",
+        "Git",
+        "Python"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H17",
+      "file": "resumes/H17.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Applicant H17 - Cloud Automation Engineer\nWork History:\n- Infrastructure Engineer, NimbusOps (2022-2026): Authored Pulumi stacks, CloudFormation templates, and AWS IAM policies.\nTechnical Skills: Terraform, Kubernetes, PostgreSQL, Linux.",
+      "expected_candidate_skills": [
+        "Pulumi",
+        "CloudFormation",
+        "AWS",
+        "IAM",
+        "Terraform",
+        "Kubernetes",
+        "PostgreSQL",
+        "Linux"
+      ],
+      "in_stage251_vocab_skills": [
+        "CloudFormation",
+        "AWS",
+        "IAM",
+        "Terraform",
+        "Kubernetes",
+        "PostgreSQL",
+        "Linux"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Pulumi"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H18",
+      "file": "resumes/H18.pdf",
+      "format": "pdf",
+      "experience_level": "experienced",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Applicant H18 - Staff Multi-Cloud Architect\nWork History:\n1) Staff Architect, OmniScale (2021-2026): Unified GCP, AWS, and Azure clusters running Kubernetes and Terraform.\n2) Senior SRE, GridFlow (2017-2021): Managed Redis, PostgreSQL, Docker, and Datadog telemetry.",
+      "expected_candidate_skills": [
+        "GCP",
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Redis",
+        "PostgreSQL",
+        "Docker",
+        "Datadog"
+      ],
+      "in_stage251_vocab_skills": [
+        "GCP",
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Redis",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Datadog"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H19",
+      "file": "resumes/H19.docx",
+      "format": "docx",
+      "experience_level": "fresher",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Applicant H19 - Build Automation Intern\nExperience:\n- DevOps Intern, CodeLaunch (2025): Created GitHub Actions workflows to lint Python and package Docker images on Linux.",
+      "expected_candidate_skills": [
+        "GitHub Actions",
+        "Python",
+        "Docker",
+        "Linux"
+      ],
+      "in_stage251_vocab_skills": [
+        "GitHub Actions",
+        "Python",
+        "Docker",
+        "Linux"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H20",
+      "file": "resumes/H20.txt",
+      "format": "txt",
+      "experience_level": "entry-level",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Applicant H20 - Junior Release Engineer\nExperience:\n- Release Specialist, FastBuild (2024-2026): Maintained Jenkins CI/CD jobs, Git branching, and Podman containers.\nTechnical Skills: Linux, Docker.",
+      "expected_candidate_skills": [
+        "Jenkins",
+        "CI/CD",
+        "Git",
+        "Podman",
+        "Linux",
+        "Docker"
+      ],
+      "in_stage251_vocab_skills": [
+        "Jenkins",
+        "CI/CD",
+        "Git",
+        "Podman",
+        "Linux",
+        "Docker"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H21",
+      "file": "resumes/H21.pdf",
+      "format": "pdf",
+      "experience_level": "intermediate",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Applicant H21 - Platform Site Reliability Engineer\nWork History:\n- SRE, CloudPulse (2022-2026): Operated Kubernetes clusters with Argo CD, Helm charts, Prometheus, Grafana, and Datadog.\nTechnical Skills: Terraform, Ansible, Linux.",
+      "expected_candidate_skills": [
+        "Kubernetes",
+        "ArgoCD",
+        "Helm",
+        "Prometheus",
+        "Grafana",
+        "Datadog",
+        "Terraform",
+        "Ansible",
+        "Linux"
+      ],
+      "in_stage251_vocab_skills": [
+        "Kubernetes",
+        "ArgoCD",
+        "Helm",
+        "Prometheus",
+        "Grafana",
+        "Terraform",
+        "Ansible",
+        "Linux"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Datadog"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H22",
+      "file": "resumes/H22.txt",
+      "format": "txt",
+      "experience_level": "experienced",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Applicant H22 - Principal Platform Automation Lead\nWork History:\n1) Principal DevOps Lead, IronGate (2020-2026): Standardized Terraform, Ansible, Pulumi, GitHub Actions, and AWS fleets.\n2) Senior Build Engineer, HarborNet (2016-2020): Managed Jenkins, Prometheus, Grafana, PostgreSQL, and Kubernetes.",
+      "expected_candidate_skills": [
+        "Terraform",
+        "Ansible",
+        "Pulumi",
+        "GitHub Actions",
+        "AWS",
+        "Jenkins",
+        "Prometheus",
+        "Grafana",
+        "PostgreSQL",
+        "Kubernetes"
+      ],
+      "in_stage251_vocab_skills": [
+        "Terraform",
+        "Ansible",
+        "GitHub Actions",
+        "AWS",
+        "Jenkins",
+        "Prometheus",
+        "Grafana",
+        "PostgreSQL",
+        "Kubernetes"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Pulumi"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H23",
+      "file": "resumes/H23.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Applicant H23 - Business Analytics Graduate\nAcademic Projects:\n- Pricing Cohort Study: Modeled margin sensitivities in MS Excel and queried SQL datasets alongside Tableau charts.",
+      "expected_candidate_skills": [
+        "Excel",
+        "SQL",
+        "Tableau"
+      ],
+      "in_stage251_vocab_skills": [
+        "Excel",
+        "SQL",
+        "Tableau"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H24",
+      "file": "resumes/H24.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Applicant H24 - Associate Revenue Operations Analyst\nExperience:\n- RevOps Analyst, GrowthLoop (2024-2026): Configured Salesforce, HubSpot, and CRM pipelines with Agile sprints in JIRA.\nTechnical Skills: Power BI, ServiceNow.",
+      "expected_candidate_skills": [
+        "Salesforce",
+        "HubSpot",
+        "CRM",
+        "Agile",
+        "JIRA",
+        "Power BI",
+        "ServiceNow"
+      ],
+      "in_stage251_vocab_skills": [
+        "Salesforce",
+        "HubSpot",
+        "CRM",
+        "Agile",
+        "JIRA",
+        "Power BI"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "ServiceNow"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H25",
+      "file": "resumes/H25.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Applicant H25 - Finance & ERP Systems Analyst\nWork History:\n- Finance Analyst, Summit Retail (2021-2026): Delivered Financial Modeling, SAP reconciliations, Workday exports, and SQL reports.\nTechnical Skills: Excel, Power BI.",
+      "expected_candidate_skills": [
+        "Financial Modeling",
+        "SAP",
+        "Workday",
+        "SQL",
+        "Excel",
+        "Power BI"
+      ],
+      "in_stage251_vocab_skills": [
+        "Financial Modeling",
+        "SAP",
+        "SQL",
+        "Excel",
+        "Power BI"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Workday"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H26",
+      "file": "resumes/H26.docx",
+      "format": "docx",
+      "experience_level": "experienced",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Applicant H26 - Director of Enterprise Delivery\nWork History:\n1) Delivery Director, Meridian Group (2019-2026): Led Agile, Scrum, and JIRA transformations plus Stakeholder Management.\n2) Program Manager, Horizon Bank (2016-2019): Directed CRM, Salesforce, and ServiceNow rollouts.",
+      "expected_candidate_skills": [
+        "Agile",
+        "Scrum",
+        "JIRA",
+        "Stakeholder Management",
+        "CRM",
+        "Salesforce",
+        "ServiceNow"
+      ],
+      "in_stage251_vocab_skills": [
+        "Agile",
+        "Scrum",
+        "JIRA",
+        "Stakeholder Management",
+        "CRM",
+        "Salesforce"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "ServiceNow"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H27",
+      "file": "resumes/H27.txt",
+      "format": "txt",
+      "experience_level": "fresher",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Applicant H27 - Nursing Informatics Intern\nAcademic Projects:\n- Triage Simulation: Applied Emergency Triage, Patient Care protocols, HIPAA rules, and EHR charting.",
+      "expected_candidate_skills": [
+        "Emergency Triage",
+        "Patient Care",
+        "HIPAA",
+        "EHR"
+      ],
+      "in_stage251_vocab_skills": [
+        "Emergency Triage",
+        "Patient Care",
+        "HIPAA",
+        "EHR"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H28",
+      "file": "resumes/H28.pdf",
+      "format": "pdf",
+      "experience_level": "entry-level",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Applicant H28 - Clinical Systems Specialist\nExperience:\n- Informatics Coordinator, Cedar Valley Clinic (2024-2026): Administered Epic modules, Cerner templates, ICD 10 coding, and HIPAA audits.",
+      "expected_candidate_skills": [
+        "Epic",
+        "Cerner",
+        "ICD-10",
+        "HIPAA"
+      ],
+      "in_stage251_vocab_skills": [
+        "Epic",
+        "ICD-10",
+        "HIPAA"
+      ],
+      "out_of_vocab_unseen_skills": [
+        "Cerner"
+      ],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H29",
+      "file": "resumes/H29.docx",
+      "format": "docx",
+      "experience_level": "intermediate",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Applicant H29 - Healthcare Interoperability Developer\nWork History:\n- Integration Engineer, CareLink (2021-2026): Built FHIR and HL7 interfaces connected to Meditech, Epic, and PostgreSQL.\nTechnical Skills: Python, SQL, HIPAA.",
+      "expected_candidate_skills": [
+        "FHIR",
+        "HL7",
+        "Meditech",
+        "Epic",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "HIPAA"
+      ],
+      "in_stage251_vocab_skills": [
+        "FHIR",
+        "HL7",
+        "Meditech",
+        "Epic",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "HIPAA"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    },
+    {
+      "id": "H30",
+      "file": "resumes/H30.txt",
+      "format": "txt",
+      "experience_level": "experienced",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Applicant H30 - Clinical Operations & Trial Director\nWork History:\n1) Director of Nursing Ops, Bayview Medical (2020-2026): Governed Emergency Triage, Patient Care, Epic, and Clinical Trials compliance.\n2) Clinical Systems Lead, St. Jude Annex (2016-2020): Oversaw EHR upgrades, ICD-10 reporting, and HIPAA governance.",
+      "expected_candidate_skills": [
+        "Emergency Triage",
+        "Patient Care",
+        "Epic",
+        "Clinical Trials",
+        "EHR",
+        "ICD-10",
+        "HIPAA"
+      ],
+      "in_stage251_vocab_skills": [
+        "Emergency Triage",
+        "Patient Care",
+        "Epic",
+        "Clinical Trials",
+        "EHR",
+        "ICD-10",
+        "HIPAA"
+      ],
+      "out_of_vocab_unseen_skills": [],
+      "objective_only_skills": []
+    }
+  ],
+  "jobs": [
+    {
+      "id": "HJ01",
+      "file": "jobs/HJ01.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Backend API Developer\nRequired: Python AND (Django OR FastAPI), PostgreSQL.\nPreferred: Redis, Git.",
+      "expected_job_title": "Backend API Developer",
+      "expected_required_skills": [
+        "Python AND (Django OR FastAPI)",
+        "PostgreSQL"
+      ],
+      "expected_preferred_skills": [
+        "Redis",
+        "Git"
+      ],
+      "contains_oov_unseen_requirement": false
+    },
+    {
+      "id": "HJ02",
+      "file": "jobs/HJ02.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "About Meridian Software: Competitive PTO and wellness credits.\nRole: Staff Java Streaming Engineer\nRequired: Java, Spring Boot, Kafka OR RabbitMQ, PostgreSQL.\nPreferred: gRPC, Docker.",
+      "expected_job_title": "Staff Java Streaming Engineer",
+      "expected_required_skills": [
+        "Java",
+        "Spring Boot",
+        "Kafka OR RabbitMQ",
+        "PostgreSQL"
+      ],
+      "expected_preferred_skills": [
+        "gRPC",
+        "Docker"
+      ],
+      "contains_oov_unseen_requirement": false
+    },
+    {
+      "id": "HJ03",
+      "file": "jobs/HJ03.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Senior Enterprise .NET Engineer\nRequired: C# AND .NET, ASP.NET, SQL.\nPreferred: Elasticsearch, Postman.",
+      "expected_job_title": "Senior Enterprise .NET Engineer",
+      "expected_required_skills": [
+        "C# AND .NET",
+        "ASP.NET",
+        "SQL"
+      ],
+      "expected_preferred_skills": [
+        "Elasticsearch",
+        "Postman"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ04",
+      "file": "jobs/HJ04.txt",
+      "domain": "software",
+      "length_bucket": "short",
+      "raw_text": "Full Stack TypeScript Engineer\nRequired: React, TypeScript, Node.js, GraphQL OR MongoDB.\nPreferred: Next.js, Docker.",
+      "expected_job_title": "Full Stack TypeScript Engineer",
+      "expected_required_skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "GraphQL OR MongoDB"
+      ],
+      "expected_preferred_skills": [
+        "Next.js",
+        "Docker"
+      ],
+      "contains_oov_unseen_requirement": false
+    },
+    {
+      "id": "HJ05",
+      "file": "jobs/HJ05.txt",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Endpoint Threat Detection Analyst\nRequired: SIEM OR Splunk, CrowdStrike, Incident Response.\nPreferred: Threat Intelligence, IDS.",
+      "expected_job_title": "Endpoint Threat Detection Analyst",
+      "expected_required_skills": [
+        "SIEM OR Splunk",
+        "CrowdStrike",
+        "Incident Response"
+      ],
+      "expected_preferred_skills": [
+        "Threat Intelligence",
+        "IDS"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ06",
+      "file": "jobs/HJ06.txt",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Application Security Specialist\nRequired: Penetration Testing, OWASP, Burp Suite OR Qualys.\nPreferred: Wireshark, Metasploit.",
+      "expected_job_title": "Application Security Specialist",
+      "expected_required_skills": [
+        "Penetration Testing",
+        "OWASP",
+        "Burp Suite OR Qualys"
+      ],
+      "expected_preferred_skills": [
+        "Wireshark",
+        "Metasploit"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ07",
+      "file": "jobs/HJ07.txt",
+      "domain": "cybersecurity",
+      "length_bucket": "short",
+      "raw_text": "Cloud Governance Architect\nRequired: Zero Trust, AWS, IAM, NIST.\nPreferred: ISO 27001, SOC 2.",
+      "expected_job_title": "Cloud Governance Architect",
+      "expected_required_skills": [
+        "Zero Trust",
+        "AWS",
+        "IAM",
+        "NIST"
+      ],
+      "expected_preferred_skills": [
+        "ISO 27001",
+        "SOC 2"
+      ],
+      "contains_oov_unseen_requirement": false
+    },
+    {
+      "id": "HJ08",
+      "file": "jobs/HJ08.txt",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Senior Analytics & BI Engineer\nRequired: SQL, dbt OR Snowflake, Looker OR Tableau.\nPreferred: ClickHouse, Airflow.",
+      "expected_job_title": "Senior Analytics & BI Engineer",
+      "expected_required_skills": [
+        "SQL",
+        "dbt OR Snowflake",
+        "Looker OR Tableau"
+      ],
+      "expected_preferred_skills": [
+        "ClickHouse",
+        "Airflow"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ09",
+      "file": "jobs/HJ09.txt",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Applied AI Modeling Engineer\nRequired: Python, PyTorch OR TensorFlow, Scikit-learn.\nPreferred: MLflow, LangChain.",
+      "expected_job_title": "Applied AI Modeling Engineer",
+      "expected_required_skills": [
+        "Python",
+        "PyTorch OR TensorFlow",
+        "Scikit-learn"
+      ],
+      "expected_preferred_skills": [
+        "MLflow",
+        "LangChain"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ10",
+      "file": "jobs/HJ10.txt",
+      "domain": "data_science",
+      "length_bucket": "short",
+      "raw_text": "Junior Quantitative Data Analyst\nRequired: Python, Pandas, NumPy, SQL.\nPreferred: Jupyter, Spark.",
+      "expected_job_title": "Junior Quantitative Data Analyst",
+      "expected_required_skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "SQL"
+      ],
+      "expected_preferred_skills": [
+        "Jupyter",
+        "Spark"
+      ],
+      "contains_oov_unseen_requirement": false
+    },
+    {
+      "id": "HJ11",
+      "file": "jobs/HJ11.txt",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Multi-Cloud Reliability Architect\nRequired: AWS OR Azure OR GCP, Terraform, Kubernetes.\nPreferred: Datadog, Docker.",
+      "expected_job_title": "Multi-Cloud Reliability Architect",
+      "expected_required_skills": [
+        "AWS OR Azure OR GCP",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "expected_preferred_skills": [
+        "Datadog",
+        "Docker"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ12",
+      "file": "jobs/HJ12.txt",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Infrastructure as Code Engineer\nRequired: Terraform OR Pulumi, AWS, Linux.\nPreferred: CloudFormation, IAM.",
+      "expected_job_title": "Infrastructure as Code Engineer",
+      "expected_required_skills": [
+        "Terraform OR Pulumi",
+        "AWS",
+        "Linux"
+      ],
+      "expected_preferred_skills": [
+        "CloudFormation",
+        "IAM"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ13",
+      "file": "jobs/HJ13.txt",
+      "domain": "cloud",
+      "length_bucket": "short",
+      "raw_text": "Junior Cloud Systems Administrator\nRequired: AWS OR Azure, Linux, Python.\nPreferred: Docker, Git.",
+      "expected_job_title": "Junior Cloud Systems Administrator",
+      "expected_required_skills": [
+        "AWS OR Azure",
+        "Linux",
+        "Python"
+      ],
+      "expected_preferred_skills": [
+        "Docker",
+        "Git"
+      ],
+      "contains_oov_unseen_requirement": false
+    },
+    {
+      "id": "HJ14",
+      "file": "jobs/HJ14.txt",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Senior CI/CD & GitOps Engineer\nRequired: Kubernetes, Jenkins OR GitHub Actions, ArgoCD.\nPreferred: Helm, Prometheus.",
+      "expected_job_title": "Senior CI/CD & GitOps Engineer",
+      "expected_required_skills": [
+        "Kubernetes",
+        "Jenkins OR GitHub Actions",
+        "ArgoCD"
+      ],
+      "expected_preferred_skills": [
+        "Helm",
+        "Prometheus"
+      ],
+      "contains_oov_unseen_requirement": false
+    },
+    {
+      "id": "HJ15",
+      "file": "jobs/HJ15.txt",
+      "domain": "devops",
+      "length_bucket": "short",
+      "raw_text": "Observability & IaC Lead\nRequired: Terraform AND Ansible, Prometheus, Grafana.\nPreferred: Datadog, Kubernetes.",
+      "expected_job_title": "Observability & IaC Lead",
+      "expected_required_skills": [
+        "Terraform AND Ansible",
+        "Prometheus",
+        "Grafana"
+      ],
+      "expected_preferred_skills": [
+        "Datadog",
+        "Kubernetes"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ16",
+      "file": "jobs/HJ16.txt",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Enterprise CRM & Delivery Analyst\nRequired: Salesforce, CRM, JIRA.\nPreferred: Agile, ServiceNow.",
+      "expected_job_title": "Enterprise CRM & Delivery Analyst",
+      "expected_required_skills": [
+        "Salesforce",
+        "CRM",
+        "JIRA"
+      ],
+      "expected_preferred_skills": [
+        "Agile",
+        "ServiceNow"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ17",
+      "file": "jobs/HJ17.txt",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Corporate FP&A Systems Analyst\nRequired: Financial Modeling, Excel, SQL.\nPreferred: SAP, Workday.",
+      "expected_job_title": "Corporate FP&A Systems Analyst",
+      "expected_required_skills": [
+        "Financial Modeling",
+        "Excel",
+        "SQL"
+      ],
+      "expected_preferred_skills": [
+        "SAP",
+        "Workday"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ18",
+      "file": "jobs/HJ18.txt",
+      "domain": "business",
+      "length_bucket": "short",
+      "raw_text": "Agile Portfolio Director\nRequired: Agile AND Scrum, JIRA, Stakeholder Management.\nPreferred: Salesforce, ServiceNow.",
+      "expected_job_title": "Agile Portfolio Director",
+      "expected_required_skills": [
+        "Agile AND Scrum",
+        "JIRA",
+        "Stakeholder Management"
+      ],
+      "expected_preferred_skills": [
+        "Salesforce",
+        "ServiceNow"
+      ],
+      "contains_oov_unseen_requirement": true
+    },
+    {
+      "id": "HJ19",
+      "file": "jobs/HJ19.txt",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Clinical Interoperability Engineer\nRequired: HL7, FHIR, HIPAA.\nPreferred: Epic, Python.",
+      "expected_job_title": "Clinical Interoperability Engineer",
+      "expected_required_skills": [
+        "HL7",
+        "FHIR",
+        "HIPAA"
+      ],
+      "expected_preferred_skills": [
+        "Epic",
+        "Python"
+      ],
+      "contains_oov_unseen_requirement": false
+    },
+    {
+      "id": "HJ20",
+      "file": "jobs/HJ20.txt",
+      "domain": "healthcare",
+      "length_bucket": "short",
+      "raw_text": "Clinical Informatics Coordinator\nRequired: Epic OR Cerner, ICD-10, HIPAA.\nPreferred: EHR, Patient Care.",
+      "expected_job_title": "Clinical Informatics Coordinator",
+      "expected_required_skills": [
+        "Epic OR Cerner",
+        "ICD-10",
+        "HIPAA"
+      ],
+      "expected_preferred_skills": [
+        "EHR",
+        "Patient Care"
+      ],
+      "contains_oov_unseen_requirement": true
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "HP01",
+      "resume_id": "H01",
+      "job_id": "HJ01",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Python AND (Django OR FastAPI)",
+        "PostgreSQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Git"
+      ],
+      "expected_missing_preferred": [
+        "Redis"
+      ]
+    },
+    {
+      "pair_id": "HP02",
+      "resume_id": "H01",
+      "job_id": "HJ04",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "GraphQL OR MongoDB"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Next.js",
+        "Docker"
+      ]
+    },
+    {
+      "pair_id": "HP03",
+      "resume_id": "H01",
+      "job_id": "HJ10",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "software",
+      "job_domain": "data_science",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Python"
+      ],
+      "expected_missing_required": [
+        "Pandas",
+        "NumPy",
+        "SQL"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Jupyter",
+        "Spark"
+      ]
+    },
+    {
+      "pair_id": "HP04",
+      "resume_id": "H02",
+      "job_id": "HJ01",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Python AND (Django OR FastAPI)"
+      ],
+      "expected_missing_required": [
+        "PostgreSQL"
+      ],
+      "expected_matched_preferred": [
+        "Redis",
+        "Git"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP05",
+      "resume_id": "H02",
+      "job_id": "HJ02",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Java",
+        "Spring Boot",
+        "Kafka OR RabbitMQ",
+        "PostgreSQL"
+      ],
+      "expected_matched_preferred": [
+        "Docker"
+      ],
+      "expected_missing_preferred": [
+        "gRPC"
+      ]
+    },
+    {
+      "pair_id": "HP06",
+      "resume_id": "H03",
+      "job_id": "HJ04",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "GraphQL OR MongoDB"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Next.js"
+      ],
+      "expected_missing_preferred": [
+        "Docker"
+      ]
+    },
+    {
+      "pair_id": "HP07",
+      "resume_id": "H03",
+      "job_id": "HJ01",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Python AND (Django OR FastAPI)",
+        "PostgreSQL"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Redis",
+        "Git"
+      ]
+    },
+    {
+      "pair_id": "HP08",
+      "resume_id": "H03",
+      "job_id": "HJ08",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "software",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "SQL",
+        "dbt OR Snowflake",
+        "Looker OR Tableau"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ClickHouse",
+        "Airflow"
+      ]
+    },
+    {
+      "pair_id": "HP09",
+      "resume_id": "H04",
+      "job_id": "HJ02",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Java",
+        "Spring Boot",
+        "Kafka OR RabbitMQ",
+        "PostgreSQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "gRPC",
+        "Docker"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP10",
+      "resume_id": "H04",
+      "job_id": "HJ01",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "PostgreSQL"
+      ],
+      "expected_missing_required": [
+        "Python AND (Django OR FastAPI)"
+      ],
+      "expected_matched_preferred": [
+        "Redis"
+      ],
+      "expected_missing_preferred": [
+        "Git"
+      ]
+    },
+    {
+      "pair_id": "HP11",
+      "resume_id": "H04",
+      "job_id": "HJ11",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "AWS OR Azure OR GCP"
+      ],
+      "expected_missing_required": [
+        "Terraform",
+        "Kubernetes"
+      ],
+      "expected_matched_preferred": [
+        "Docker"
+      ],
+      "expected_missing_preferred": [
+        "Datadog"
+      ]
+    },
+    {
+      "pair_id": "HP12",
+      "resume_id": "H05",
+      "job_id": "HJ03",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "software",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "C# AND .NET",
+        "ASP.NET",
+        "SQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Elasticsearch",
+        "Postman"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP13",
+      "resume_id": "H05",
+      "job_id": "HJ08",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "software",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "dbt OR Snowflake",
+        "Looker OR Tableau"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ClickHouse",
+        "Airflow"
+      ]
+    },
+    {
+      "pair_id": "HP14",
+      "resume_id": "H06",
+      "job_id": "HJ06",
+      "resume_format": "docx",
+      "experience_level": "fresher",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "OWASP"
+      ],
+      "expected_missing_required": [
+        "Penetration Testing",
+        "Burp Suite OR Qualys"
+      ],
+      "expected_matched_preferred": [
+        "Wireshark"
+      ],
+      "expected_missing_preferred": [
+        "Metasploit"
+      ]
+    },
+    {
+      "pair_id": "HP15",
+      "resume_id": "H06",
+      "job_id": "HJ05",
+      "resume_format": "docx",
+      "experience_level": "fresher",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "SIEM OR Splunk",
+        "CrowdStrike",
+        "Incident Response"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Threat Intelligence",
+        "IDS"
+      ]
+    },
+    {
+      "pair_id": "HP16",
+      "resume_id": "H07",
+      "job_id": "HJ05",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SIEM OR Splunk",
+        "CrowdStrike",
+        "Incident Response"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Threat Intelligence",
+        "IDS"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP17",
+      "resume_id": "H07",
+      "job_id": "HJ06",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Penetration Testing",
+        "OWASP",
+        "Burp Suite OR Qualys"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Wireshark",
+        "Metasploit"
+      ]
+    },
+    {
+      "pair_id": "HP18",
+      "resume_id": "H07",
+      "job_id": "HJ07",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Zero Trust",
+        "AWS",
+        "IAM",
+        "NIST"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ISO 27001",
+        "SOC 2"
+      ]
+    },
+    {
+      "pair_id": "HP19",
+      "resume_id": "H08",
+      "job_id": "HJ06",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Penetration Testing",
+        "OWASP",
+        "Burp Suite OR Qualys"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Metasploit"
+      ],
+      "expected_missing_preferred": [
+        "Wireshark"
+      ]
+    },
+    {
+      "pair_id": "HP20",
+      "resume_id": "H08",
+      "job_id": "HJ05",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "SIEM OR Splunk",
+        "CrowdStrike",
+        "Incident Response"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Threat Intelligence",
+        "IDS"
+      ]
+    },
+    {
+      "pair_id": "HP21",
+      "resume_id": "H09",
+      "job_id": "HJ07",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cybersecurity",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Zero Trust",
+        "AWS",
+        "IAM",
+        "NIST"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "ISO 27001",
+        "SOC 2"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP22",
+      "resume_id": "H09",
+      "job_id": "HJ12",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "cybersecurity",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Terraform OR Pulumi",
+        "AWS"
+      ],
+      "expected_missing_required": [
+        "Linux"
+      ],
+      "expected_matched_preferred": [
+        "IAM"
+      ],
+      "expected_missing_preferred": [
+        "CloudFormation"
+      ]
+    },
+    {
+      "pair_id": "HP23",
+      "resume_id": "H10",
+      "job_id": "HJ10",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "SQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Jupyter"
+      ],
+      "expected_missing_preferred": [
+        "Spark"
+      ]
+    },
+    {
+      "pair_id": "HP24",
+      "resume_id": "H10",
+      "job_id": "HJ09",
+      "resume_format": "pdf",
+      "experience_level": "fresher",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python",
+        "Scikit-learn"
+      ],
+      "expected_missing_required": [
+        "PyTorch OR TensorFlow"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "MLflow",
+        "LangChain"
+      ]
+    },
+    {
+      "pair_id": "HP25",
+      "resume_id": "H11",
+      "job_id": "HJ08",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL",
+        "dbt OR Snowflake",
+        "Looker OR Tableau"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ClickHouse",
+        "Airflow"
+      ]
+    },
+    {
+      "pair_id": "HP26",
+      "resume_id": "H11",
+      "job_id": "HJ17",
+      "resume_format": "docx",
+      "experience_level": "entry-level",
+      "resume_domain": "data_science",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Excel",
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "Financial Modeling"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "SAP",
+        "Workday"
+      ]
+    },
+    {
+      "pair_id": "HP27",
+      "resume_id": "H12",
+      "job_id": "HJ08",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL",
+        "dbt OR Snowflake"
+      ],
+      "expected_missing_required": [
+        "Looker OR Tableau"
+      ],
+      "expected_matched_preferred": [
+        "ClickHouse",
+        "Airflow"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP28",
+      "resume_id": "H12",
+      "job_id": "HJ10",
+      "resume_format": "txt",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python",
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "Pandas",
+        "NumPy"
+      ],
+      "expected_matched_preferred": [
+        "Spark"
+      ],
+      "expected_missing_preferred": [
+        "Jupyter"
+      ]
+    },
+    {
+      "pair_id": "HP29",
+      "resume_id": "H13",
+      "job_id": "HJ09",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python",
+        "PyTorch OR TensorFlow",
+        "Scikit-learn"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "MLflow",
+        "LangChain"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP30",
+      "resume_id": "H13",
+      "job_id": "HJ10",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python",
+        "Pandas"
+      ],
+      "expected_missing_required": [
+        "NumPy",
+        "SQL"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Jupyter",
+        "Spark"
+      ]
+    },
+    {
+      "pair_id": "HP31",
+      "resume_id": "H13",
+      "job_id": "HJ11",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "data_science",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "AWS OR Azure OR GCP",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "expected_matched_preferred": [
+        "Docker"
+      ],
+      "expected_missing_preferred": [
+        "Datadog"
+      ]
+    },
+    {
+      "pair_id": "HP32",
+      "resume_id": "H14",
+      "job_id": "HJ09",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Python",
+        "PyTorch OR TensorFlow"
+      ],
+      "expected_missing_required": [
+        "Scikit-learn"
+      ],
+      "expected_matched_preferred": [
+        "MLflow"
+      ],
+      "expected_missing_preferred": [
+        "LangChain"
+      ]
+    },
+    {
+      "pair_id": "HP33",
+      "resume_id": "H14",
+      "job_id": "HJ10",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "data_science",
+      "job_domain": "data_science",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Python",
+        "Pandas",
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "NumPy"
+      ],
+      "expected_matched_preferred": [
+        "Spark"
+      ],
+      "expected_missing_preferred": [
+        "Jupyter"
+      ]
+    },
+    {
+      "pair_id": "HP34",
+      "resume_id": "H15",
+      "job_id": "HJ13",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "AWS OR Azure",
+        "Linux",
+        "Python"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Docker",
+        "Git"
+      ]
+    },
+    {
+      "pair_id": "HP35",
+      "resume_id": "H15",
+      "job_id": "HJ12",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "AWS",
+        "Linux"
+      ],
+      "expected_missing_required": [
+        "Terraform OR Pulumi"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "CloudFormation",
+        "IAM"
+      ]
+    },
+    {
+      "pair_id": "HP36",
+      "resume_id": "H16",
+      "job_id": "HJ13",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "AWS OR Azure",
+        "Linux",
+        "Python"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Docker",
+        "Git"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP37",
+      "resume_id": "H16",
+      "job_id": "HJ11",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "AWS OR Azure OR GCP",
+        "Terraform"
+      ],
+      "expected_missing_required": [
+        "Kubernetes"
+      ],
+      "expected_matched_preferred": [
+        "Docker"
+      ],
+      "expected_missing_preferred": [
+        "Datadog"
+      ]
+    },
+    {
+      "pair_id": "HP38",
+      "resume_id": "H17",
+      "job_id": "HJ12",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Terraform OR Pulumi",
+        "AWS",
+        "Linux"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "CloudFormation",
+        "IAM"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP39",
+      "resume_id": "H17",
+      "job_id": "HJ11",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "AWS OR Azure OR GCP",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Datadog",
+        "Docker"
+      ]
+    },
+    {
+      "pair_id": "HP40",
+      "resume_id": "H18",
+      "job_id": "HJ11",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "AWS OR Azure OR GCP",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Datadog",
+        "Docker"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP41",
+      "resume_id": "H18",
+      "job_id": "HJ12",
+      "resume_format": "pdf",
+      "experience_level": "experienced",
+      "resume_domain": "cloud",
+      "job_domain": "cloud",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Terraform OR Pulumi",
+        "AWS"
+      ],
+      "expected_missing_required": [
+        "Linux"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "CloudFormation",
+        "IAM"
+      ]
+    },
+    {
+      "pair_id": "HP42",
+      "resume_id": "H19",
+      "job_id": "HJ14",
+      "resume_format": "docx",
+      "experience_level": "fresher",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Jenkins OR GitHub Actions"
+      ],
+      "expected_missing_required": [
+        "Kubernetes",
+        "ArgoCD"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Helm",
+        "Prometheus"
+      ]
+    },
+    {
+      "pair_id": "HP43",
+      "resume_id": "H19",
+      "job_id": "HJ13",
+      "resume_format": "docx",
+      "experience_level": "fresher",
+      "resume_domain": "devops",
+      "job_domain": "cloud",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Linux",
+        "Python"
+      ],
+      "expected_missing_required": [
+        "AWS OR Azure"
+      ],
+      "expected_matched_preferred": [
+        "Docker"
+      ],
+      "expected_missing_preferred": [
+        "Git"
+      ]
+    },
+    {
+      "pair_id": "HP44",
+      "resume_id": "H20",
+      "job_id": "HJ14",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "Jenkins OR GitHub Actions"
+      ],
+      "expected_missing_required": [
+        "Kubernetes",
+        "ArgoCD"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Helm",
+        "Prometheus"
+      ]
+    },
+    {
+      "pair_id": "HP45",
+      "resume_id": "H20",
+      "job_id": "HJ15",
+      "resume_format": "txt",
+      "experience_level": "entry-level",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Terraform AND Ansible",
+        "Prometheus",
+        "Grafana"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Datadog",
+        "Kubernetes"
+      ]
+    },
+    {
+      "pair_id": "HP46",
+      "resume_id": "H21",
+      "job_id": "HJ14",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Kubernetes",
+        "ArgoCD"
+      ],
+      "expected_missing_required": [
+        "Jenkins OR GitHub Actions"
+      ],
+      "expected_matched_preferred": [
+        "Helm",
+        "Prometheus"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP47",
+      "resume_id": "H21",
+      "job_id": "HJ15",
+      "resume_format": "pdf",
+      "experience_level": "intermediate",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Terraform AND Ansible",
+        "Prometheus",
+        "Grafana"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Datadog",
+        "Kubernetes"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP48",
+      "resume_id": "H22",
+      "job_id": "HJ15",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Terraform AND Ansible",
+        "Prometheus",
+        "Grafana"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Kubernetes"
+      ],
+      "expected_missing_preferred": [
+        "Datadog"
+      ]
+    },
+    {
+      "pair_id": "HP49",
+      "resume_id": "H22",
+      "job_id": "HJ14",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "devops",
+      "job_domain": "devops",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Kubernetes",
+        "Jenkins OR GitHub Actions"
+      ],
+      "expected_missing_required": [
+        "ArgoCD"
+      ],
+      "expected_matched_preferred": [
+        "Prometheus"
+      ],
+      "expected_missing_preferred": [
+        "Helm"
+      ]
+    },
+    {
+      "pair_id": "HP50",
+      "resume_id": "H23",
+      "job_id": "HJ17",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Excel",
+        "SQL"
+      ],
+      "expected_missing_required": [
+        "Financial Modeling"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "SAP",
+        "Workday"
+      ]
+    },
+    {
+      "pair_id": "HP51",
+      "resume_id": "H23",
+      "job_id": "HJ08",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "business",
+      "job_domain": "data_science",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "SQL",
+        "Looker OR Tableau"
+      ],
+      "expected_missing_required": [
+        "dbt OR Snowflake"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "ClickHouse",
+        "Airflow"
+      ]
+    },
+    {
+      "pair_id": "HP52",
+      "resume_id": "H24",
+      "job_id": "HJ16",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Salesforce",
+        "CRM",
+        "JIRA"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Agile",
+        "ServiceNow"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP53",
+      "resume_id": "H24",
+      "job_id": "HJ18",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "JIRA"
+      ],
+      "expected_missing_required": [
+        "Agile AND Scrum",
+        "Stakeholder Management"
+      ],
+      "expected_matched_preferred": [
+        "Salesforce",
+        "ServiceNow"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP54",
+      "resume_id": "H25",
+      "job_id": "HJ17",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Financial Modeling",
+        "Excel",
+        "SQL"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "SAP",
+        "Workday"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP55",
+      "resume_id": "H25",
+      "job_id": "HJ16",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [],
+      "expected_missing_required": [
+        "Salesforce",
+        "CRM",
+        "JIRA"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Agile",
+        "ServiceNow"
+      ]
+    },
+    {
+      "pair_id": "HP56",
+      "resume_id": "H26",
+      "job_id": "HJ18",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Agile AND Scrum",
+        "JIRA",
+        "Stakeholder Management"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Salesforce",
+        "ServiceNow"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP57",
+      "resume_id": "H26",
+      "job_id": "HJ16",
+      "resume_format": "docx",
+      "experience_level": "experienced",
+      "resume_domain": "business",
+      "job_domain": "business",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Salesforce",
+        "CRM",
+        "JIRA"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Agile",
+        "ServiceNow"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP58",
+      "resume_id": "H27",
+      "job_id": "HJ20",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "Epic OR Cerner",
+        "ICD-10"
+      ],
+      "expected_matched_preferred": [
+        "EHR",
+        "Patient Care"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP59",
+      "resume_id": "H27",
+      "job_id": "HJ19",
+      "resume_format": "txt",
+      "experience_level": "fresher",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "HL7",
+        "FHIR"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "Epic",
+        "Python"
+      ]
+    },
+    {
+      "pair_id": "HP60",
+      "resume_id": "H28",
+      "job_id": "HJ20",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Epic OR Cerner",
+        "ICD-10",
+        "HIPAA"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "EHR",
+        "Patient Care"
+      ]
+    },
+    {
+      "pair_id": "HP61",
+      "resume_id": "H28",
+      "job_id": "HJ19",
+      "resume_format": "pdf",
+      "experience_level": "entry-level",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "HL7",
+        "FHIR"
+      ],
+      "expected_matched_preferred": [
+        "Epic"
+      ],
+      "expected_missing_preferred": [
+        "Python"
+      ]
+    },
+    {
+      "pair_id": "HP62",
+      "resume_id": "H29",
+      "job_id": "HJ19",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "HL7",
+        "FHIR",
+        "HIPAA"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "Epic",
+        "Python"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP63",
+      "resume_id": "H29",
+      "job_id": "HJ20",
+      "resume_format": "docx",
+      "experience_level": "intermediate",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Epic OR Cerner",
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "ICD-10"
+      ],
+      "expected_matched_preferred": [],
+      "expected_missing_preferred": [
+        "EHR",
+        "Patient Care"
+      ]
+    },
+    {
+      "pair_id": "HP64",
+      "resume_id": "H30",
+      "job_id": "HJ20",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": true,
+      "expected_matched_required": [
+        "Epic OR Cerner",
+        "ICD-10",
+        "HIPAA"
+      ],
+      "expected_missing_required": [],
+      "expected_matched_preferred": [
+        "EHR",
+        "Patient Care"
+      ],
+      "expected_missing_preferred": []
+    },
+    {
+      "pair_id": "HP65",
+      "resume_id": "H30",
+      "job_id": "HJ19",
+      "resume_format": "txt",
+      "experience_level": "experienced",
+      "resume_domain": "healthcare",
+      "job_domain": "healthcare",
+      "contains_unseen_skills": false,
+      "expected_matched_required": [
+        "HIPAA"
+      ],
+      "expected_missing_required": [
+        "HL7",
+        "FHIR"
+      ],
+      "expected_matched_preferred": [
+        "Epic"
+      ],
+      "expected_missing_preferred": [
+        "Python"
+      ]
+    }
+  ]
+}

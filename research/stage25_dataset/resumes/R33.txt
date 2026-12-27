@@ -1,0 +1,3 @@
+Candidate R33 - DevOps Trainee
+Projects:
+- CI Pipeline: Built GitHub Actions workflows to test Python apps and build Docker images on Linux.

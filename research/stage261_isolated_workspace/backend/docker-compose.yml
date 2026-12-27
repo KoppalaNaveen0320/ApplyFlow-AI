@@ -1,0 +1,37 @@
+version: "3.8"
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      # Local development placeholders only — override via secrets manager / .env in staging or production.
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-REPLACE_LOCAL_DEV_DB_PASSWORD}
+      POSTGRES_DB: applyflow
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  backend:
+    build: .
+    environment:
+      - DATABASE_URL=postgresql+psycopg2://postgres:${POSTGRES_PASSWORD:-REPLACE_LOCAL_DEV_DB_PASSWORD}@db:5432/applyflow
+      # Rejected by startup validation if ENVIRONMENT=production — must inject a >= 32-char random secret.
+      - JWT_SECRET=${JWT_SECRET:-REPLACE_WITH_MIN_32_CHAR_RANDOM_SECRET}
+      - SECRET_KEY=${SECRET_KEY:-REPLACE_WITH_MIN_32_CHAR_RANDOM_SECRET}
+      - ENVIRONMENT=${ENVIRONMENT:-development}
+      - DEBUG=${DEBUG:-false}
+      - ALLOWED_ORIGINS=${ALLOWED_ORIGINS:-http://localhost:5173,http://127.0.0.1:5173}
+      # Leave empty unless deployed behind a known reverse proxy IP/CIDR.
+      - TRUSTED_PROXY_IPS=${TRUSTED_PROXY_IPS:-}
+      - AUTH_RATE_LIMIT_ENABLED=${AUTH_RATE_LIMIT_ENABLED:-true}
+    depends_on:
+      - db
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app
+
+volumes:
+  postgres_data:

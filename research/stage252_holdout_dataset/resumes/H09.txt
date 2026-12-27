@@ -1,0 +1,4 @@
+Applicant H09 - Principal Security Governance Architect
+Work History:
+1) Principal Architect, TrustVault (2020-2026): Directed Zero Trust architecture, AWS IAM governance, and NIST controls.
+2) Compliance Lead, ArmorCloud (2016-2020): Led ISO 27001 and SOC 2 audits alongside Terraform guardrails.

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto-Apply Engine — ApplyFlow AI</title>
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+  <link rel="stylesheet" href="/css/global.css" />
+  <link rel="stylesheet" href="/css/pages/automation.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <script src="/js/utils.js" defer></script>
+  <script src="/js/api.js" defer></script>
+  <script src="/js/state.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/interactions.js" defer></script>
+  <script src="/js/pages/automation.js" defer></script>
+</head>
+<body data-page="automation">
+  <div class="app">
+    <header class="topbar af-header"></header>
+    <main class="page">
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">APPLICATIONS &middot; AUTOMATION</span>
+          <h1 class="title title--1">Auto-Apply Engine</h1>
+          <p class="text">Paste multiple job links to automatically open forms, map your verified profile &amp; documents, answer screening questions via local Ollama, and submit supported applications.</p>
+        </div>
+        <div class="page-header__actions auto-head-actions">
+          <button type="button" class="button button--secondary" id="auto-pause-btn">Pause queue</button>
+          <button type="button" class="button button--secondary" id="auto-refresh-btn">Refresh</button>
+        </div>
+      </div>
+
+      <section class="auto-hero-grid">
+        <div class="card auto-batch-card">
+          <div class="auto-card-head">
+            <div>
+              <h2 class="title title--2">Add multiple job application URLs</h2>
+              <p class="text text--small">One URL per line (up to 25 per batch). Duplicates and unsafe URLs are flagged automatically.</p>
+            </div>
+            <label class="button button--ghost auto-import-label" for="auto-file-import">
+              Import .txt / .csv
+              <input type="file" id="auto-file-import" accept=".txt,.csv,text/plain,text/csv" hidden />
+            </label>
+          </div>
+          <textarea
+            id="auto-urls-input"
+            class="auto-textarea"
+            rows="6"
+            placeholder="https://boards.greenhouse.io/company/jobs/12345&#10;https://jobs.lever.co/company/role-id&#10;https://forms.gle/..."
+            aria-label="Job application URLs"
+          ></textarea>
+          <div id="auto-url-preview" class="auto-url-preview" hidden></div>
+          <div class="auto-batch-footer">
+            <div class="auto-status-msg" id="auto-batch-msg" role="status" aria-live="polite"></div>
+            <div class="auto-batch-btns">
+              <button type="button" class="button button--ghost" id="auto-clear-btn">Clear</button>
+              <button type="button" class="button button--primary" id="auto-start-btn">Start automated batch</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card auto-controls-card">
+          <h2 class="title title--2">Execution policy</h2>
+          <p class="text text--small">Controls apply to your account across every batch. External passwords, CAPTCHAs, and legal declarations are never bypassed.</p>
+
+          <label class="auto-toggle-row" for="auto-submit-toggle">
+            <input type="checkbox" id="auto-submit-toggle" />
+            <span>
+              <strong>Auto-submit supported forms</strong>
+              <small>When ON, fully filled forms with zero missing or sensitive fields are submitted automatically and verified for a confirmation message. When OFF, runs pause at <em>Ready to submit</em>.</small>
+            </span>
+          </label>
+
+          <div class="auto-setting-row">
+            <label for="auto-concurrency-select"><strong>Parallel browsers</strong><small>Isolated Chromium contexts (1&ndash;3)</small></label>
+            <select id="auto-concurrency-select" class="select-like">
+              <option value="1">1 at a time</option>
+              <option value="2">2 parallel</option>
+              <option value="3">3 parallel</option>
+            </select>
+          </div>
+
+          <div class="auto-session-box" id="auto-session-box">
+            <div class="auto-session-head">
+              <strong>Connected browser session</strong>
+              <span class="auto-badge" id="auto-session-badge">Not connected</span>
+            </div>
+            <p class="text text--small" id="auto-session-note">Sign in to Google once in a separate Chrome, Edge, or Brave window so sign-in-protected forms reuse your session automatically. Your personal browser profile and passwords are never touched.</p>
+            <div class="auto-session-controls">
+              <select id="auto-browser-select" class="select-like" aria-label="Choose browser for sign-in"></select>
+              <button type="button" class="button button--secondary" id="auto-session-open-btn">Sign in once</button>
+              <button type="button" class="button button--ghost" id="auto-session-clear-btn" hidden>Clear</button>
+            </div>
+          </div>
+
+          <div class="auto-safety-box">
+            <strong>Built-in safety &amp; truth guarantees</strong>
+            <ul>
+              <li>Local Ollama <code>qwen2.5:3b</code> only (no cloud fallback).</li>
+              <li>Verified profile facts &amp; Document Studio uploads only.</li>
+              <li>Submissions marked <em>Submitted (verified)</em> only on real confirmation text.</li>
+              <li>Login/MFA/CAPTCHA sites pause cleanly without storing passwords.</li>
+            </ul>
+          </div>
+        </aside>
+      </section>
+
+      <section class="auto-kpi-strip" id="auto-kpi-strip" aria-label="Automation queue counters">
+        <button type="button" class="auto-kpi is-active" data-filter="all"><strong id="ak-total">0</strong><span>Total links</span></button>
+        <button type="button" class="auto-kpi" data-filter="queued"><strong id="ak-queued">0</strong><span>Queued</span></button>
+        <button type="button" class="auto-kpi" data-filter="processing"><strong id="ak-processing">0</strong><span>Processing</span></button>
+        <button type="button" class="auto-kpi auto-kpi--info" data-filter="ready_to_submit"><strong id="ak-ready">0</strong><span>Ready to submit</span></button>
+        <button type="button" class="auto-kpi auto-kpi--success" data-filter="submitted_verified"><strong id="ak-submitted">0</strong><span>Submitted</span></button>
+        <button type="button" class="auto-kpi auto-kpi--warn" data-filter="awaiting_student_information"><strong id="ak-info">0</strong><span>Needs info</span></button>
+        <button type="button" class="auto-kpi auto-kpi--warn" data-filter="login_required"><strong id="ak-login">0</strong><span>Login required</span></button>
+        <button type="button" class="auto-kpi auto-kpi--warn" data-filter="manual_intervention_required"><strong id="ak-manual">0</strong><span>Manual review</span></button>
+        <button type="button" class="auto-kpi auto-kpi--danger" data-filter="failed"><strong id="ak-failed">0</strong><span>Failed</span></button>
+      </section>
+
+      <section class="card auto-queue-card">
+        <div class="auto-queue-head">
+          <div>
+            <h2 class="title title--2">Automation queue</h2>
+            <p class="text text--small" id="auto-queue-subtitle">Loading queue&hellip;</p>
+          </div>
+          <div class="auto-queue-head__actions">
+            <button type="button" class="button button--secondary" id="auto-process-now-btn">Process queued</button>
+          </div>
+        </div>
+        <div class="auto-table-wrap">
+          <table class="auto-table" aria-label="Automated job applications">
+            <thead>
+              <tr>
+                <th>Role / URL</th>
+                <th>Platform</th>
+                <th>Status</th>
+                <th>Evidence Summary</th>
+                <th>Details / Review Reason</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="auto-queue-tbody">
+              <tr><td colspan="6" class="auto-empty">Loading queue&hellip;</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Live Centered Form Preview & Filling Progress Modal -->
+  <div id="auto-live-modal" class="auto-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="auto-live-title">
+    <div class="auto-modal auto-modal--live auto-modal--live-split">
+      <div class="auto-modal__head">
+        <div class="auto-live-heading">
+          <span class="auto-live-dot" id="auto-live-dot" aria-hidden="true"></span>
+          <div>
+            <div class="auto-live-title-row">
+              <h2 class="title title--2" id="auto-live-title">Filling application…</h2>
+              <span class="auto-chip auto-chip--info" id="auto-live-queue-pill" hidden></span>
+            </div>
+            <p class="text text--small" id="auto-live-subtitle">Starting automated browser session</p>
+          </div>
+        </div>
+        <button type="button" class="button button--ghost" id="auto-live-minimize">Minimize</button>
+      </div>
+      <div class="auto-live-progress-wrap">
+        <div class="auto-live-progress-bar"><span id="auto-live-bar" style="width: 12%"></span></div>
+        <div class="auto-live-stage-row">
+          <strong id="auto-live-stage">Validating URL</strong>
+          <span id="auto-live-step-meta">Step 1</span>
+        </div>
+      </div>
+      <div class="auto-live-next-banner" id="auto-live-next-banner" hidden></div>
+      <div class="auto-live-split">
+        <div class="auto-live-preview-pane">
+          <div class="auto-live-pane-head">
+            <strong>Live form preview</strong>
+            <span id="auto-live-shot-label" class="text text--small">Waiting for form…</span>
+          </div>
+          <div class="auto-live-preview-frame" id="auto-live-preview-frame">
+            <img id="auto-live-preview-img" alt="Live preview of the application form being filled" hidden />
+            <div class="auto-live-preview-empty" id="auto-live-preview-empty">Opening application page in Chrome…</div>
+          </div>
+        </div>
+        <div class="auto-live-fields-pane">
+          <div class="auto-live-pane-head">
+            <strong>Entering details</strong>
+            <span id="auto-live-field-count" class="text text--small">0 fields</span>
+          </div>
+          <div id="auto-live-body" class="auto-live-body">
+            <p class="text text--small">Preparing fields from your verified Career Profile and Auto-Apply answers…</p>
+          </div>
+        </div>
+      </div>
+      <div class="auto-live-footer" id="auto-live-footer">
+        <a class="button button--ghost" id="auto-live-open-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Open original form</a>
+        <button type="button" class="button button--secondary" id="auto-live-evidence-btn" hidden>View screenshots &amp; evidence</button>
+        <button type="button" class="button button--primary" id="auto-live-signin-btn" hidden>Sign in once</button>
+        <button type="button" class="button button--primary" id="auto-live-info-btn" hidden>Provide info</button>
+        <button type="button" class="button button--ghost" id="auto-live-close-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Missing Student Info Modal (no password inputs ever) -->
+  <div id="auto-info-modal" class="auto-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="auto-info-title">
+    <div class="auto-modal">
+      <div class="auto-modal__head">
+        <h2 class="title title--2" id="auto-info-title">Provide missing information</h2>
+        <button type="button" class="icon-button" data-close-modal="auto-info-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="text text--small">Saved once to your Career Profile automation memory and reused across future applications. Never enter external website passwords here.</p>
+      <form id="auto-info-form" class="auto-info-form"></form>
+    </div>
+  </div>
+
+  <!-- Delete Job Link Confirmation Modal -->
+  <div id="auto-delete-modal" class="auto-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="auto-delete-title">
+    <div class="auto-modal auto-modal--confirm">
+      <div class="auto-modal__head">
+        <h2 class="title title--2" id="auto-delete-title">Delete job link?</h2>
+        <button type="button" class="icon-button" data-close-modal="auto-delete-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="auto-delete-body">
+        <p class="text text--small">This will remove this job link and its automation logs/screenshots from your queue. You can re-add the link later if needed.</p>
+        <div class="auto-delete-target">
+          <strong id="auto-delete-job-title">Job link</strong>
+          <span id="auto-delete-job-url"></span>
+        </div>
+        <div class="auto-delete-warn" id="auto-delete-submitted-warn" hidden>
+          This application is already marked <strong>Submitted (verified)</strong>. Deleting it only removes it from this queue; your Applications history will be preserved.
+        </div>
+        <p class="text text--small" id="auto-delete-error" style="color:#b91c1c;margin:0;" hidden></p>
+      </div>
+      <div class="auto-batch-btns">
+        <button type="button" class="button button--ghost" id="auto-delete-cancel-btn" data-close-modal="auto-delete-modal">Cancel</button>
+        <button type="button" class="button button--danger" id="auto-delete-confirm-btn">Delete job link</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Execution Details Modal -->
+  <div id="auto-detail-modal" class="auto-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="auto-detail-title">
+    <div class="auto-modal auto-modal--wide">
+      <div class="auto-modal__head">
+        <h2 class="title title--2" id="auto-detail-title">Execution details</h2>
+        <button type="button" class="icon-button" data-close-modal="auto-detail-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="auto-detail-body" class="auto-detail-body"></div>
+    </div>
+  </div>
+</body>
+</html>

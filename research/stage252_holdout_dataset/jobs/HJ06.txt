@@ -1,0 +1,3 @@
+Application Security Specialist
+Required: Penetration Testing, OWASP, Burp Suite OR Qualys.
+Preferred: Wireshark, Metasploit.

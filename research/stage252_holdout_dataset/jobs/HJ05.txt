@@ -1,0 +1,3 @@
+Endpoint Threat Detection Analyst
+Required: SIEM OR Splunk, CrowdStrike, Incident Response.
+Preferred: Threat Intelligence, IDS.

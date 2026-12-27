@@ -1,0 +1,3 @@
+Cloud Governance Architect
+Required: Zero Trust, AWS, IAM, NIST.
+Preferred: ISO 27001, SOC 2.

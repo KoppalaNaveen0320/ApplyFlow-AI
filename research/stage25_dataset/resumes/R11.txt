@@ -1,0 +1,4 @@
+Candidate R11 - Cybersecurity Graduate
+Academic Projects:
+- Packet Analyzer: Inspected network traffic in Wireshark and scanned lab hosts with Nmap.
+Technical Skills: Linux, Python, OWASP.

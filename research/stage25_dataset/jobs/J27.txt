@@ -1,0 +1,3 @@
+Clinical Informatics Analyst
+Required: EHR, Epic, HIPAA.
+Preferred: ICD-10, SQL.

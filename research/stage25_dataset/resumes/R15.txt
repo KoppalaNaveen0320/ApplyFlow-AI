@@ -1,0 +1,4 @@
+Candidate R15 - Vulnerability Analyst
+Career Objective: Seeking to learn CloudFormation and Kubernetes security.
+Experience:
+- Security Intern (2025): Ran Nmap scans, Wireshark captures, and Metasploit lab validations on Linux.

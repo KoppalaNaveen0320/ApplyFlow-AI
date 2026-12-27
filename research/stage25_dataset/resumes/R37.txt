@@ -1,0 +1,3 @@
+Candidate R37 - Release Automation Engineer
+Experience:
+- Automation Engineer (2022-2026): Built CI/CD workflows with Jenkins, GitHub Actions, Docker, and Podman.

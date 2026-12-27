@@ -1,0 +1,235 @@
+/* Interview Readiness — Diagnostic Intelligence Dashboard (Phase 4.1)
+ * Crisp tabular mastery summary + category cards + distinct missing concept pills.
+ */
+.ir-metrics {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.af-app-shell .ir-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 16px 18px;
+  min-width: 0;
+  border-top: 3px solid color-mix(in srgb, var(--brand) 26%, var(--border));
+}
+
+.af-app-shell .ir-metric:nth-child(3) { border-top-color: var(--success); }
+.af-app-shell .ir-metric:nth-child(4) { border-top-color: var(--warning); }
+
+.ir-metric__label {
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.ir-metric__value {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.ir-metric__value--date {
+  font-size: 15px;
+  padding-top: 6px;
+}
+
+.ir-metric__sub {
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.ir-grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.ir-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.ir-cat-card {
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--brand);
+  border-radius: 12px;
+  padding: 15px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ir-cat-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ir-cat-card__stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.ir-cat-card__stats b {
+  color: var(--text);
+  display: block;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ir-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 12px;
+}
+
+.ir-timeline__row {
+  display: grid;
+  grid-template-columns: 94px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  font-size: 12.5px;
+}
+
+.ir-timeline__date {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.ir-timeline__bars {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.ir-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.ir-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--brand);
+}
+
+.ir-bar--fb > span {
+  background: var(--success);
+}
+
+.ir-timeline__meta {
+  color: var(--muted);
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+.ir-session-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 15px 16px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--surface);
+  flex-wrap: wrap;
+  transition: border-color 140ms ease;
+}
+
+.ir-session-row:hover {
+  border-color: color-mix(in srgb, var(--brand) 36%, var(--border));
+}
+
+.ir-session-row__main {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.ir-session-row__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ir-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.ir-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ir-subhead {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.ir-subhead--warning {
+  color: var(--warning);
+}
+
+.ir-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 550;
+  background: var(--selected);
+  color: var(--brand-hover);
+  border: 1px solid color-mix(in srgb, var(--brand) 22%, var(--border));
+}
+
+.ir-pill--gap {
+  background: color-mix(in srgb, var(--highlight) 26%, var(--surface));
+  color: var(--warning);
+  border-color: color-mix(in srgb, var(--warning) 30%, var(--border));
+}
+
+@media (max-width: 1180px) {
+  .ir-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ir-cat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 900px) {
+  .ir-grid-2, .ir-two-col { grid-template-columns: 1fr; }
+  .ir-cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .ir-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ir-cat-grid { grid-template-columns: 1fr; }
+  .ir-timeline__row { grid-template-columns: 78px 1fr; }
+  .ir-timeline__meta { grid-column: 1 / -1; white-space: normal; }
+}

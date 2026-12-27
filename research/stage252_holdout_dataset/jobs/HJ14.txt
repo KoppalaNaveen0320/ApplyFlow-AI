@@ -1,0 +1,3 @@
+Senior CI/CD & GitOps Engineer
+Required: Kubernetes, Jenkins OR GitHub Actions, ArgoCD.
+Preferred: Helm, Prometheus.

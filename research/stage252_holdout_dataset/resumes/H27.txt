@@ -1,0 +1,3 @@
+Applicant H27 - Nursing Informatics Intern
+Academic Projects:
+- Triage Simulation: Applied Emergency Triage, Patient Care protocols, HIPAA rules, and EHR charting.

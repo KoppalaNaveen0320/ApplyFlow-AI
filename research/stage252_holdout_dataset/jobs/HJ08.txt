@@ -1,0 +1,3 @@
+Senior Analytics & BI Engineer
+Required: SQL, dbt OR Snowflake, Looker OR Tableau.
+Preferred: ClickHouse, Airflow.

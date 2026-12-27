@@ -1,0 +1,3 @@
+Junior Network Security Analyst
+Required: Nmap, Wireshark, Linux.
+Preferred: Metasploit, Python.

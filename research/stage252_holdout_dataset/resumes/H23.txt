@@ -1,0 +1,3 @@
+Applicant H23 - Business Analytics Graduate
+Academic Projects:
+- Pricing Cohort Study: Modeled margin sensitivities in MS Excel and queried SQL datasets alongside Tableau charts.

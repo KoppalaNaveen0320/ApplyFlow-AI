@@ -1,0 +1,3 @@
+GitOps Platform Engineer
+Required: ArgoCD, Helm, Kubernetes.
+Preferred: Azure, Terraform.

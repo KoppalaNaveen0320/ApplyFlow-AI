@@ -1,0 +1,3 @@
+Junior Quantitative Data Analyst
+Required: Python, Pandas, NumPy, SQL.
+Preferred: Jupyter, Spark.

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Review — ApplyFlow AI</title>
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+  <link rel="stylesheet" href="/css/global.css" />
+  <link rel="stylesheet" href="/css/pages/application-review.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <script src="/js/utils.js" defer></script>
+  <script src="/js/api.js" defer></script>
+  <script src="/js/state.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/interactions.js" defer></script>
+  <script src="/js/tabs.js" defer></script>
+  <script src="/js/pages/application-review.js" defer></script>
+</head>
+<body data-page="review">
+  <div class="app">
+  <header class="topbar af-header">
+    <div class="topbar__primary">
+      <div class="topbar__inner topbar__primary-inner">
+        <div class="topbar__left">
+          <a class="brand" href="/overview" aria-label="ApplyFlow AI — Go to Overview"><span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand__wordmark">ApplyFlow <b>AI</b></span></a>
+        </div>
+        <div class="topbar__center">
+          <button type="button" class="icon-button search-button af-search-bar" aria-label="Search workspace">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7" /><path d="m16 16 5 5" /></svg><span class="af-search-bar__label">Search jobs, applications…</span><kbd>Ctrl K</kbd>
+          </button>
+        </div>
+        <div class="global-actions topbar__right">
+          <button type="button" class="icon-button notify" aria-label="Notifications">
+            <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg><i hidden></i>
+          </button>
+          <span class="avatar" aria-hidden="true">AF</span>
+        </div>
+      </div>
+    </div>
+  </header>
+    <main class="page">
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">APPLICATION REVIEW</span>
+          <h1 class="title title--1">Review application</h1>
+          <p class="text" id="review-subtitle">Loading job and profile details…</p>
+        </div>
+        <div class="page-header__actions">
+          <select id="review-job-select" class="select-like" aria-label="Select job to review"></select>
+          <button type="button" class="button button--secondary" id="review-save-draft">Save draft</button>
+        </div>
+      </div>
+
+      <div id="review-alert"></div>
+      <div id="review-missing-alert"></div>
+
+      <div class="review-layout">
+        <div>
+          <section class="card approval-banner">
+            <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z" /><path d="m8.5 12 2.2 2.2 4.8-5" /></svg>
+            <div>
+              <strong>You are in control</strong>
+              <p class="text">Review every profile field, resume attachment, and application answer. CAPTCHA, OTP, MFA, and legal declarations always require your direct confirmation.</p>
+            </div>
+          </section>
+
+          <section class="card review-section">
+            <div class="card-heading"><div><span class="section-number">1</span><h2 class="title title--2">Candidate information</h2></div><a class="button button--ghost" href="/career">Edit profile</a></div>
+            <div class="review-fields" id="review-candidate-fields"><div><span>Loading…</span><strong>—</strong></div></div>
+          </section>
+
+          <section class="card review-section">
+            <div class="card-heading"><div><span class="section-number">2</span><h2 class="title title--2">Experience &amp; education</h2></div><a class="button button--ghost" href="/career">Edit profile</a></div>
+            <div class="review-fields" id="review-exp-fields"><div><span>Loading…</span><strong>—</strong></div></div>
+          </section>
+
+          <section class="card review-section">
+            <div class="card-heading"><div><span class="section-number">3</span><h2 class="title title--2">Documents</h2></div><a class="button button--ghost" href="/documents">Manage documents</a></div>
+            <div class="review-fields">
+              <div class="attached-file" style="flex-wrap:wrap;">
+                <span class="file-icon"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l4 4v16H6z" /><path d="M14 2v5h5M9 12h6M9 16h6" /></svg></span>
+                <div style="min-width:200px;">
+                  <strong id="review-resume-name">Select a resume</strong>
+                  <p class="text text--small" id="review-resume-meta">Loading your Document Studio resumes…</p>
+                </div>
+                <select id="review-resume-select" class="select-like" aria-label="Select resume"></select>
+              </div>
+            </div>
+          </section>
+
+          <section class="card questions">
+            <div class="card-heading">
+              <div>
+                <span class="section-number">4</span>
+                <div>
+                  <h2 class="title title--2">Application questions</h2>
+                  <p class="text text--small">Edit your responses before saving draft or approving</p>
+                </div>
+              </div>
+            </div>
+            <label for="review-answer" id="review-question-label">Why are you interested in this role?</label>
+            <div class="answer-meta" id="review-ai-meta">
+              <span class="badge badge--info" id="review-ai-badge"><span class="badge__dot"></span>Draft answer</span>
+              <span id="review-ai-status-text">Grounded in your verified Career Profile</span>
+            </div>
+            <div id="review-ai-warnings"></div>
+            <textarea id="review-answer" maxlength="500" placeholder="Write a concise note about why your background fits this role..."></textarea>
+            <div class="answer-actions" style="flex-wrap:wrap;gap:8px;">
+              <span id="answer-char-count">0 / 500 characters</span>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="button button--ghost" id="review-prefill-btn">Draft from profile</button>
+                <button type="button" class="button button--secondary" id="review-generate-ai-btn">Generate AI answer</button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="approval-panel">
+          <section class="card">
+            <span class="label">APPROVAL SUMMARY</span>
+            <div class="job-mini">
+              <span class="company-logo" id="review-company-logo">--</span>
+              <div><strong id="review-job-title">No job selected</strong><p class="text text--small" id="review-job-sub">—</p></div>
+            </div>
+            <div class="summary-row"><span>Profile completeness</span><b id="review-sum-profile">0%</b></div>
+            <div class="summary-row"><span>Resume attached</span><b id="review-sum-resume">None</b></div>
+            <div class="summary-row"><span>Application status</span><b id="review-sum-status">Draft</b></div>
+            <div class="consent">
+              <input type="checkbox" id="consent" />
+              <label for="consent">I confirm this information is accurate and explicitly approve queuing this application.</label>
+            </div>
+            <button type="button" class="button button--primary" id="approve-queue-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg>Approve &amp; queue</button>
+            <p class="text text--small center-text" style="margin-top:10px;">Approval queues the application. Security checks, CAPTCHA, OTP, or portal declarations still require your action.</p>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <a class="demo-auth" href="/login" aria-label="Open authentication demo"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4.5 21a7.5 7.5 0 0 1 15 0" /></svg></a>
+  </div>
+</body>
+</html>

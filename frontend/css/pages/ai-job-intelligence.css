@@ -1,0 +1,203 @@
+/* AI Job Intelligence — Signature Evidence Explorer (Phase 4.1)
+ * Distinct provenance visual system separating:
+ *   1. Deterministic compatibility score (authoritative numeric gauge)
+ *   2. Verified resume evidence (emerald green provenance lane)
+ *   3. Missing requirements (amber gap lane)
+ *   4. Review-required / ambiguous evidence (dashed coral/amber caution lane)
+ *   5. Assistive AI explanation (blue tint assistive lane — never implies verification)
+ */
+.intel-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.18fr);
+  gap: 18px;
+}
+
+/* Authoritative Deterministic Fit Card */
+.fit-card {
+  background: var(--surface);
+  border-top: 3px solid var(--brand);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ring--large {
+  width: 116px;
+  height: 116px;
+  flex-shrink: 0;
+}
+
+.ring--large::after {
+  width: 92px;
+  height: 92px;
+}
+
+.ring--large span {
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -0.04em;
+  color: var(--text);
+}
+
+.ring--large small {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.fit-display {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin: 16px 0 24px;
+  padding: 18px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+}
+
+.fit-display .badge {
+  margin-top: 10px;
+}
+
+.score-breakdown {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.score-breakdown .progress {
+  margin-top: 0;
+  height: 7px;
+}
+
+/* AI Assistive Explanation & Provenance Card */
+.ai-summary {
+  background: linear-gradient(155deg, var(--surface) 0%, color-mix(in srgb, var(--selected) 58%, var(--surface)) 100%);
+  border-color: color-mix(in srgb, var(--brand) 24%, var(--border));
+  border-top: 3px solid var(--brand-hover);
+  display: flex;
+  flex-direction: column;
+}
+
+#intel-explanation-details .af-item-row {
+  border-left: 3px solid var(--brand);
+}
+
+/* Distinguish Verified vs Review-Required lists unmistakably */
+#intel-explanation-details [data-provenance="verified"],
+#intel-explanation-details .intel-verified-lane {
+  border-left: 3px solid var(--success);
+  background: color-mix(in srgb, var(--success) 5%, var(--surface));
+}
+
+#intel-explanation-details [data-provenance="review"],
+#intel-explanation-details .intel-review-lane {
+  border: 1px dashed color-mix(in srgb, var(--warning) 55%, var(--border));
+  background: color-mix(in srgb, var(--highlight) 20%, var(--surface));
+}
+
+.source-note {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  color: var(--brand-hover);
+  padding-top: 14px;
+  border-top: 1px solid color-mix(in srgb, var(--brand) 18%, var(--border));
+}
+
+.source-note span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Requirements Comparison — Clear Verified vs Missing Lanes */
+.compare-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.compare-columns > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-content: flex-start;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+#intel-matching-skills {
+  border-top: 3px solid var(--success);
+  background: color-mix(in srgb, var(--success) 4%, var(--surface));
+}
+
+#intel-missing-skills {
+  border-top: 3px solid var(--warning);
+  background: color-mix(in srgb, var(--highlight) 14%, var(--surface));
+}
+
+.compare-title {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.compare-title.success { color: var(--success); }
+.compare-title.warning { color: var(--warning); }
+
+.skill {
+  font-size: 12px;
+  font-weight: 550;
+  background: var(--surface);
+  color: var(--success);
+  border: 1px solid color-mix(in srgb, var(--success) 26%, var(--border));
+  padding: 5px 10px;
+  border-radius: 7px;
+}
+
+.skill--gap {
+  background: var(--surface);
+  color: var(--warning);
+  border-color: color-mix(in srgb, var(--warning) 30%, var(--border));
+}
+
+/* Recommended Resume Block */
+.resume-rec {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 11px;
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+}
+
+.resume-rec > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.verify-row {
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  color: var(--warning);
+}
+
+.verify-row .text {
+  color: var(--muted);
+  margin: 0;
+}

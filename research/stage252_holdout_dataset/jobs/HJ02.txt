@@ -1,0 +1,4 @@
+About Meridian Software: Competitive PTO and wellness credits.
+Role: Staff Java Streaming Engineer
+Required: Java, Spring Boot, Kafka OR RabbitMQ, PostgreSQL.
+Preferred: gRPC, Docker.

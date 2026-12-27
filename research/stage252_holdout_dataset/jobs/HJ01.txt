@@ -1,0 +1,3 @@
+Backend API Developer
+Required: Python AND (Django OR FastAPI), PostgreSQL.
+Preferred: Redis, Git.

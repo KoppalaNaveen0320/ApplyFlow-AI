@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Workspace — ApplyFlow AI</title>
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+  <link rel="stylesheet" href="/css/global.css" />
+  <link rel="stylesheet" href="/css/pages/job-workspace.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <script src="/js/utils.js" defer></script>
+  <script src="/js/api.js" defer></script>
+  <script src="/js/state.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/interactions.js" defer></script>
+  <script src="/js/tabs.js" defer></script>
+  <script src="/js/pages/job-workspace.js" defer></script>
+</head>
+<body data-page="workspace">
+  <div class="app">
+  <header class="topbar af-header">
+    <div class="topbar__primary">
+      <div class="topbar__inner topbar__primary-inner">
+        <div class="topbar__left">
+          <a class="brand" href="/overview" aria-label="ApplyFlow AI — Go to Overview"><span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand__wordmark">ApplyFlow <b>AI</b></span></a>
+        </div>
+        <div class="topbar__center">
+          <button type="button" class="icon-button search-button af-search-bar" aria-label="Search workspace">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7" /><path d="m16 16 5 5" /></svg><span class="af-search-bar__label">Search jobs, applications…</span><kbd>Ctrl K</kbd>
+          </button>
+        </div>
+        <div class="global-actions topbar__right">
+          <button type="button" class="icon-button notify" aria-label="Notifications">
+            <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg><i hidden></i>
+          </button>
+          <span class="avatar" aria-hidden="true">AF</span>
+        </div>
+      </div>
+    </div>
+  </header>
+    <main class="page">
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">JOB WORKSPACE</span>
+          <h1 class="title title--1">Job workspace</h1>
+          <p class="text">Add up to 25 job URLs. We’ll validate each source before any analysis begins.</p>
+        </div>
+        <div class="page-header__actions">
+          <input type="file" id="jw-import-input" accept=".csv,.txt" hidden />
+          <button type="button" class="button button--secondary" id="jw-import-csv-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16" /></svg>Import CSV / TXT</button>
+          <button type="button" class="button button--primary" id="jw-manual-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>Add job manually</button>
+        </div>
+      </div>
+
+      <div id="jw-alert"></div>
+
+      <div class="workspace-grid">
+        <section class="card url-card">
+          <div class="card-heading">
+            <div>
+              <h2 class="title title--2">Add job URLs</h2>
+              <p class="text text--small">One URL per line. Normalized duplicates are blocked automatically.</p>
+            </div>
+            <span class="capacity" id="workspace-capacity">0 / 25</span>
+          </div>
+          <label class="field-label" for="job-urls">Job links</label>
+          <textarea id="job-urls" placeholder="https://company.com/careers/role&#10;https://jobs.lever.co/company/role"></textarea>
+          <div class="validation-summary">
+            <span class="valid"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span id="count-valid">0 valid</span></span>
+            <span class="duplicate"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.2 1.2" /><path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.2-1.2" /></svg><span id="count-duplicate">0 duplicate</span></span>
+            <span><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 21h20z" /><path d="M12 9v5M12 18h.01" /></svg><span id="count-invalid">0 invalid</span></span>
+            <button type="button" id="clear-urls-btn">Clear all</button>
+          </div>
+          <div class="workspace-actions">
+            <p class="text text--small">Public job links extract automatically. Inaccessible links can generate an AI-inferred description from a job title or use manual entry.</p>
+            <button type="button" class="button button--primary" id="start-analysis-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 1.6 5.1L19 9l-5.4 1.9L12 16l-1.6-5.1L5 9l5.4-1.9z" /><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z" /></svg>Save &amp; extract jobs</button>
+          </div>
+        </section>
+
+        <section class="card process-card">
+          <span class="label">HOW IT WORKS</span>
+          <div class="process-step"><span class="active">01</span><div><strong>Validate &amp; deduplicate</strong><p class="text text--small">Normalize each URL and prevent duplicate entries.</p></div></div><div class="process-step"><span class="">02</span><div><strong>Extract job details</strong><p class="text text--small">Fetch accessible public descriptions or enter manually.</p></div></div><div class="process-step"><span class="">03</span><div><strong>Compare your profile</strong><p class="text text--small">Create an explainable compatibility estimate.</p></div></div><div class="process-step"><span class="">04</span><div><strong>Review before applying</strong><p class="text text--small">You approve all information before submission.</p></div></div>
+        </section>
+      </div>
+
+      <section class="card source-results">
+        <div class="card-heading">
+          <div>
+            <h2 class="title title--2">Saved jobs</h2>
+            <p class="text text--small">Search, edit descriptions, or open compatibility analysis.</p>
+          </div>
+          <div class="job-filters">
+            <input id="jw-search" type="search" aria-label="Search saved jobs" placeholder="Search saved jobs..." />
+            <select id="jw-sort" class="select-like" aria-label="Sort saved jobs">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="deadline">Earliest deadline</option>
+              <option value="company">Company A to Z</option>
+            </select>
+            <select id="jw-filter-status" class="select-like" aria-label="Filter extraction status">
+              <option value="">All extraction states</option>
+              <option value="completed">Description found</option>
+              <option value="partial">Partially extracted</option>
+              <option value="ai_inferred">AI-inferred description</option>
+              <option value="title_required">Manual title required</option>
+              <option value="auth_required">Authentication required</option>
+              <option value="captcha_restricted">CAPTCHA restricted</option>
+              <option value="redirect_failed">Redirect failed</option>
+              <option value="network_timeout">Network timeout</option>
+              <option value="unsupported_format">Unsupported format</option>
+              <option value="failed">Extraction failed</option>
+              <option value="pending">Queued</option>
+            </select>
+            <span class="badge badge--info" id="jw-total-badge">0 jobs</span>
+          </div>
+        </div>
+        <div class="jw-split" id="jw-split">
+          <div class="result-table">
+            <div class="table-head"><span>JOB</span><span>SOURCE</span><span>URL STATUS</span><span>EXTRACTION</span><span>ACTIONS</span></div>
+            <div id="jw-table-rows"><div class="table-row"><span>Loading saved jobs…</span></div></div>
+          </div>
+          <aside class="jw-inspector" id="jw-inspector" aria-label="Selected job details" hidden></aside>
+        </div>
+      </section>
+    </main>
+    <a class="demo-auth" href="/login" aria-label="Open authentication demo"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4.5 21a7.5 7.5 0 0 1 15 0" /></svg></a>
+  </div>
+</body>
+</html>

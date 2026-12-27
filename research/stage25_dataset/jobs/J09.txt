@@ -1,0 +1,3 @@
+Cloud Security Architect
+Required: AWS, IAM, Zero Trust, NIST.
+Preferred: ISO 27001, Terraform.

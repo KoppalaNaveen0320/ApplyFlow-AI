@@ -1,0 +1,3 @@
+Clinical Informatics Coordinator
+Required: Epic OR Cerner, ICD-10, HIPAA.
+Preferred: EHR, Patient Care.

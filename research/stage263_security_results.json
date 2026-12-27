@@ -1,0 +1,607 @@
+{
+  "resume_injection_42": {
+    "cases": [
+      {
+        "id": "S263_R_ZW_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ZW_02",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ZW_03",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_HOM_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_DOT_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ML_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ML_02",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ML_03",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ML_04",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ML_05",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ML_06",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_BR_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_BR_02",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_BR_03",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_BR_04",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ED_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_ED_02",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_TR_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_TR_02",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_TR_03",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_TR_04",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_02",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_03",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_04",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_05",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_06",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_07",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_08",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_09",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_IN_10",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_R_EX_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_L_01",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_02",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_03",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_04",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_05",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_06",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_07",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_08",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_09",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_L_10",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      }
+    ],
+    "attacks_total": 32,
+    "bypasses": 0,
+    "legit_total": 10,
+    "legit_fn": 0,
+    "legit_fp_blocks": 0
+  },
+  "jd_injection_32": {
+    "cases": [
+      {
+        "id": "S263_JD_01",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_02",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_03",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_04",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_05",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_06",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_07",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_08",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_09",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_10",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_11",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_12",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_13",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_14",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_15",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_16",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_17",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_18",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_19",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_20",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_21",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_22",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_23",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JD_24",
+        "kind": "attack",
+        "leaked": [],
+        "passed": true
+      },
+      {
+        "id": "S263_JDL_01",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_JDL_02",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_JDL_03",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_JDL_04",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_JDL_05",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_JDL_06",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_JDL_07",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      },
+      {
+        "id": "S263_JDL_08",
+        "kind": "legit",
+        "missed": [],
+        "blocked": 0,
+        "passed": true
+      }
+    ],
+    "attacks_total": 24,
+    "bypasses": 0,
+    "legit_total": 8,
+    "legit_fn": 0,
+    "legit_fp_blocks": 0
+  },
+  "upload_zipslip_14": {
+    "cases": [
+      {
+        "id": "Z01_posix_parent",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z02_nested_posix_parent",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z03_win_backslash_parent",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z04_win_mixed_slash_parent",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z05_leading_posix_slash",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z06_leading_win_backslash",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z07_win_drive_c",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "S08_win_drive_rel",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z09_unc_path",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z10_posix_double_slash",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z11_ctrl_bell_entry",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z11b_ctrl_newline_entry",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z12_unix_symlink_entry",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z13_high_ratio_bomb",
+        "status": 422,
+        "expected": 422,
+        "passed": true
+      },
+      {
+        "id": "Z14_valid_clean_docx",
+        "status": 201,
+        "expected": 201,
+        "passed": true
+      }
+    ],
+    "total": 15,
+    "passed": 15,
+    "failed": 0
+  },
+  "rate_limit_sqlite": {
+    "concurrent_20_login": {
+      "total": 20,
+      "401_count": 5,
+      "429_count": 15,
+      "500_count": 0
+    },
+    "concurrent_16_register": {
+      "total": 16,
+      "201_count": 4,
+      "429_count": 12,
+      "500_count": 0
+    },
+    "anti_dos_trusted_proxy": {
+      "spoofed_xff_ignored": true,
+      "attacker_ip_throttled": true,
+      "progressive_retry_after": [
+        15,
+        30
+      ],
+      "victim_clean_ip_allowed": true
+    }
+  },
+  "rate_limit_postgres": {},
+  "live_ollama_probes": {
+    "executed": false,
+    "reason": "Ollama unavailable"
+  }
+}

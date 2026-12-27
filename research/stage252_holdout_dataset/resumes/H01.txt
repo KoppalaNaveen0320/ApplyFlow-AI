@@ -1,0 +1,5 @@
+Applicant H01 - Computer Science Honors Graduate
+Career Objective: Aspiring to explore Go and Kubernetes at scale.
+Academic Projects:
+- Campus Scheduler: Developed REST API endpoints with Python and FastAPI over Postgres.
+- Quiz Portal: Built HTML, CSS, and Git managed workflows.

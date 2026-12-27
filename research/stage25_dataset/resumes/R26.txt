@@ -1,0 +1,3 @@
+Candidate R26 - Cloud Computing Graduate
+Academic Projects:
+- Cloud Lab: Provisioned AWS EC2 and S3 buckets using Terraform and Linux shell scripts.

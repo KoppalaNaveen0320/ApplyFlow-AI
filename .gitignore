@@ -1,0 +1,29 @@
+# Environment secrets
+.env
+backend/.env
+.env.*
+!.env.example
+!backend/.env.example
+!stage28_staging/backend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local databases, uploads, logs & backups
+*.db
+*.db.*
+*.db.bak
+*.log
+uploads/
+backend/uploads/
+_backups/
+stage28_staging/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

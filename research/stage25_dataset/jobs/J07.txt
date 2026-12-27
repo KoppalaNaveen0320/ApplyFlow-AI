@@ -1,0 +1,3 @@
+SOC Analyst
+Required: SIEM or Splunk, Incident Response, Linux.
+Preferred: Python, Wireshark.

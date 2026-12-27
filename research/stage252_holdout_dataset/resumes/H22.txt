@@ -1,0 +1,4 @@
+Applicant H22 - Principal Platform Automation Lead
+Work History:
+1) Principal DevOps Lead, IronGate (2020-2026): Standardized Terraform, Ansible, Pulumi, GitHub Actions, and AWS fleets.
+2) Senior Build Engineer, HarborNet (2016-2020): Managed Jenkins, Prometheus, Grafana, PostgreSQL, and Kubernetes.

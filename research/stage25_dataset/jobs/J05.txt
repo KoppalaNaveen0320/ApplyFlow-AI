@@ -1,0 +1,3 @@
+Web UI Fresher
+Required: HTML, CSS, Git.
+Preferred: Python, Django.

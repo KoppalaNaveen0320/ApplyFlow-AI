@@ -1,0 +1,4 @@
+Candidate R23 - BI & Data Engineer
+Experience:
+- Data Engineer (2021-2025): Designed Snowflake warehouses, SQL transformations, dbt models, and Power BI reports.
+Technical Skills: Python, Git.

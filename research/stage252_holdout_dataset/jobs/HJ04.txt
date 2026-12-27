@@ -1,0 +1,3 @@
+Full Stack TypeScript Engineer
+Required: React, TypeScript, Node.js, GraphQL OR MongoDB.
+Preferred: Next.js, Docker.

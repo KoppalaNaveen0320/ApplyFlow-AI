@@ -1,0 +1,3 @@
+Candidate R49 - Healthcare Data Analyst
+Experience:
+- Health Data Analyst (2022-2026): Audited ICD-10 claims in SQL and Meditech EHR under HIPAA rules.

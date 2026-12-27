@@ -1,0 +1,5 @@
+Candidate R08 - Systems & Research Software Engineer
+Summary: Experienced in Research and Development software tooling.
+Experience:
+- Software Engineer (2021-2025): Built Go backend workers, MongoDB storage pipelines, and Docker containers.
+- Academic Projects: Implemented Objective-C mobile utilities.

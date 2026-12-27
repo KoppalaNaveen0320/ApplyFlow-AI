@@ -1,0 +1,5 @@
+Candidate R01 - Computer Science Graduate
+Education: B.S. in Computer Science, 2026.
+Academic Projects:
+- Course Portal: Built REST APIs in Python and FastAPI backed by PostgreSQL.
+- UI Dashboard: Created HTML and CSS views with Git version control.

@@ -1,0 +1,4 @@
+Candidate R29 - Multi-Cloud Architect
+Work History:
+1) Principal Cloud Architect (2021-2026): Designed GCP and AWS landing zones using Terraform and Kubernetes.
+2) Cloud Lead (2017-2021): Migrated Azure workloads, Docker containers, and PostgreSQL databases.
