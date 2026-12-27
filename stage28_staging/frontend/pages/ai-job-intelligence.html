@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Job Intelligence — ApplyFlow AI</title>
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+  <link rel="stylesheet" href="/css/global.css" />
+  <link rel="stylesheet" href="/css/pages/ai-job-intelligence.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <script src="/js/utils.js" defer></script>
+  <script src="/js/api.js" defer></script>
+  <script src="/js/state.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/interactions.js" defer></script>
+  <script src="/js/tabs.js" defer></script>
+  <script src="/js/pages/ai-job-intelligence.js" defer></script>
+</head>
+<body data-page="intelligence">
+  <div class="app">
+  <header class="topbar af-header">
+    <div class="topbar__primary">
+      <div class="topbar__inner topbar__primary-inner">
+        <div class="topbar__left">
+          <a class="brand" href="/overview" aria-label="ApplyFlow AI — Go to Overview"><span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand__wordmark">ApplyFlow <b>AI</b></span></a>
+        </div>
+        <div class="topbar__center">
+          <button type="button" class="icon-button search-button af-search-bar" aria-label="Search workspace">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7" /><path d="m16 16 5 5" /></svg><span class="af-search-bar__label">Search jobs, applications…</span><kbd>Ctrl K</kbd>
+          </button>
+        </div>
+        <div class="global-actions topbar__right">
+          <button type="button" class="icon-button notify" aria-label="Notifications">
+            <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg><i hidden></i>
+          </button>
+          <span class="avatar" aria-hidden="true">AF</span>
+        </div>
+      </div>
+    </div>
+  </header>
+    <main class="page">
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">AI JOB INTELLIGENCE</span>
+          <h1 class="title title--1" id="intel-job-title">Loading job intelligence…</h1>
+          <p class="text" id="intel-job-meta">Select a saved job to inspect compatibility with your profile.</p>
+        </div>
+        <div class="page-header__actions">
+          <select id="intel-job-select" class="select-like" aria-label="Select saved job"></select>
+          <button type="button" class="button button--secondary" id="intel-reanalyze-btn">Reanalyze job</button>
+          <a class="button button--secondary" id="intel-prep-link" href="/interview-prep">Prepare interview</a>
+          <a class="button button--primary" id="intel-review-link" href="/application-review">Continue to review <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+        </div>
+      </div>
+
+      <div id="intel-alert"></div>
+      <div id="intel-poll-controls" style="margin-bottom: 14px;" hidden></div>
+
+      <div class="intel-grid" id="intel-content">
+        <section class="card fit-card">
+          <span class="label">DETERMINISTIC COMPATIBILITY ESTIMATE</span>
+          <div class="fit-display">
+            <div class="ring ring--large" id="intel-ring" style="--ring: 0%"><span id="intel-score">0<small>%</small></span></div>
+            <div>
+              <h2 class="title title--2" id="intel-fit-label">Not analyzed yet</h2>
+              <p class="text" id="intel-fit-sub">Run compatibility analysis against your verified profile.</p>
+              <span class="badge badge--info" id="intel-timestamp"><span class="badge__dot"></span>Waiting for analysis</span>
+            </div>
+          </div>
+          <div class="score-breakdown" id="intel-breakdown"></div>
+        </section>
+
+        <section class="card ai-summary">
+          <div class="card-heading">
+            <div>
+              <span class="spark-icon"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 1.6 5.1L19 9l-5.4 1.9L12 16l-1.6-5.1L5 9l5.4-1.9z" /><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z" /></svg></span>
+              <div>
+                <h2 class="title title--2" id="intel-ai-heading">AI Explanation &amp; Evidence</h2>
+                <p class="text text--small" id="intel-ai-provider-sub">Natural-language explanation of deterministic results</p>
+              </div>
+            </div>
+            <span class="badge badge--info" id="intel-ai-badge"><span class="badge__dot"></span>Deterministic match</span>
+          </div>
+          <div id="intel-explanation-details" class="af-form-stack">
+            <p class="text" id="intel-explanation">Select a job with a description to compute compatibility.</p>
+          </div>
+          <div class="source-note">
+            <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z" /><path d="m8.5 12 2.2 2.2 4.8-5" /></svg>
+            <span id="intel-source-note">Scores are calculated deterministically from your saved profile fields and job description. AI explanations are assistive and never guarantee hiring outcomes.</span>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-heading">
+            <div>
+              <div>
+                <h2 class="title title--2">Requirements comparison</h2>
+                <p class="text text--small">Deterministic profile match &amp; extracted required vs preferred skills</p>
+              </div>
+            </div>
+          </div>
+          <div class="compare-columns">
+            <div id="intel-matching-skills">
+              <span class="compare-title success">Matching skills</span>
+            </div>
+            <div id="intel-missing-skills">
+              <span class="compare-title warning">Missing skills</span>
+            </div>
+          </div>
+          <div id="intel-extracted-reqs" style="margin-top:16px;"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-heading">
+            <div>
+              <div>
+                <h2 class="title title--2">Recommended resume &amp; alignment</h2>
+                <p class="text text--small">Matched from your Document Studio and Career Profile</p>
+              </div>
+            </div>
+            <a class="button button--ghost" href="/documents">Manage resumes</a>
+          </div>
+          <div class="resume-rec" id="intel-resume-rec">
+            <span class="file-icon"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l4 4v16H6z" /><path d="M14 2v5h5M9 12h6M9 16h6" /></svg></span>
+            <div>
+              <strong>No resume selected</strong>
+              <p class="text text--small">Upload a resume in Document Studio.</p>
+            </div>
+          </div>
+          <hr />
+          <h3 class="title title--3">Experience &amp; education check</h3>
+          <div id="intel-exp-edu" class="af-item-list"></div>
+        </section>
+      </div>
+    </main>
+    <a class="demo-auth" href="/login" aria-label="Open authentication demo"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4.5 21a7.5 7.5 0 0 1 15 0" /></svg></a>
+  </div>
+</body>
+</html>

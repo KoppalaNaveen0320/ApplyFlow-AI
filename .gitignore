@@ -22,7 +22,15 @@ venv/
 uploads/
 backend/uploads/
 _backups/
-stage28_staging/
+# Exclude all local runtime state, DBs, secrets, cookies, and temp packages in stage28_staging/
+stage28_staging/.env*
+!stage28_staging/backend/.env.example
+stage28_staging/.local_manual_env/
+stage28_staging/.testdeps/
+stage28_staging/logs/
+stage28_staging/uploads/
+stage28_staging/backend/uploads/
+stage28_staging/**/__pycache__/
 
 # OS / Editor
 .DS_Store

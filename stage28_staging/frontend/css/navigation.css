@@ -1,0 +1,967 @@
+/* ApplyFlow AI — Single-Row Primary Navigation & Purposeful Workspace Directories (Phase 5.1)
+ * One crisp 56px top bar with 6 primary destinations (Overview, Career, Opportunities,
+ * Applications, Interviews, Insights) + utility cluster (Search, Quick Add, Bell, Account).
+ * No second sticky header row. No vertical sidebar.
+ * Secondary dropdowns reserved strictly for Quick Add and Account menu actions.
+ */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header, 40);
+  background: color-mix(in srgb, var(--surface) 97%, transparent);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-xs);
+}
+
+.topbar__inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 clamp(14px, 2.2vw, 32px);
+}
+
+/* Single Primary Bar (56px) */
+.topbar__primary {
+  height: var(--af-primary-h, 56px);
+}
+
+.topbar__primary-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.topbar__left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  padding: 4px 2px;
+  border-radius: var(--radius-sm);
+}
+
+.brand b {
+  color: var(--brand);
+}
+
+.brand__mark {
+  position: relative;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: var(--brand);
+  display: flex;
+  gap: 2px;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 5px;
+  flex-shrink: 0;
+}
+
+.brand__mark span {
+  width: 4px;
+  background: var(--surface);
+  border-radius: 3px 3px 1px 1px;
+}
+
+.brand__mark span:nth-child(1) { height: 6px; opacity: 0.72; }
+.brand__mark span:nth-child(2) { height: 11px; opacity: 0.88; }
+.brand__mark span:nth-child(3) { height: 14px; }
+
+.af-hamburger {
+  display: none;
+}
+
+/* Center: Compact Single-Row Primary Navigation (6 links) */
+.af-primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 100%;
+  min-width: 0;
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
+.af-primary-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  padding: 0 13px;
+  color: var(--muted);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: -0.008em;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  border-radius: 0;
+  transition: color 140ms ease, background-color 140ms ease;
+}
+
+.af-primary-link .icon {
+  color: color-mix(in srgb, var(--muted) 86%, var(--surface));
+  flex-shrink: 0;
+  transition: color 140ms ease;
+}
+
+.af-primary-link::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: transparent;
+  transition: background-color 140ms ease;
+}
+
+.af-primary-link:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--surface-2) 55%, transparent);
+}
+
+.af-primary-link:hover .icon {
+  color: var(--brand-hover);
+}
+
+.af-primary-link.is-active {
+  color: var(--brand-hover);
+  font-weight: 650;
+  background: color-mix(in srgb, var(--selected) 40%, transparent);
+}
+
+.af-primary-link.is-active .icon {
+  color: var(--brand);
+}
+
+.af-primary-link.is-active::after {
+  background: var(--brand);
+}
+
+/* Right: Utility Controls */
+.global-actions.topbar__right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.search-button.af-search-bar {
+  width: 176px;
+  height: 34px;
+  padding: 0 9px 0 10px;
+  gap: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--muted);
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.search-button.af-search-bar:hover {
+  background: var(--surface);
+  border-color: color-mix(in srgb, var(--brand) 38%, var(--border));
+  color: var(--text);
+}
+
+.af-search-bar__label {
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.search-button.af-search-bar kbd {
+  margin-left: auto;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 5px;
+  padding: 1px 5px;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.af-quick-add__btn {
+  min-height: 34px;
+  height: 34px;
+  padding: 0 11px;
+  gap: 5px;
+  font-size: 12.5px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.af-quick-add__btn .af-chevron {
+  opacity: 0.85;
+  transition: transform 150ms ease;
+}
+
+.af-menu.is-open > .af-quick-add__btn .af-chevron {
+  transform: rotate(180deg);
+}
+
+.notify {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.notify:hover {
+  background: var(--surface-2);
+  border-color: color-mix(in srgb, var(--brand) 28%, var(--border));
+}
+
+.notify i {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  background: var(--attention);
+  border: 2px solid var(--surface);
+  border-radius: 50%;
+  right: 5px;
+  top: 5px;
+}
+
+.af-account__trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 34px;
+  padding: 2px 6px 2px 3px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  color: var(--muted);
+  flex-shrink: 0;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.af-account__trigger:hover,
+.af-account.is-open .af-account__trigger {
+  background: var(--surface-2);
+  border-color: color-mix(in srgb, var(--brand) 30%, var(--border));
+  color: var(--text);
+}
+
+.af-account__trigger.is-active {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--brand) 16%, transparent);
+}
+
+.af-account__trigger .af-chevron {
+  transition: transform 150ms ease;
+}
+
+.af-account.is-open .af-account__trigger .af-chevron {
+  transform: rotate(180deg);
+}
+
+.avatar {
+  border: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--text);
+  color: var(--surface);
+  font-size: 10px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* -------------------------------------------------------------------------
+ * Purposeful In-Page Workspace Directory (in-flow inside <main>, NOT sticky)
+ * 5 domain-tailored layouts keeping all 12 modules 1-click accessible.
+ * ----------------------------------------------------------------------- */
+.af-ws-dir {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 14px;
+  min-height: 36px;
+  flex-wrap: wrap;
+}
+
+.af-ws-dir__eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--muted) 86%, var(--surface));
+  white-space: nowrap;
+}
+
+.af-ws-dir__items {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.af-ws-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 32px;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.25;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 140ms ease, background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.af-ws-link .icon {
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.af-ws-link__hint {
+  font-size: 12px;
+  font-weight: 400;
+  color: color-mix(in srgb, var(--muted) 80%, var(--surface));
+}
+
+.af-ws-link:hover {
+  color: var(--text);
+}
+
+.af-ws-link.is-active {
+  color: var(--brand-hover);
+  font-weight: 650;
+}
+
+/* Variant 1: Overview — crisp compact segmented pill bar */
+.af-ws-dir--pills .af-ws-dir__items {
+  background: var(--surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.af-ws-dir--pills .af-ws-link {
+  padding: 5px 12px;
+  border-radius: 7px;
+}
+
+.af-ws-dir--pills .af-ws-link.is-active {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-xs);
+}
+
+.af-ws-dir--pills .af-ws-link.is-active .icon {
+  color: var(--brand);
+}
+
+/* Variant 2: Career — calm editorial underlined tabs */
+.af-ws-dir--underline {
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0;
+  gap: 18px;
+}
+
+.af-ws-dir--underline .af-ws-dir__eyebrow {
+  padding-bottom: 9px;
+}
+
+.af-ws-dir--underline .af-ws-dir__items {
+  gap: 16px;
+}
+
+.af-ws-dir--underline .af-ws-link {
+  position: relative;
+  padding: 2px 2px 10px;
+  border-radius: 0;
+  background: transparent;
+}
+
+.af-ws-dir--underline .af-ws-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: transparent;
+}
+
+.af-ws-dir--underline .af-ws-link.is-active::after {
+  background: var(--brand);
+}
+
+/* Variant 3: Opportunities — connected 01 → 02 workflow rail */
+.af-ws-dir--sequence {
+  gap: 12px;
+}
+
+.af-ws-seq-arrow {
+  color: color-mix(in srgb, var(--muted) 65%, var(--border));
+  display: inline-flex;
+  align-items: center;
+  padding: 0 2px;
+}
+
+.af-ws-link--seq {
+  padding: 6px 12px 6px 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  gap: 9px;
+  box-shadow: var(--shadow-xs);
+}
+
+.af-ws-link--seq:hover {
+  border-color: color-mix(in srgb, var(--brand) 36%, var(--border));
+}
+
+.af-ws-link--seq.is-active {
+  background: var(--brand-tint);
+  border-color: color-mix(in srgb, var(--brand) 42%, var(--border));
+}
+
+.af-ws-step {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 10.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.af-ws-link--seq.is-active .af-ws-step {
+  background: var(--brand);
+  color: var(--surface);
+}
+
+.af-ws-link__copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.af-ws-link__copy strong {
+  font-size: 12.5px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.af-ws-link--seq.is-active .af-ws-link__copy strong {
+  color: var(--brand-hover);
+}
+
+.af-ws-link__copy small {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+/* Variant 4: Applications — clean hairline-bordered inline rail */
+.af-ws-dir--rail .af-ws-dir__items {
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.af-ws-dir--rail .af-ws-link {
+  padding: 6px 14px;
+  border-radius: 0;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.af-ws-dir--rail .af-ws-link:last-child {
+  border-right: 0;
+}
+
+.af-ws-dir--rail .af-ws-link.is-active {
+  background: var(--selected);
+  color: var(--brand-hover);
+}
+
+/* Variant 5: Interviews — calm studio switcher with vertical bar accent */
+.af-ws-dir--studio .af-ws-link {
+  padding: 5px 11px;
+  border-left: 2px solid transparent;
+  border-radius: 0 7px 7px 0;
+}
+
+.af-ws-dir--studio .af-ws-link:hover {
+  background: color-mix(in srgb, var(--surface-2) 65%, transparent);
+}
+
+.af-ws-dir--studio .af-ws-link.is-active {
+  border-left-color: var(--brand);
+  background: color-mix(in srgb, var(--selected) 70%, transparent);
+}
+
+/* Variant 6: Insights & Account — minimal lean context trail */
+.af-ws-dir--single,
+.af-ws-dir--account {
+  justify-content: space-between;
+  font-size: 12.5px;
+  margin-bottom: 14px;
+}
+
+.af-ws-dir__trail {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.af-ws-dir__sep {
+  color: color-mix(in srgb, var(--muted) 50%, var(--border));
+}
+
+.af-ws-dir__current {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.af-ws-dir__hint {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.af-ws-dir__related {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.af-ws-related,
+.af-ws-dir__back {
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.af-ws-related:hover,
+.af-ws-dir__back:hover {
+  color: var(--brand-hover);
+}
+
+/* Tablet & Compact Desktop Responsiveness */
+@media (max-width: 1260px) {
+  .search-button.af-search-bar {
+    width: 34px;
+    padding: 0;
+    justify-content: center;
+  }
+  .af-search-bar__label,
+  .search-button.af-search-bar kbd {
+    display: none;
+  }
+  .af-primary-link {
+    padding: 0 10px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .af-quick-add__label,
+  .af-quick-add__btn .af-chevron {
+    display: none;
+  }
+  .af-quick-add__btn {
+    width: 34px;
+    padding: 0;
+    justify-content: center;
+  }
+  .af-ws-link__hint {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .topbar__primary-inner {
+    gap: 10px;
+  }
+  .af-primary-link {
+    padding: 0 8px;
+    font-size: 12.5px;
+    gap: 5px;
+  }
+  .af-primary-link .icon {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .af-primary-nav,
+  .af-quick-add {
+    display: none !important;
+  }
+  .notify i {
+    right: 11px;
+    top: 11px;
+  }
+  .af-ws-dir__hint,
+  .af-ws-link__copy small,
+  .af-ws-dir__related {
+    display: none;
+  }
+  .af-ws-dir {
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .af-ws-dir__items {
+    width: 100%;
+  }
+  .af-ws-dir--rail .af-ws-dir__items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .af-ws-dir--rail .af-ws-link {
+    justify-content: center;
+    padding: 8px 10px;
+  }
+  .af-ws-dir--pills .af-ws-dir__items {
+    width: auto;
+  }
+  .af-ws-dir--sequence .af-ws-dir__items {
+    gap: 6px;
+  }
+  .af-ws-link--seq {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 6px 8px;
+  }
+  .af-ws-link__copy strong {
+    font-size: 12px;
+  }
+}
+
+/* -------------------------------------------------------------------------
+ * Secondary Action Menus (Quick Add & Account Menu ONLY)
+ * ----------------------------------------------------------------------- */
+.af-menu {
+  position: relative;
+}
+
+.af-menu-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 268px;
+  max-width: min(320px, calc(100vw - 16px));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-menu);
+  padding: 6px;
+  z-index: var(--z-menu, 60);
+}
+
+.af-menu-panel--align-end {
+  left: auto;
+  right: 0;
+}
+
+.af-menu-panel--account {
+  min-width: 248px;
+}
+
+.af-menu-panel__heading {
+  padding: 6px 10px 4px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.af-menu-divider {
+  height: 1px;
+  background: var(--border-subtle);
+  margin: 5px 4px;
+}
+
+.af-account__header {
+  padding: 8px 10px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.af-account__header strong {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.af-account__header small {
+  font-size: 12px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.af-menu-item {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 10px;
+  border-radius: 9px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--text);
+  text-decoration: none;
+  transition: background-color 130ms ease, color 130ms ease;
+}
+
+.af-menu-item:hover,
+.af-menu-item:focus-visible {
+  background: var(--surface-2);
+}
+
+.af-menu-item.is-active {
+  background: var(--selected);
+  color: var(--brand-hover);
+}
+
+.af-menu-item__icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.af-menu-item:hover .af-menu-item__icon {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.af-menu-item.is-active .af-menu-item__icon {
+  background: var(--surface);
+  color: var(--brand);
+}
+
+.af-menu-item__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.af-menu-item__copy strong {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.af-menu-item__copy small {
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.af-menu-item__check {
+  color: var(--brand);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.af-menu-item--danger {
+  color: var(--danger);
+}
+
+.af-menu-item--danger .af-menu-item__icon {
+  color: var(--danger);
+  background: var(--danger-tint);
+}
+
+.af-menu-item--danger:hover {
+  background: var(--danger-tint);
+}
+
+/* Mobile Full-Height Workspace Directory Drawer */
+.af-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-drawer, 90);
+  background: rgba(36, 50, 70, 0.36);
+  backdrop-filter: blur(2px);
+  display: flex;
+  justify-content: flex-start;
+}
+
+.af-drawer-backdrop[hidden] {
+  display: none;
+}
+
+.af-drawer {
+  width: min(312px, 88vw);
+  height: 100%;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  box-shadow: 12px 0 36px rgba(36, 50, 70, 0.14);
+  display: flex;
+  flex-direction: column;
+}
+
+.af-drawer__head {
+  height: 56px;
+  padding: 0 12px 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.af-drawer__close {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+}
+
+.af-drawer__body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 10px 10px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.af-drawer__group {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.af-drawer__group--account {
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.af-drawer__heading {
+  padding: 2px 10px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.af-drawer__link {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 7px 10px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.af-drawer__link:hover {
+  background: var(--surface-2);
+}
+
+.af-drawer__link.is-active {
+  background: var(--selected);
+  color: var(--brand-hover);
+  font-weight: 650;
+}
+
+.af-drawer__check {
+  margin-left: auto;
+  color: var(--brand);
+  display: grid;
+  place-items: center;
+}
+
+.af-drawer__link--danger {
+  color: var(--danger);
+}
+
+body.af-drawer-open {
+  overflow: hidden;
+}
+
+.mobile-nav {
+  display: none;
+}
+
+.skip-content {
+  position: fixed;
+  top: -100px;
+  left: 12px;
+  padding: 10px 14px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+  z-index: var(--z-skip, 120);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.skip-content:focus {
+  top: 12px;
+}
+
+.demo-auth {
+  display: none;
+}

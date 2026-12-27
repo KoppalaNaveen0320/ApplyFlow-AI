@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Applications — ApplyFlow AI</title>
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+  <link rel="stylesheet" href="/css/global.css" />
+  <link rel="stylesheet" href="/css/pages/applications.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <script src="/js/utils.js" defer></script>
+  <script src="/js/api.js" defer></script>
+  <script src="/js/state.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/interactions.js" defer></script>
+  <script src="/js/tabs.js" defer></script>
+  <script src="/js/pages/applications.js" defer></script>
+</head>
+<body data-page="applications">
+  <div class="app">
+  <header class="topbar af-header">
+    <div class="topbar__primary">
+      <div class="topbar__inner topbar__primary-inner">
+        <div class="topbar__left">
+          <a class="brand" href="/overview" aria-label="ApplyFlow AI — Go to Overview"><span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand__wordmark">ApplyFlow <b>AI</b></span></a>
+        </div>
+        <div class="topbar__center">
+          <button type="button" class="icon-button search-button af-search-bar" aria-label="Search workspace">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7" /><path d="m16 16 5 5" /></svg><span class="af-search-bar__label">Search jobs, applications…</span><kbd>Ctrl K</kbd>
+          </button>
+        </div>
+        <div class="global-actions topbar__right">
+          <button type="button" class="icon-button notify" aria-label="Notifications">
+            <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg><i hidden></i>
+          </button>
+          <span class="avatar" aria-hidden="true">AF</span>
+        </div>
+      </div>
+    </div>
+  </header>
+    <main class="page">
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">APPLICATIONS</span>
+          <h1 class="title title--1">Application pipeline</h1>
+          <p class="text">Track preparation, execution and verified outcomes without losing context.</p>
+        </div>
+        <div class="page-header__actions">
+          <a class="button button--primary" href="/job-workspace"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>Add applications</a>
+        </div>
+      </div>
+
+      <div class="application-stats">
+        <button type="button" class="" data-tab-target="All applications"><span class="metric__icon blue"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M8 7V4h8v3M3 12h18M10 12v2h4v-2" /></svg></span><div><strong id="kpi-all">0</strong><span>All applications</span></div></button>
+        <button type="button" class="is-active" data-tab-target="Active queue"><span class="metric__icon blue"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span><div><strong id="kpi-queue">0</strong><span>Active queue</span></div></button>
+        <button type="button" class="" data-tab-target="Requires action"><span class="metric__icon amber"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 21h20z" /><path d="M12 9v5M12 18h.01" /></svg></span><div><strong id="kpi-action">0</strong><span>Requires action</span></div></button>
+        <button type="button" class="" data-tab-target="Submitted"><span class="metric__icon green"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><div><strong id="kpi-submitted">0</strong><span>Submitted</span></div></button>
+      </div>
+
+      <section class="card applications-card">
+        <div class="app-tabs" role="tablist" aria-label="Application status views">
+          <button type="button" class="" role="tab" aria-selected="false" data-tab-target="All applications">All applications</button>
+          <button type="button" class="is-active" role="tab" aria-selected="true" data-tab-target="Active queue">Active queue</button>
+          <button type="button" class="" role="tab" aria-selected="false" data-tab-target="Requires action">Requires action<span id="tab-action-badge">0</span></button>
+          <button type="button" class="" role="tab" aria-selected="false" data-tab-target="Submitted">Submitted</button>
+          <button type="button" class="" role="tab" aria-selected="false" data-tab-target="Failed">Failed</button>
+          <button type="button" class="" role="tab" aria-selected="false" data-tab-target="Interview">Interview</button>
+          <button type="button" class="" role="tab" aria-selected="false" data-tab-target="Rejected">Rejected</button>
+        </div>
+        <div class="filterbar">
+          <div class="search-field"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7" /><path d="m16 16 5 5" /></svg><input id="applications-search" placeholder="Search company or role" aria-label="Search company or role" /></div>
+          <select id="app-filter-company" class="select-like" aria-label="Filter by company"><option value="">All companies</option></select>
+          <select id="app-sort" class="select-like" aria-label="Sort applications">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="company">Company A–Z</option>
+            <option value="status">Status</option>
+          </select>
+          <div class="af-segmented" id="app-view-toggle" role="group" aria-label="View mode" hidden>
+            <button type="button" class="is-active" data-view-mode="list" aria-pressed="true">List</button>
+            <button type="button" data-view-mode="board" aria-pressed="false">Board</button>
+          </div>
+          <button type="button" class="button button--ghost" id="app-export-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16" /></svg>Export CSV</button>
+        </div>
+
+        <div id="panel-active-queue" class="queue-layout">
+          <div class="queue-list">
+            <div class="queue-heading">
+              <div>
+                <h2 class="title title--2">Active processing queue</h2>
+                <p class="text text--small" id="queue-summary-text">Loading queue…</p>
+              </div>
+              <div>
+                <button type="button" class="button button--secondary" id="queue-pause-all-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14M15 5v14" /></svg>Pause all</button>
+              </div>
+            </div>
+            <div id="queue-items-container"></div>
+          </div>
+
+          <div class="execution-detail" id="queue-detail-panel">
+            <div class="execution-header">
+              <div>
+                <span class="label">APPLICATION DETAILS</span>
+                <h2 class="title title--2" id="exec-role">Select a queued application</h2>
+                <p class="text text--small" id="exec-company">—</p>
+              </div>
+              <div id="exec-actions" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
+            </div>
+            <div class="stage-list" id="exec-stages"></div>
+            <div class="execution-note">
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z" /><path d="m8.5 12 2.2 2.2 4.8-5" /></svg>
+              <span>Submission success is recorded only after explicit portal confirmation is verified.</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-requires-action" class="action-list" hidden></div>
+
+        <div id="panel-all-applications" class="app-list" hidden></div>
+      </section>
+    </main>
+    <a class="demo-auth" href="/login" aria-label="Open authentication demo"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4.5 21a7.5 7.5 0 0 1 15 0" /></svg></a>
+  </div>
+</body>
+</html>

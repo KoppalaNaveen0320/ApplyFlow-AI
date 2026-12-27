@@ -1,0 +1,331 @@
+/* Onboarding — Calm 8-Step Career Setup Wizard (Phase 5) */
+.onboarding {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.onboarding > header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 60px;
+  padding: 0 clamp(16px, 4vw, 40px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: color-mix(in srgb, var(--surface) 96%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.onboarding > header > a,
+.onboarding > header > button {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 7px 12px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.onboarding > header > a:hover,
+.onboarding > header > button:hover {
+  background: var(--surface-2);
+  border-color: color-mix(in srgb, var(--brand) 30%, var(--border));
+  color: var(--brand-hover);
+}
+
+.onboarding-progress {
+  max-width: 820px;
+  margin: 26px auto 20px;
+  padding: 0 20px;
+}
+
+.onboarding-progress > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.onboarding-progress > div:first-child::before {
+  content: "";
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  top: 15px;
+  height: 2px;
+  background: var(--border);
+}
+
+.onboarding-progress > div > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  z-index: 1;
+}
+
+.onboarding-progress div > span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.onboarding-progress .active > span {
+  background: var(--brand);
+  color: var(--surface);
+  border-color: var(--brand);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand) 16%, transparent);
+}
+
+.onboarding-progress small {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.onboarding-progress .active small {
+  color: var(--brand-hover);
+  font-weight: 650;
+}
+
+.onboarding-progress > .progress-wrap,
+.onboarding-progress > .progress {
+  display: none;
+}
+
+.onboarding-card {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  padding: clamp(22px, 4vw, 36px);
+  border-radius: 16px;
+  border-top: 3px solid var(--brand);
+  box-shadow: var(--shadow);
+}
+
+.onboarding-card .eyebrow {
+  color: var(--brand-hover);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.onboarding-card .title--1 {
+  font-size: clamp(24px, 2.5vw, 30px);
+  letter-spacing: -0.03em;
+  margin-top: 4px;
+}
+
+.onboarding-card > .text {
+  max-width: 580px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.onboarding-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 18px;
+  margin: 22px 0;
+}
+
+.onboarding-fields label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.onboarding-fields input,
+.onboarding-fields select {
+  display: block;
+  margin-top: 6px;
+  min-height: 44px;
+}
+
+.onboarding-fields .onboarding-check {
+  grid-column: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--muted);
+  cursor: pointer;
+  margin-top: -4px;
+}
+
+.onboarding-fields .onboarding-check input {
+  width: auto;
+  height: auto;
+  min-height: 0;
+  display: inline-block;
+  margin: 0;
+  accent-color: var(--brand);
+}
+
+.onboarding-fields input:disabled {
+  background: var(--bg);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.onboarding-upload {
+  margin: 24px 0;
+  border: 1.5px dashed color-mix(in srgb, var(--brand) 36%, var(--border));
+  border-radius: 14px;
+  padding: 36px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--selected) 40%, var(--surface)), var(--bg));
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.onboarding-upload:hover {
+  border-color: var(--brand);
+  background: color-mix(in srgb, var(--selected) 68%, var(--surface));
+}
+
+.onboarding-upload > svg {
+  color: var(--brand);
+  width: 28px;
+  height: 28px;
+  margin-bottom: 10px;
+}
+
+.onboarding-upload strong {
+  font-size: 14.5px;
+  color: var(--text);
+}
+
+.onboarding-upload .button {
+  margin-top: 16px;
+}
+
+.onboarding-choice-panel {
+  margin: 18px 0 22px;
+}
+
+.onboarding-choice-heading {
+  margin: 0 0 12px;
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.onboarding-choice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.onboarding-choice-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease, box-shadow 140ms ease;
+}
+
+.onboarding-choice-card:hover:not(:disabled) {
+  border-color: var(--brand);
+  background: color-mix(in srgb, var(--selected) 45%, var(--surface));
+}
+
+.onboarding-choice-card--primary {
+  border-color: color-mix(in srgb, var(--brand) 55%, var(--border));
+  background: color-mix(in srgb, var(--selected) 32%, var(--surface));
+}
+
+.onboarding-choice-card strong {
+  font-size: 14px;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.onboarding-choice-card small {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.onboarding-choice-card:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.onboarding-choice-badge {
+  display: inline-flex;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 650;
+  background: color-mix(in srgb, var(--brand) 14%, transparent);
+  color: var(--brand-hover);
+}
+
+.onboarding-choice-badge--muted {
+  background: var(--bg);
+  color: var(--muted);
+}
+
+.onboarding-fields textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  min-height: 76px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  resize: vertical;
+}
+
+.onboarding-actions {
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.onboarding-actions .inline-link {
+  margin-left: auto;
+  margin-right: 6px;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .onboarding-progress > div:first-child { display: none; }
+  .onboarding-progress > .progress-wrap,
+  .onboarding-progress > .progress { display: block; }
+  .onboarding-fields { grid-template-columns: 1fr; }
+  .onboarding-choice-grid { grid-template-columns: 1fr; }
+  .onboarding-fields .onboarding-check { grid-column: auto; margin-top: 0; }
+  .onboarding-card { margin: 0 12px 32px; border-radius: 14px; }
+  .onboarding-actions { flex-wrap: wrap; }
+  .onboarding-actions .inline-link { order: 3; width: 100%; justify-content: center; margin: 6px 0 0; }
+}

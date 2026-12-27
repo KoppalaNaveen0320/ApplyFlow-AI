@@ -1,0 +1,110 @@
+/* Interview Preparation — Dedicated Practice Studio (Phase 4.1)
+ * Slim session history rail + distraction-free Q&A practice stage.
+ */
+.ip-layout {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.ip-sessions {
+  position: sticky;
+  top: var(--af-header-offset, 122px);
+  background: var(--surface);
+  padding: 18px;
+}
+
+#ip-session-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 62vh;
+  overflow-y: auto;
+  margin-top: 12px;
+}
+
+#ip-session-list .af-item-row {
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+#ip-session-list .af-item-row:hover {
+  border-color: color-mix(in srgb, var(--brand) 36%, var(--border));
+  background: var(--surface);
+}
+
+#ip-session-list .af-item-row.is-active,
+#ip-session-list .af-item-row.is-selected {
+  border-color: var(--brand);
+  background: var(--selected);
+  box-shadow: inset 3px 0 0 var(--brand);
+}
+
+/* Focused Practice Stage */
+#ip-main-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+#ip-main-panel > .card {
+  padding: 22px 24px;
+  border-top: 3px solid color-mix(in srgb, var(--brand) 30%, var(--border));
+}
+
+#ip-main-panel textarea {
+  width: 100%;
+  min-height: 156px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.65;
+  resize: vertical;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+#ip-main-panel textarea:focus {
+  background: var(--surface);
+  border-color: var(--brand);
+}
+
+#ip-main-panel details {
+  margin-top: 10px;
+  border: 1px solid color-mix(in srgb, var(--border) 85%, transparent);
+  border-radius: 10px;
+  padding: 0 14px;
+  background: var(--bg);
+}
+
+#ip-main-panel summary {
+  padding: 11px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand-hover);
+  cursor: pointer;
+}
+
+#ip-main-panel details[open] {
+  padding-bottom: 12px;
+}
+
+@media (max-width: 960px) {
+  .ip-layout {
+    grid-template-columns: 1fr;
+  }
+  .ip-sessions {
+    position: static;
+  }
+  #ip-session-list {
+    max-height: 300px;
+  }
+}

@@ -1,0 +1,233 @@
+/* Document Studio — Polished File & Resume Library (Phase 4.1)
+ * Distinct library layout: tactile drag-and-drop bar + miniature paper previews +
+ * sticky Document Health inspector rail.
+ */
+.document-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 20px;
+  align-items: start;
+}
+
+.document-layout > div {
+  min-width: 0;
+}
+
+.upload-zone {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  border: 1.5px dashed color-mix(in srgb, var(--brand) 34%, var(--border));
+  background: linear-gradient(120deg, color-mix(in srgb, var(--selected) 46%, var(--surface)), var(--surface));
+  border-radius: 14px;
+  margin-bottom: 18px;
+  transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.upload-zone:hover,
+.upload-zone.is-dragover {
+  border-color: var(--brand);
+  background: color-mix(in srgb, var(--selected) 78%, var(--surface));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 10%, transparent);
+}
+
+.upload-zone > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.upload-zone strong {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--text);
+  display: block;
+}
+
+.upload-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--brand) 22%, var(--border));
+  color: var(--brand);
+  flex-shrink: 0;
+}
+
+.document-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(275px, 100%), 1fr));
+  gap: 14px;
+}
+
+.document-card {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 140ms ease;
+}
+
+.document-card:hover {
+  border-color: color-mix(in srgb, var(--brand) 38%, var(--border));
+  box-shadow: 0 6px 20px rgba(36, 50, 70, 0.06);
+  transform: translateY(-1px);
+}
+
+.document-card.is-selected {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--brand) 16%, transparent);
+}
+
+.doc-preview {
+  height: 136px;
+  background: linear-gradient(180deg, var(--surface-2) 0%, color-mix(in srgb, var(--bg) 90%, var(--surface-2)) 100%);
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 75%, transparent);
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.paper {
+  width: 84px;
+  height: 108px;
+  border-radius: 5px 5px 0 0;
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--border) 75%, transparent);
+  padding: 16px 11px;
+  box-shadow: 0 6px 16px rgba(36, 50, 70, 0.08);
+}
+
+.paper i {
+  display: block;
+  height: 4px;
+  background: var(--border);
+  border-radius: 2px;
+  margin-bottom: 7px;
+}
+
+.paper i:first-child {
+  background: var(--brand);
+  width: 52%;
+  height: 6px;
+  margin-bottom: 10px;
+}
+
+.default-ribbon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--brand-hover);
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--brand) 25%, var(--border));
+  padding: 3px 8px;
+  border-radius: 99px;
+  font-weight: 700;
+}
+
+.document-card__body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.document-card__body .title {
+  margin-top: 8px;
+  font-size: 14.5px;
+  line-height: 1.35;
+}
+
+.doc-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.doc-actions .button {
+  width: 100%;
+  font-size: 12.5px;
+  min-height: 35px;
+  padding: 0 8px;
+}
+
+.doc-actions [data-doc-action="default"] {
+  grid-column: 1 / -1;
+  background: color-mix(in srgb, var(--selected) 58%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--brand) 22%, var(--border));
+  color: var(--brand-hover);
+}
+
+.doc-actions [data-doc-action="default"]:hover {
+  background: var(--selected);
+}
+
+/* Sticky Document Health Rail */
+.history-card {
+  position: sticky;
+  top: var(--af-header-offset, 122px);
+  background: var(--surface);
+}
+
+.health-score {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0 18px;
+  padding: 14px;
+  border-radius: 11px;
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+}
+
+.health-score strong {
+  font-size: 13.5px;
+  color: var(--text);
+}
+
+.history-item {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+}
+
+.history-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.history-item > span {
+  width: 32px;
+  height: 32px;
+  background: var(--selected);
+  color: var(--brand-hover);
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.history-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.history-item strong {
+  font-size: 12.5px;
+  color: var(--text);
+}
+
+.history-item small {
+  color: var(--muted);
+  font-size: 11px;
+}

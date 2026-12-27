@@ -1,0 +1,123 @@
+/* Settings & Account — Calm Console Layout (Phase 4.1)
+ * Slim tabbed rail + clean single-column form panels with clear section rhythm.
+ */
+.settings-layout {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.settings-nav {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  position: sticky;
+  top: var(--af-header-offset, 122px);
+  background: var(--surface);
+}
+
+.settings-nav button {
+  border: 0;
+  background: transparent;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 11px 12px;
+  border-radius: 9px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.settings-nav button:hover {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.settings-nav button.is-active {
+  color: var(--brand-hover);
+  background: var(--selected);
+  font-weight: 650;
+}
+
+.settings-panel {
+  max-width: 820px;
+  padding: 24px 26px;
+}
+
+.big-avatar {
+  margin: 0;
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--selected), color-mix(in srgb, var(--brand) 18%, var(--surface)));
+  color: var(--brand-hover);
+  border: 1px solid color-mix(in srgb, var(--brand) 18%, var(--border));
+  font-weight: 750;
+  font-size: 20px;
+}
+
+.settings-avatar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0 20px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+}
+
+.settings-avatar strong {
+  font-size: 16px;
+  color: var(--text);
+}
+
+.settings-avatar .text {
+  margin-top: 3px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 22px 0;
+}
+
+.form-grid label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.form-grid input,
+.form-grid select {
+  display: block;
+  margin-top: 7px;
+}
+
+.panel-footer {
+  border-top: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+  padding-top: 18px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.privacy-panel {
+  max-width: 820px;
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  background: var(--bg);
+}
+
+.privacy-panel > svg {
+  color: var(--brand-hover);
+}

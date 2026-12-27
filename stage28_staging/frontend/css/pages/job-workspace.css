@@ -1,0 +1,326 @@
+/* Job Workspace — Productive Split-View Job Discovery & Management (Phase 4.1)
+ * Streamlined batch URL bar + 4-step rail above a clean split-view table & inspector.
+ */
+.workspace-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.72fr);
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.capacity {
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--brand-hover);
+  background: var(--selected);
+  border: 1px solid color-mix(in srgb, var(--brand) 20%, var(--border));
+  padding: 4px 10px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+
+.url-card textarea {
+  width: 100%;
+  min-height: 142px;
+  resize: vertical;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 13px;
+  background: var(--bg);
+  outline: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.validation-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin: 12px 0 16px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.validation-summary span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.validation-summary .valid { color: var(--success); }
+.validation-summary .duplicate { color: var(--warning); }
+
+.validation-summary button {
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  color: var(--brand-hover);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.workspace-actions {
+  border-top: 1px solid color-mix(in srgb, var(--border) 78%, transparent);
+  padding-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* Compact 4-Step Pipeline Guide */
+.process-card {
+  background: var(--surface-2);
+  border-color: color-mix(in srgb, var(--brand) 14%, var(--border));
+}
+
+.process-step {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.process-step:last-child {
+  margin-bottom: 0;
+}
+
+.process-step > span {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.process-step > span.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--surface);
+}
+
+.process-step strong {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.process-step .text {
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+/* Saved Jobs Split-View Container (list left + sticky inspector right on desktop) */
+.source-results {
+  padding: 20px 22px;
+}
+
+.jw-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.jw-split.has-inspector {
+  grid-template-columns: minmax(0, 1.38fr) minmax(320px, 0.82fr);
+  align-items: start;
+}
+
+@media (min-width: 1121px) {
+  .jw-split.has-inspector .table-head,
+  .jw-split.has-inspector .table-row {
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: 12px;
+  }
+  .jw-split.has-inspector .table-head > :nth-child(2),
+  .jw-split.has-inspector .table-head > :nth-child(5),
+  .jw-split.has-inspector .table-row > :nth-child(2),
+  .jw-split.has-inspector .table-row > :nth-child(5) {
+    display: none;
+  }
+}
+
+.result-table {
+  overflow-x: auto;
+  border: 1px solid color-mix(in srgb, var(--border) 82%, transparent);
+  border-radius: 12px;
+}
+
+.table-head,
+.table-row {
+  min-width: 720px;
+  display: grid;
+  grid-template-columns: minmax(210px, 1.55fr) 0.75fr 0.7fr 0.85fr minmax(150px, 0.9fr);
+  gap: 14px;
+  align-items: center;
+  padding: 12px 16px;
+}
+
+.table-head {
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border);
+}
+
+.table-row {
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 72%, transparent);
+  font-size: 13px;
+  background: var(--surface);
+  transition: background-color 140ms ease;
+  cursor: pointer;
+}
+
+.table-row:last-child {
+  border-bottom: 0;
+}
+
+.table-row:hover {
+  background: var(--bg);
+}
+
+.table-row.is-selected {
+  background: color-mix(in srgb, var(--selected) 58%, var(--surface));
+  box-shadow: inset 3px 0 0 var(--brand);
+}
+
+.table-row > span:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.table-row small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.table-row.is-warning {
+  background: color-mix(in srgb, var(--highlight) 16%, var(--surface));
+}
+
+/* Sticky Selected Job Detail Inspector */
+.jw-inspector {
+  position: sticky;
+  top: var(--af-header-offset, 122px);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.jw-inspector__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.jw-inspector__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.jw-inspector__meta {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 3px 0 0;
+}
+
+.jw-inspector__excerpt {
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+  border-radius: 9px;
+  padding: 11px 12px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text);
+  max-height: 190px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.jw-inspector__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jw-inspector__actions-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.jw-inspector__actions-row .button {
+  flex: 1 1 auto;
+  font-size: 12.5px;
+  min-height: 36px;
+}
+
+.card-heading:has(.job-filters) {
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.job-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+}
+
+.job-filters :is(input, select) {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 38px;
+  padding: 0 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  background-color: var(--surface);
+  font-size: 13px;
+}
+
+@media (max-width: 1120px) {
+  .jw-split.has-inspector {
+    grid-template-columns: 1fr;
+  }
+  .jw-inspector {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .job-filters { width: 100%; }
+  .job-filters :is(input, select) { flex: 1 1 100%; min-height: 44px; }
+}

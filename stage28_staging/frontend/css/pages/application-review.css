@@ -1,0 +1,246 @@
+/* Application Review — Editorial Review & Approval Desk (Phase 4.1)
+ * Left calm editing sheet + sticky right approval & fit verification rail.
+ */
+.review-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 20px;
+  align-items: start;
+}
+
+.review-layout > div {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.approval-banner {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--selected) 82%, var(--surface)), var(--surface));
+  border-color: color-mix(in srgb, var(--brand) 24%, var(--border));
+  border-left: 4px solid var(--brand);
+  color: var(--brand-hover);
+}
+
+.approval-banner strong {
+  color: var(--text);
+  font-size: 13.5px;
+}
+
+.section-number {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  background: var(--selected);
+  color: var(--brand-hover);
+  border: 1px solid color-mix(in srgb, var(--brand) 20%, transparent);
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.review-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.review-fields > div:not(.attached-file) {
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--border) 82%, transparent);
+  border-radius: 10px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.review-layout .card,
+.review-layout > aside,
+.review-layout .approval-panel {
+  min-width: 0;
+}
+
+.attached-file {
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .review-fields {
+    grid-template-columns: 1fr;
+  }
+  .review-layout .page-header__actions,
+  .review-layout .page-header select {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+.review-fields span {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.review-fields strong {
+  font-size: 13.5px;
+  color: var(--text);
+}
+
+.review-fields small {
+  color: var(--success);
+  font-size: 11.5px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.attached-file {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 11px;
+  padding: 13px 15px;
+}
+
+.attached-file > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.questions label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 8px 0;
+}
+
+.answer-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.answer-meta > span {
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.questions textarea {
+  width: 100%;
+  min-height: 142px;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--surface);
+  resize: vertical;
+}
+
+.answer-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  font-size: 11.5px;
+  margin-top: 8px;
+}
+
+/* Sticky Right Approval Rail */
+.approval-panel {
+  position: sticky;
+  top: var(--af-header-offset, 122px);
+  border-top: 3px solid var(--brand);
+  background: var(--surface);
+}
+
+.job-mini {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 14px 0 18px;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  font-size: 12.5px;
+  margin: 12px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 55%, transparent);
+}
+
+.summary-row > :first-child {
+  color: var(--muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.summary-row > :last-child {
+  text-align: right;
+  max-width: 195px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+  color: var(--text);
+}
+
+.summary-row:last-of-type {
+  border-bottom: 0;
+}
+
+.success-text {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: color-mix(in srgb, var(--selected) 56%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--brand) 18%, var(--border));
+  border-radius: 10px;
+  padding: 12px 13px;
+  margin: 18px 0;
+}
+
+.consent input {
+  accent-color: var(--brand);
+  margin-top: 2px;
+}
+
+.consent label {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.approval-panel .button {
+  width: 100%;
+}

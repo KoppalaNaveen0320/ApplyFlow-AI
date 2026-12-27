@@ -1,0 +1,291 @@
+/* Global Bundle + Non-intrusive Interactive Toast Notice */
+@import "./variables.css";
+@import "./reset.css";
+@import "./typography.css";
+@import "./layout.css";
+@import "./components.css";
+@import "./navigation.css";
+@import "./design-system.css";
+
+.af-toast-region {
+  position: fixed;
+  left: 24px;
+  bottom: 20px;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.af-toast {
+  pointer-events: auto;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--brand);
+  border-radius: 10px;
+  padding: 10px 14px;
+  box-shadow: var(--shadow);
+  font-size: 12px;
+  line-height: 1.45;
+  max-width: 360px;
+}
+
+.af-toast strong {
+  display: block;
+  font-size: 12px;
+  color: var(--text);
+}
+
+.af-toast span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+@media (max-width: 640px) {
+  .af-toast-region {
+    left: 14px;
+    right: 14px;
+    bottom: 72px;
+  }
+}
+
+/* Functional UI States: Alerts, Modals, Empty States & Danger Actions */
+.af-inline-alert {
+  padding: 11px 14px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.45;
+  margin-bottom: 14px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.af-inline-alert[data-type="error"] {
+  background: color-mix(in srgb, var(--danger) 9%, var(--surface));
+  border-color: color-mix(in srgb, var(--danger) 30%, var(--border));
+  color: var(--danger);
+}
+
+.af-inline-alert[data-type="success"] {
+  background: color-mix(in srgb, var(--success) 10%, var(--surface));
+  border-color: color-mix(in srgb, var(--success) 30%, var(--border));
+  color: var(--success);
+}
+
+.af-inline-alert[data-type="warning"] {
+  background: color-mix(in srgb, var(--warning) 12%, var(--surface));
+  border-color: color-mix(in srgb, var(--warning) 30%, var(--border));
+  color: var(--warning);
+}
+
+.af-inline-alert[data-type="info"] {
+  background: var(--selected);
+  border-color: color-mix(in srgb, var(--brand) 25%, var(--border));
+  color: var(--brand);
+}
+
+.button--danger {
+  background: var(--danger);
+  color: var(--surface);
+}
+
+.button--danger:hover {
+  filter: brightness(0.92);
+}
+
+.af-empty-state {
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--muted);
+}
+
+.af-empty-state strong {
+  display: block;
+  color: var(--text);
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.af-empty-state p {
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+
+.af-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(36, 50, 70, 0.38);
+  backdrop-filter: blur(2px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.af-modal {
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  max-height: min(90dvh, 100dvh - 40px);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+}
+
+.af-modal__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.af-modal__body {
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.af-modal__foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+/* Defend layouts against long unbroken user-supplied strings */
+.card,
+.af-item-row,
+.page-header > div:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.select-like {
+  max-width: 100%;
+}
+
+#intel-job-select {
+  max-width: 320px;
+}
+
+.af-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.af-pagination__controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.af-form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.af-form-stack label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.af-form-stack input,
+.af-form-stack select,
+.af-form-stack textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 12px;
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+}
+
+.af-form-stack textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.af-form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.af-item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.af-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.af-item-row__actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .af-form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.af-modal-backdrop { grid-template-columns: minmax(0, 1fr); }
+.af-modal__head > div { min-width: 0; max-height: 22dvh; overflow-y: auto; }
+.af-modal__close { flex-shrink: 0; }
+.af-modal__foot { flex-wrap: wrap; }
+:where(button, a, input, textarea, select, [tabindex]):focus-visible {
+  outline: 3px solid var(--brand-hover);
+  outline-offset: 2px;
+}
+@media (max-width: 600px) {
+  .af-modal-backdrop { padding: 12px; }
+  .af-modal { padding: 16px; }
+  .af-modal :is(button, input:not([type=checkbox]), select), .af-pagination button { min-height: 44px; }
+  .af-modal__foot > button { flex: 1 1 auto; }
+}
+
+#cp-skill-guidance {
+  margin-top: 10px;
+  height: auto;
+  white-space: normal;
+  text-align: left;
+}
+#af-global-search-results[aria-busy=true] { opacity: .65; }
+.af-modal__body :is(input:not([type=checkbox]), textarea, select) { min-width: 0; max-width: 100%; }
+.af-modal__body .af-item-row > div { min-width: 0; overflow-wrap: anywhere; }
